@@ -1,8 +1,8 @@
 {
   "lab": {
-    "name_ja": "大阪教育大学 数理・知能情報部門 高見研究室 / Takami Lab",
-    "name_en": "Takami Lab",
-    "tagline": "Learning Analytics × Educational AI × Data Science",
+    "name_ja": "大阪教育大学 教育AI・データサイエンス研究室",
+    "name_en": "Human–AI Education Science Lab",
+    "tagline": "Human–AI Learning Systems · Educational Foundation Models · AI-mediated Social Infrastructures",
     "affiliation": "大阪教育大学",
     "location": "Japan",
     "email": "takami-k75@ex.osaka-kyoiku.ac.jp",
