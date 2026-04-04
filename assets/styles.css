@@ -173,14 +173,153 @@ a{color:inherit}
 
 .site-footer{padding:22px 0 18px}
 
+/* Professor Profile Card */
+.professor-card{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:24px;
+  margin-bottom:18px;
+  box-shadow: var(--shadow);
+}
+:root.light .professor-card{background:var(--card)}
+
+.professor-image{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  flex-shrink:0;
+  border:3px solid var(--border);
+  object-fit:cover;
+}
+
+.professor-info{flex:1}
+.professor-info h3{margin:0 0 8px 0;font-size:22px}
+.professor-info .title{
+  color:var(--muted);
+  font-size:14px;
+  font-weight:400;
+  margin-left:8px;
+}
+.professor-info .bio{
+  color:var(--muted);
+  margin:8px 0 12px;
+  line-height:1.6;
+}
+
+.research-interests{
+  list-style:none;
+  padding:0;
+  margin:12px 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.research-interests li{
+  padding:6px 12px;
+  background:rgba(122,162,255,.15);
+  border:1px solid rgba(122,162,255,.3);
+  border-radius:999px;
+  font-size:13px;
+  color:var(--accent);
+}
+:root.light .research-interests li{
+  background:rgba(43,98,255,.08);
+  border-color:rgba(43,98,255,.2);
+}
+
+.professor-links{
+  display:flex;
+  gap:12px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+.professor-links a{
+  padding:8px 14px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  text-decoration:none;
+  font-size:13px;
+  color:var(--accent);
+  background:rgba(255,255,255,.04);
+  transition:all .2s;
+}
+:root.light .professor-links a{background:rgba(20,26,42,.03)}
+.professor-links a:hover{
+  background:rgba(122,162,255,.15);
+  transform:translateY(-1px);
+}
+
+/* Hero Simple (for Join Us page) */
+.hero-simple{
+  padding:34px 0 22px;
+  text-align:center;
+}
+.hero-simple h1{
+  margin:0;
+  font-size:48px;
+  line-height:1.1;
+  letter-spacing:-.02em;
+}
+.hero-simple .lead{
+  max-width:680px;
+  margin:18px auto;
+  font-size:17px;
+  color:var(--muted);
+}
+
+/* Hero CTAs */
+.hero-ctas{
+  display:flex;
+  gap:12px;
+  margin-top:22px;
+  flex-wrap:wrap;
+}
+
+/* Accessibility: Focus Visible */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+
+/* Skip Link */
+.skip-link{
+  position:absolute;
+  top:-40px;
+  left:0;
+  background:var(--accent);
+  color:#fff;
+  padding:8px 12px;
+  text-decoration:none;
+  z-index:100;
+}
+.skip-link:focus{
+  top:0;
+}
+
+/* Grid helpers */
+.grid-2 h4, .grid-3 h4{
+  margin:0 0 10px 0;
+  font-size:16px;
+}
+
 @media (max-width: 920px){
   .hero{grid-template-columns:1fr; padding-top:22px}
   .nav{display:none}
   .grid-3{grid-template-columns:1fr}
+  .professor-card{flex-direction:column;align-items:center;text-align:center}
+  .professor-image{width:100px;height:100px}
+  .professor-links{justify-content:center}
+  .research-interests{justify-content:center}
 }
 @media (max-width: 640px){
   .grid-2{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
   .input{min-width:0; width:100%}
   .section-actions{width:100%}
+  .hero-simple h1{font-size:36px}
+  .hero-ctas{justify-content:center}
 }

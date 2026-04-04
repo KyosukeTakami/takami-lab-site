@@ -167,19 +167,32 @@ async function boot() {
   els.yearNow.textContent = String(new Date().getFullYear());
 
   const rmUrl = lab.social?.researchmap || "https://researchmap.jp/";
-  els.researchmapLink.href = rmUrl;
-  document.getElementById("labResearchmap").href = rmUrl;
-  document.getElementById("labResearchmap").textContent = rmUrl;
+  if (els.researchmapLink) els.researchmapLink.href = rmUrl;
 
-  els.labAffiliation.textContent = lab.affiliation || "";
-  els.labEmail.textContent = lab.email || "";
-  els.labEmail.href = lab.email ? `mailto:${lab.email}` : "#";
+  // Contact section elements (may not exist if statically rendered)
+  const labResearchmapEl = document.getElementById("labResearchmap");
+  if (labResearchmapEl) {
+    labResearchmapEl.href = rmUrl;
+    labResearchmapEl.textContent = rmUrl;
+  }
+
+  if (els.labAffiliation) els.labAffiliation.textContent = lab.affiliation || "";
+  if (els.labEmail) {
+    els.labEmail.textContent = lab.email || "";
+    els.labEmail.href = lab.email ? `mailto:${lab.email}` : "#";
+  }
+
   const gh = lab.social?.github || "";
-  els.labGithub.href = gh || "#";
-  els.labGithub.textContent = gh || "(set in site.config.json)";
+  if (els.labGithub) {
+    els.labGithub.href = gh || "#";
+    els.labGithub.textContent = gh || "(set in site.config.json)";
+  }
+
   const scholar = lab.social?.scholar || "";
-  els.labScholar.href = scholar || "#";
-  els.labScholar.textContent = scholar || "(set in site.config.json)";
+  if (els.labScholar) {
+    els.labScholar.href = scholar || "#";
+    els.labScholar.textContent = scholar || "(set in site.config.json)";
+  }
 
   // 1) cached load
   const cached = await loadCachedData();

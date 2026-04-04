@@ -4,9 +4,79 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>教育AI・データサイエンス研究室 | Human–AI Education Science Lab</title>
-  <meta name="description" content="AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学 | Human–AI Learning Systems · Educational Foundation Models" />
+  <meta name="description" content="AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学。Human–AI Learning Systems, Educational Foundation Models, AI-mediated Social Infrastructures の研究を推進します。" />
+
+  <!-- OGP -->
+  <meta property="og:title" content="教育AI・データサイエンス研究室 | Human–AI Education Science Lab" />
+  <meta property="og:description" content="AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kyosuketakami.github.io/takami-lab-site/" />
+  <meta property="og:image" content="https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png" />
+  <meta property="og:locale" content="ja_JP" />
+
+  <link rel="canonical" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "教育AI・データサイエンス研究室",
+    "alternateName": "Human–AI Education Science Lab",
+    "url": "https://kyosuketakami.github.io/takami-lab-site/",
+    "logo": "https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png",
+    "description": "AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "takami-k75@ex.osaka-kyoiku.ac.jp",
+      "contactType": "Research Inquiries"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "高見 享佑",
+    "givenName": "享佑",
+    "familyName": "高見",
+    "alternateName": "Kyosuke Takami",
+    "jobTitle": "准教授",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "大阪教育大学"
+    },
+    "url": "https://researchmap.jp/takamikyo",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ",
+      "https://researchmap.jp/takamikyo"
+    ],
+    "knowsAbout": [
+      "Human–AI Learning Systems",
+      "Educational Foundation Models",
+      "AI-mediated Social Infrastructures in Education"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: Dataset -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "LA仮説生成データセット",
+    "description": "Learning Analytics研究のための仮説生成データセット",
+    "url": "https://github.com/KyosukeTakami/HypoGen_LA",
+    "creator": {
+      "@type": "Person",
+      "name": "高見 享佑"
+    }
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -19,13 +89,12 @@
         </span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" role="navigation" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#datasets">Datasets</a>
-        <a href="#talks">Talks</a>
-        <a href="#projects">Projects</a>
+        <a href="join.html">Join Us</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -59,8 +128,13 @@
           </div>
         </div>
 
-        <div class="hero-cta">
-          <a class="btn primary" href="#publications">業績を見る</a>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#research">Research</a>
+          <a class="btn primary" href="join.html">Join Us</a>
+          <a class="btn" href="#datasets">Datasets</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
           <button class="btn" id="refreshBtn" type="button">researchmap から再取得</button>
           <span class="muted" id="dataStatus"></span>
         </div>
@@ -80,7 +154,31 @@
     <section id="about" class="section">
       <div class="section-head">
         <h2>About</h2>
-        <p class="muted">研究室紹介・方針・募集など</p>
+        <p class="muted">研究室紹介・教員プロフィール</p>
+      </div>
+
+      <!-- 教員プロフィールカード -->
+      <div class="professor-card">
+        <img src="assets/profile-placeholder.svg" alt="高見 享佑" class="professor-image" />
+        <div class="professor-info">
+          <h3>高見 享佑（Kyosuke Takami）<span class="title">准教授</span></h3>
+          <p class="affiliation muted">大阪教育大学 数理・知能情報部門</p>
+          <p class="bio">
+            AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学者（Human–AI Education Scientist）。
+            大規模言語モデル、マルチモーダル学習データ、社会ネットワーク分析を統合し、
+            AI介入が動機づけ・意思決定・人間関係に与える影響を計算論的に解明する。
+          </p>
+          <ul class="research-interests">
+            <li>Human–AI Learning Systems</li>
+            <li>Educational Foundation Models</li>
+            <li>AI-mediated Social Infrastructures</li>
+          </ul>
+          <div class="professor-links">
+            <a href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">Email</a>
+            <a href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
+            <a href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&hl=ja" target="_blank" rel="noreferrer">Google Scholar</a>
+          </div>
+        </div>
       </div>
 
       <div class="grid-2">
@@ -215,23 +313,23 @@
         <div class="contact-grid">
           <div>
             <div class="label">Affiliation</div>
-            <div id="labAffiliation">–</div>
+            <div>大阪教育大学 数理・知能情報部門</div>
           </div>
           <div>
             <div class="label">Email</div>
-            <div><a id="labEmail" class="link" href="#">–</a></div>
+            <div><a class="link" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">takami-k75@ex.osaka-kyoiku.ac.jp</a></div>
           </div>
           <div>
             <div class="label">researchmap</div>
-            <div><a id="labResearchmap" class="link" target="_blank" rel="noreferrer" href="#">–</a></div>
+            <div><a class="link" target="_blank" rel="noreferrer" href="https://researchmap.jp/takamikyo">https://researchmap.jp/takamikyo</a></div>
           </div>
           <div>
             <div class="label">GitHub</div>
-            <div><a id="labGithub" class="link" target="_blank" rel="noreferrer" href="#">–</a></div>
+            <div><a class="link" target="_blank" rel="noreferrer" href="https://github.com/KyosukeTakami">https://github.com/KyosukeTakami</a></div>
           </div>
           <div>
             <div class="label">Google Scholar</div>
-            <div><a id="labScholar" class="link" target="_blank" rel="noreferrer" href="#">–</a></div>
+            <div><a class="link" target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&hl=ja">Google Scholar Profile</a></div>
           </div>
         </div>
       </div>

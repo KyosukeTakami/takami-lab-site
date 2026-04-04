@@ -13,6 +13,27 @@
       "scholar": "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&hl=ja"
     }
   },
+  "professor": {
+    "name_ja": "高見 享佑",
+    "name_en": "Kyosuke Takami",
+    "title_ja": "准教授",
+    "title_en": "Associate Professor",
+    "affiliation_ja": "大阪教育大学 数理・知能情報部門",
+    "affiliation_en": "Division of Mathematical and Information Sciences, Osaka Kyoiku University",
+    "bio_ja": "AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学者（Human–AI Education Scientist）",
+    "bio_en": "Human–AI Education Scientist researching how AI transforms human learning societies",
+    "research_interests": [
+      "Human–AI Learning Systems",
+      "Educational Foundation Models",
+      "AI-mediated Social Infrastructures in Education"
+    ],
+    "image": "assets/profile-placeholder.svg"
+  },
+  "meta": {
+    "siteUrl": "https://kyosuketakami.github.io/takami-lab-site",
+    "ogImage": "assets/og-image.png",
+    "twitterHandle": ""
+  },
   "researchmap": {
     "permalink": "takamikyo",
     "baseUrl": "https://api.researchmap.jp",
