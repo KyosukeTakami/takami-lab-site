@@ -1,4 +1,4 @@
-import { loadConfig, loadCachedData, fetchLiveData, normalizeItems } from "./researchmap.js";
+import { loadConfig, loadCachedData, fetchLiveData, normalizeItems } from "./researchmap.js?v=20260707";
 
 // Page language: <html lang="en"> (default) or <html lang="ja">
 const LANG = (document.documentElement.lang || "en").toLowerCase().startsWith("ja") ? "ja" : "en";
