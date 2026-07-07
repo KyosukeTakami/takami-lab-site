@@ -1,5 +1,8 @@
 import { loadConfig, loadCachedData, fetchLiveData, normalizeItems } from "./researchmap.js";
 
+// Page language: <html lang="en"> (default) or <html lang="ja">
+const LANG = (document.documentElement.lang || "en").toLowerCase().startsWith("ja") ? "ja" : "en";
+
 const els = {
   labName: document.getElementById("labName"),
   labTagline: document.getElementById("labTagline"),
@@ -25,6 +28,7 @@ const els = {
 
   searchInput: document.getElementById("searchInput"),
   yearFilter: document.getElementById("yearFilter"),
+  viewMode: document.getElementById("viewMode"),
 
   labAffiliation: document.getElementById("labAffiliation"),
   labEmail: document.getElementById("labEmail"),
@@ -74,7 +78,79 @@ function yearFromDate(dateStr) {
   return m ? m[0] : "";
 }
 
-function renderPublications(items, { query = "", year = "" } = {}) {
+// ---- Research-thread classification (keyword-based, defensive) ----
+const PUB_THEMES = [
+  {
+    key: "social",
+    label_en: "Classroom Social Systems & Social Decision-Making",
+    label_ja: "教室の社会システム・社会的意思決定",
+    keywords: [
+      "social network", "social emotional", "social and emotional", "bullying",
+      "bystander", "interpersonal", "conforming", "peer", "classroom relationship",
+    ],
+  },
+  {
+    key: "assessment",
+    label_en: "AI-Supported Assessment, Self-Explanation & CBT",
+    label_ja: "AI支援評価・自己説明・CBT",
+    keywords: [
+      "self-explanation", "self- explanation", "self explanations", "scoring",
+      "impasse", "stuck point", "automated labeling", "labeling of", "quiz maker",
+      "computer-based testing", "cbt", "pen stroke", "sample answer",
+    ],
+  },
+  {
+    key: "llm",
+    label_en: "LLMs, Small/Local Models & Educational Benchmarks",
+    label_ja: "LLM・小規模/ローカルモデル・教育ベンチマーク",
+    keywords: [
+      "llm", "language model", "chatgpt", "gpt", "retrieval augmented",
+      "retrieval-augmented", "rag", "entrance examination", "pisa", "benchmark",
+      "hypothes", "foundation model",
+    ],
+  },
+  {
+    key: "la",
+    label_en: "Learning Analytics & Recommender Systems",
+    label_ja: "ラーニングアナリティクス・推薦システム",
+    keywords: [
+      "recommend", "knowledge tracing", "learning analytics", "learning analysis",
+      "nudge", "e-learning", "personality", "exait", "explainable", "learner model",
+      "data-driven", "intervention message", "learning behavior", "motivat",
+    ],
+  },
+];
+const OTHER_THEME = { key: "other", label_en: "Other", label_ja: "その他" };
+
+function classifyPub(it) {
+  const hay = `${it.title} ${it.venue}`.toLowerCase();
+  for (const theme of PUB_THEMES) {
+    if (theme.keywords.some((k) => hay.includes(k))) return theme;
+  }
+  return OTHER_THEME;
+}
+
+function themeLabel(theme) {
+  return LANG === "ja" ? (theme.label_ja || theme.label_en) : theme.label_en;
+}
+
+function pubItemHtml(it) {
+  const doiLink = it.doi ? `https://doi.org/${encodeURIComponent(it.doi)}` : "";
+  const links = [
+    it.url ? `<a href="${escapeHtml(it.url)}" target="_blank" rel="noreferrer">link</a>` : "",
+    doiLink ? `<a href="${escapeHtml(doiLink)}" target="_blank" rel="noreferrer">doi</a>` : "",
+  ].filter(Boolean).join(" · ");
+
+  const meta = [it.venue, it.year].filter(Boolean).join(" · ");
+  const authors = it.authors ? `<span class="muted"> — ${escapeHtml(it.authors)}</span>` : "";
+
+  return `<li>
+    <div><strong>${escapeHtml(it.title || "(no title)")}</strong>${authors}</div>
+    <div class="muted">${escapeHtml(meta)}${links ? ` · ${links}` : ""}</div>
+  </li>`;
+}
+
+function renderPublications(items, { query = "", year = "", view = "year" } = {}) {
   const q = query.trim().toLowerCase();
   const filtered = items.filter((it) => {
     const y = it.year || "";
@@ -86,24 +162,30 @@ function renderPublications(items, { query = "", year = "" } = {}) {
 
   els.pubCount.textContent = `${filtered.length} items`;
 
-  els.pubList.innerHTML = filtered
-    .slice(0, window.__UI_MAX || 50)
-    .map((it) => {
-      const doiLink = it.doi ? `https://doi.org/${encodeURIComponent(it.doi)}` : "";
-      const links = [
-        it.url ? `<a href="${escapeHtml(it.url)}" target="_blank" rel="noreferrer">link</a>` : "",
-        doiLink ? `<a href="${escapeHtml(doiLink)}" target="_blank" rel="noreferrer">doi</a>` : "",
-      ].filter(Boolean).join(" · ");
+  const visible = filtered.slice(0, window.__UI_MAX || 50);
+  const isList = els.pubList.tagName === "OL" || els.pubList.tagName === "UL";
 
-      const meta = [it.venue, it.year].filter(Boolean).join(" · ");
-      const authors = it.authors ? `<span class="muted"> — ${escapeHtml(it.authors)}</span>` : "";
-
-      return `<li>
-        <div><strong>${escapeHtml(it.title || "(no title)")}</strong>${authors}</div>
-        <div class="muted">${escapeHtml(meta)}${links ? ` · ${links}` : ""}</div>
-      </li>`;
-    })
-    .join("");
+  if (view === "theme" && !isList) {
+    // group by research thread, preserving year order within groups
+    const groups = new Map();
+    for (const it of visible) {
+      const theme = classifyPub(it);
+      if (!groups.has(theme.key)) groups.set(theme.key, { theme, items: [] });
+      groups.get(theme.key).items.push(it);
+    }
+    const order = [...PUB_THEMES, OTHER_THEME].map((t) => t.key);
+    const sorted = [...groups.values()].sort(
+      (a, b) => order.indexOf(a.theme.key) - order.indexOf(b.theme.key)
+    );
+    els.pubList.innerHTML = sorted.map(({ theme, items: list }) => `
+      <div class="pub-group">
+        <h3 class="pub-group-title">${escapeHtml(themeLabel(theme))} <span class="muted">(${list.length})</span></h3>
+        <ol class="publist">${list.map(pubItemHtml).join("")}</ol>
+      </div>`).join("");
+  } else {
+    const lis = visible.map(pubItemHtml).join("");
+    els.pubList.innerHTML = isList ? lis : `<ol class="publist">${lis}</ol>`;
+  }
 
   // export (client-side)
   const blob = new Blob([JSON.stringify(filtered, null, 2)], { type: "application/json" });
@@ -160,10 +242,15 @@ async function boot() {
   window.__UI_MAX = config?.ui?.maxItemsPerSection ?? 50;
 
   const lab = config.lab ?? {};
-  els.labName.textContent = lab.name_ja || lab.name_en || "Lab";
-  els.labTagline.textContent = lab.tagline || "";
-  els.heroTitle.textContent = lab.name_ja || lab.name_en || "Lab";
-  els.footerLab.textContent = lab.name_en || lab.name_ja || "Lab";
+  // Elements with data-static keep their hardcoded (English) HTML content
+  const setDynamic = (el, value) => {
+    if (el && !el.hasAttribute("data-static")) el.textContent = value;
+  };
+  const name = LANG === "ja" ? (lab.name_ja || lab.name_en) : (lab.name_en || lab.name_ja);
+  setDynamic(els.labName, name || "Lab");
+  setDynamic(els.labTagline, lab.tagline || "");
+  setDynamic(els.heroTitle, name || "Lab");
+  setDynamic(els.footerLab, lab.name_en || lab.name_ja || "Lab");
   els.yearNow.textContent = String(new Date().getFullYear());
 
   const rmUrl = lab.social?.researchmap || "https://researchmap.jp/";
@@ -227,9 +314,15 @@ async function boot() {
   renderProjects(projects);
 
   // interactions
-  const updateFilters = () => renderPublications(pubs, { query: els.searchInput.value, year: els.yearFilter.value });
+  const currentOpts = () => ({
+    query: els.searchInput.value,
+    year: els.yearFilter.value,
+    view: els.viewMode?.value || "year",
+  });
+  const updateFilters = () => renderPublications(pubs, currentOpts());
   els.searchInput.addEventListener("input", updateFilters);
   els.yearFilter.addEventListener("change", updateFilters);
+  els.viewMode?.addEventListener("change", updateFilters);
 
   // refresh button forces live
   els.refreshBtn.addEventListener("click", async () => {
@@ -246,7 +339,7 @@ async function boot() {
       els.mProjects.textContent = String(projects2.length);
 
       fillYearFilter(pubs2);
-      renderPublications(pubs2, { query: els.searchInput.value, year: els.yearFilter.value });
+      renderPublications(pubs2, currentOpts());
       renderTalks(talks2);
       renderProjects(projects2);
 

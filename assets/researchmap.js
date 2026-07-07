@@ -102,9 +102,14 @@ async function fetchAllItems({ baseUrl, permalink, type, force = false }) {
 
 // ---- normalization (API fields vary; keep it defensive) ----
 
+// Prefer the page language (<html lang>): EN pages show English titles when available
+const PREFER_LANG = (typeof document !== "undefined" &&
+  (document.documentElement.lang || "").toLowerCase().startsWith("ja")) ? "ja" : "en";
+
 function text(field) {
   if (!field) return "";
   if (typeof field === "string") return field;
+  if (field[PREFER_LANG]) return field[PREFER_LANG];
   if (field.ja) return field.ja;
   if (field.en) return field.en;
   const k = Object.keys(field)[0];
@@ -114,7 +119,7 @@ function text(field) {
 function joinPeople(field) {
   // examples seen in community code: {ja:[{name:""}], en:[{name:""}]}
   if (!field || typeof field !== "object") return "";
-  const arr = field.ja || field.en || [];
+  const arr = field[PREFER_LANG] || field.ja || field.en || [];
   if (!Array.isArray(arr)) return "";
   return arr.map((x) => x?.name).filter(Boolean).join(", ");
 }

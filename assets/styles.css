@@ -300,6 +300,29 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   top:0;
 }
 
+/* Publications grouped by research thread */
+.pub-group{margin-top:14px}
+.pub-group:first-child{margin-top:4px}
+.pub-group-title{
+  margin:0 0 4px 0;
+  font-size:15px;
+  padding-bottom:6px;
+  border-bottom:1px solid var(--border);
+  color:var(--accent);
+}
+#pubList > p.muted{margin:8px 0 0}
+
+/* Collaborate section */
+.highlight-card{
+  border-left:4px solid var(--accent);
+  margin-bottom:18px;
+}
+.sub-head{
+  margin:22px 0 12px;
+  font-size:17px;
+}
+.grid-3 .card h4, .grid-2 .card h4{margin:0 0 8px 0;font-size:15px}
+
 /* Grid helpers */
 .grid-2 h4, .grid-3 h4{
   margin:0 0 10px 0;
