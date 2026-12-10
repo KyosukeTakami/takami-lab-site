@@ -197,6 +197,8 @@ details.more summary:hover{text-decoration:underline}
 .vision-statement{
   font-size:clamp(20px,2.6vw,26px);font-weight:650;line-height:1.35;margin:8px 0 14px;max-width:860px
 }
+/* JA: break only at <wbr> phrase boundaries and balance the lines */
+.vision-statement:lang(ja){word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
 .vision-grid{margin-top:24px}
 .status-label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
