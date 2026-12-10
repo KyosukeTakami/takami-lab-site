@@ -149,3 +149,137 @@ export function multiscaleFigureHtml(lang = "en") {
 
   return svg;
 }
+
+// ---------------------------------------------------------------------------
+// Hero concept figure: nested scales (individual ⊂ collective ⊂ societal) with
+// people and AI coexisting at every scale. Each circle links to its research
+// theme card (#theme-<scale>). Pure function, pre-rendered by build_static.mjs.
+// ---------------------------------------------------------------------------
+const CF = {
+  en: {
+    title: "Research overview: three nested scales where people and AI coexist",
+    desc: "Three nested circles. Inner: the individual scale (cognition, learning), where a learner and an AI are compared. Middle: the collective scale (classrooms, peer networks), where people and AI agents are connected. Outer: the societal scale (schools, institutions, society).",
+    caption: ["We explore human learning and AI across three scales: individuals, groups, and society."],
+    human: "Person",
+    agent: "AI",
+    hint: "Select a circle to see each research theme",
+    go: "Research theme: ",
+    scales: {
+      societal: ["Societal", "Schools · Institutions · Society"],
+      collective: ["Collective", "Classrooms · Peer networks"],
+      individual: ["Individual", "Cognition · Learning"],
+    },
+  },
+  ja: {
+    title: "研究の全体像：人とAIが共存する、個人・集団・社会の3つのスケール",
+    desc: "3つの入れ子の円。内側は個人のスケール（認知・個性・学習）で、学習者とAIを比べて確かめる様子。中間は集団のスケール（教室・仲間・AIエージェント）で、人とAIエージェントがつながる様子。外側は社会のスケール（学校・制度・社会）。",
+    caption: ["個人・集団・社会の", "3つのスケールで、", "人の学びと", "AIの関わりを", "探究しています。"],
+    human: "人",
+    agent: "AI",
+    hint: "円を選ぶと各研究テーマへ移動します",
+    go: "研究テーマ：",
+    scales: {
+      societal: ["社会規模の学習システム", "学校・制度・社会"],
+      collective: ["集団の知能", "教室・仲間・AIエージェント"],
+      individual: ["個人の知能", "認知・個性・学習"],
+    },
+  },
+};
+
+const CX = 220;
+const CF_SCALES = [
+  { key: "societal", r: 206, labelY: [46, 64] },
+  { key: "collective", r: 146, labelY: [104, 122] },
+  { key: "individual", r: 84, labelY: [178, 196] },
+];
+
+const f1 = (n) => Math.round(n * 10) / 10;
+const polar = (r, deg) => [f1(CX + r * Math.cos((deg * Math.PI) / 180)), f1(CX + r * Math.sin((deg * Math.PI) / 180))];
+
+function person(x, y, s = 1) {
+  return `<g class="cf-person"><circle cx="${f1(x)}" cy="${f1(y - 7 * s)}" r="${f1(4.6 * s)}"/>` +
+    `<path d="M${f1(x - 8 * s)},${f1(y + 9 * s)} C${f1(x - 8 * s)},${f1(y - 1 * s)} ${f1(x + 8 * s)},${f1(y - 1 * s)} ${f1(x + 8 * s)},${f1(y + 9 * s)} Z"/></g>`;
+}
+
+function aiAgent(x, y, s = 1) {
+  return `<g class="cf-ai">` +
+    `<line x1="${f1(x)}" y1="${f1(y - 8 * s)}" x2="${f1(x)}" y2="${f1(y - 12 * s)}" stroke-width="${f1(1.4 * s)}"/>` +
+    `<circle cx="${f1(x)}" cy="${f1(y - 12.5 * s)}" r="${f1(1.6 * s)}"/>` +
+    `<rect x="${f1(x - 8 * s)}" y="${f1(y - 8 * s)}" width="${f1(16 * s)}" height="${f1(16 * s)}" rx="${f1(4 * s)}"/>` +
+    `<circle class="cf-ai-eye" cx="${f1(x - 3.5 * s)}" cy="${f1(y - 1 * s)}" r="${f1(1.7 * s)}"/>` +
+    `<circle class="cf-ai-eye" cx="${f1(x + 3.5 * s)}" cy="${f1(y - 1 * s)}" r="${f1(1.7 * s)}"/></g>`;
+}
+
+function school(x, y, s = 1) {
+  return `<g class="cf-school">` +
+    `<polygon points="${f1(x - 12 * s)},${f1(y - 4 * s)} ${f1(x)},${f1(y - 13 * s)} ${f1(x + 12 * s)},${f1(y - 4 * s)}"/>` +
+    `<rect x="${f1(x - 10 * s)}" y="${f1(y - 4 * s)}" width="${f1(20 * s)}" height="${f1(14 * s)}"/>` +
+    `<rect class="cf-school-door" x="${f1(x - 2.5 * s)}" y="${f1(y + 3 * s)}" width="${f1(5 * s)}" height="${f1(7 * s)}"/></g>`;
+}
+
+const CF_MOTIF = {
+  societal() {
+    // schools around the outer ring, linked into one system, with AI in between
+    const r = 176;
+    const [ax, ay] = polar(r, 210);
+    const [bx, by] = polar(r, 330);
+    let s = `<path class="cf-link" d="M${ax},${ay} A${r},${r} 0 1 0 ${bx},${by}"/>`;
+    for (const deg of [210, 170, 130, 90, 50, 10, 330]) s += school(...polar(r, deg));
+    for (const deg of [150, 30]) s += aiAgent(...polar(r, deg), 0.7);
+    return s;
+  },
+  collective() {
+    // a classroom network of people and AI agents
+    const r = 114;
+    const nodes = [210, 180, 150, 120, 90, 60, 30, 0, 330].map((deg) => ({ deg, p: polar(r, deg), ai: deg === 150 || deg === 30 }));
+    const at = (deg) => nodes.find((n) => n.deg === deg).p;
+    const edges = [];
+    for (let i = 0; i < nodes.length - 1; i++) edges.push([nodes[i].deg, nodes[i + 1].deg]);
+    edges.push([150, 90], [90, 30]);
+    let s = edges.map(([a, b]) => {
+      const [x1, y1] = at(a), [x2, y2] = at(b);
+      return `<line class="ms-edge" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+    }).join("");
+    for (const n of nodes) s += n.ai ? aiAgent(n.p[0], n.p[1], 0.85) : person(n.p[0], n.p[1], 0.8);
+    return s;
+  },
+  individual() {
+    // a learner and an AI, compared with each other
+    const y = 250;
+    return `<line class="cf-compare" x1="207" y1="${y - 2}" x2="233" y2="${y - 2}" marker-start="url(#cf-head)" marker-end="url(#cf-head)"/>` +
+      person(190, y, 1.3) + aiAgent(250, y, 1.3);
+  },
+};
+
+export function conceptFigureHtml(lang = "en") {
+  const t = CF[lang] || CF.en;
+  const scales = CF_SCALES.map((sc) => {
+    const [label, sub] = t.scales[sc.key];
+    return `
+    <a class="cf-scale cf-${sc.key}" href="#theme-${sc.key}" aria-label="${esc(t.go + label)}">
+      <circle class="cf-disk" cx="${CX}" cy="${CX}" r="${sc.r}"/>
+      ${CF_MOTIF[sc.key]()}
+      <text class="cf-label" x="${CX}" y="${sc.labelY[0]}" text-anchor="middle">${esc(label)}</text>
+      <text class="cf-sub" x="${CX}" y="${sc.labelY[1]}" text-anchor="middle">${esc(sub)}</text>
+    </a>`;
+  }).join("");
+
+  return `
+  <svg class="cf-figure" viewBox="0 0 440 440" role="group" aria-labelledby="cfTitle cfDesc" xmlns="http://www.w3.org/2000/svg">
+    <title id="cfTitle">${esc(t.title)}</title>
+    <desc id="cfDesc">${esc(t.desc)}</desc>
+    <defs>
+      <marker id="cf-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+        <path class="cf-head" d="M0,0 L10,5 L0,10 z"/>
+      </marker>
+    </defs>${scales}
+  </svg>
+  <figcaption class="cf-caption">
+    <span class="cf-caption-text">${t.caption.map(esc).join("<wbr>")}</span>
+    <span class="cf-legend">
+      <span class="cf-key"><svg width="16" height="18" viewBox="0 0 18 20" aria-hidden="true">${person(9, 11, 0.8)}</svg>${esc(t.human)}</span>
+      <span class="cf-key"><svg width="16" height="18" viewBox="0 0 18 20" aria-hidden="true">${aiAgent(9, 12, 0.75)}</svg>${esc(t.agent)}</span>
+      <span class="cf-hint">${esc(t.hint)}</span>
+    </span>
+  </figcaption>`;
+}
