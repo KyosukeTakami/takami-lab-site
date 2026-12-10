@@ -52,24 +52,32 @@ The site uses a **cache-first + live-fallback** strategy:
 ├── index.html / ja.html                  # Home page (EN / JA), static text + JS-rendered sections
 ├── publications.html / publications-ja.html  # All publications, talks, awards (researchmap)
 ├── join.html                             # Detailed Japanese join guide
+├── projects/<slug>(-ja).html             # GENERATED project pages (do not edit by hand)
+├── templates/project-page.html           # Project page template
 ├── site.config.json                      # Lab info, links, researchmap settings
 ├── sitemap.xml, robots.txt
 ├── assets/
-│   ├── app.js            # UI logic: renders manual content + researchmap data, filters, theme, mobile nav
+│   ├── app.js            # Browser: re-renders sections with latest data, filters, theme, mobile nav, BibTeX copy
+│   ├── render.js         # PURE HTML renderers shared by app.js and scripts/build_static.mjs
 │   ├── researchmap.js    # loadConfig / loadContent / loadCachedData / fetchLiveData / normalizeItems
 │   ├── figure.js         # Multiscale framework SVG (theme-aware, EN/JA labels)
 │   └── styles.css
 ├── data/
 │   ├── *.json            # MANUAL content (news, selected-publications, research-themes, people,
 │   │                     #   featured-projects, resources, infrastructure, academic-service) — bilingual {en, ja}
+│   ├── project-pages/    # MANUAL project page data (_template.json documents all fields)
 │   └── researchmap/      # AUTO cache written only by scripts/fetch_researchmap.mjs
 ├── scripts/fetch_researchmap.mjs   # keeps previous cache per type on failure
+├── scripts/build_static.mjs       # validate data, pre-render HTML between <!-- static:NAME --> markers, project pages, sitemap
+├── scripts/check_site.mjs         # internal link/anchor check (--external for outbound links)
 └── .github/workflows/update-researchmap.yml  # daily sync
 ```
 
 Manual data files and the researchmap cache are strictly separated; never write manual content into `data/researchmap/`.
 Do not add unverifiable facts (publications, members, URLs, equipment status) to the manual data files.
-Bump the `?v=` query in HTML (and the imports in app.js) when changing CSS/JS.
+After changing data, render.js, figure.js, templates or HTML, run `node scripts/build_static.mjs` and `node scripts/check_site.mjs`.
+Never edit content between `<!-- static:NAME -->` markers by hand (it is overwritten). To bust caches, change `meta.assetVersion` in site.config.json and rebuild.
+keyFinding/contribution/keyResults require `evidence.source`; figures must be real paper figures in assets/figures/.
 
 ### Key Modules
 

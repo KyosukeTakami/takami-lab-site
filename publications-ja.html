@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/publications-ja.html" />
   <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261210" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261210b" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 </head>
 <body>
@@ -64,7 +64,7 @@
       <h1>業績・講演・受賞</h1>
       <p class="muted" style="max-width:760px">
         一覧は <a class="link" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a> から自動同期しています
-        （<strong id="mPapers">–</strong> 件の論文 · <strong id="mTalks">–</strong> 件の講演 · <strong id="mProjects">–</strong> 件の研究課題）。
+        （<strong id="mPapers"><!-- static:stat-papers -->54<!-- /static:stat-papers --></strong> 件の論文 · <strong id="mTalks"><!-- static:stat-talks -->23<!-- /static:stat-talks --></strong> 件の講演 · <strong id="mProjects"><!-- static:stat-projects -->4<!-- /static:stat-projects --></strong> 件の研究課題）。
         代表的な研究は <a class="link" href="ja.html#publications">代表論文</a> をご覧ください。
       </p>
       <div class="section-actions" style="margin-top:10px">
@@ -80,7 +80,7 @@
           <label class="visually-hidden" for="searchInput">論文を検索</label>
           <input class="input" id="searchInput" type="search" placeholder="タイトル・会議名・著者・年で検索（Ctrl+K）" />
           <label class="visually-hidden" for="yearFilter">発表年で絞り込み</label>
-          <select class="select" id="yearFilter"><option value="">全ての年</option></select>
+          <select class="select" id="yearFilter"><!-- static:year-options --><option value="">全ての年</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><!-- /static:year-options --></select>
           <label class="visually-hidden" for="viewMode">表示方法</label>
           <select class="select" id="viewMode">
             <option value="year">年順</option>
@@ -90,21 +90,307 @@
       </div>
       <div class="card">
         <div class="list-head">
-          <span class="muted small" id="pubCount" role="status">– 件</span>
+          <span class="muted small" id="pubCount" role="status"><!-- static:pub-count -->54 件<!-- /static:pub-count --></span>
           <a class="link small" id="pubExport" href="#" download="publications.json">JSONエクスポート</a>
         </div>
-        <div id="pubList"><p class="muted">読み込み中…</p></div>
+        <div id="pubList"><!-- static:pub-list --><ol class="publist"><li>
+    <div><strong>Same Score, Different Needs: Response-Type-Based Learner Profiling at Scale Using Japan’s National Assessment of Academic Ability</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Yuka Tateisi, Yusuke Miyao</div>
+    <div class="muted">17th International Conference on Learning Analytics &amp; Knowledge (LAK27) accepted in Main conference Full paper (overall acceptance rate of 25.9%) · 2027</div>
+  </li><li>
+    <div><strong>Aggregated-Only, Local-First AI for Teacher Workshops: A Municipal Deployment of a Well-Being Data Dashboard with an LLM Assistant</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Kzuki Niwayama</div>
+    <div class="muted">Companion Proceedings of 17th International Conference on Learning Analytics &amp; Knowledge (LAK27) accepted in Practitioner Track · 2027</div>
+  </li><li>
+    <div><strong>How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment</strong></div>
+    <div class="pub-authors">Boxuan Ma, Huiyong Li, Li Chen, Yiling Dai, Gen Li, Wei Shi, <strong class="author-pi">Kyosuke Takami</strong>, Shin&#039;ichi Konomi</div>
+    <div class="muted">17th International Conference on Learning Analytics &amp; Knowledge (LAK27) accepted in Main conference Full paper (overall acceptance rate of 25.9%) · 2027</div>
+  </li><li>
+    <div><strong>Knowing Isn’t What You Think: Designing a Dashboard for Supporting Knowledge Monitoring</strong></div>
+    <div class="pub-authors">Li Chen, Gen Li, Boxuan Ma, Ryota Yamamoto, <strong class="author-pi">Kyosuke Takami</strong>, Xuewang Geng, Masanori Yamada, Atsushi, Shimada</div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE2026) · 2026</div>
+  </li><li>
+    <div><strong>Privacy-Preserving LLM-Assisted Learning Analytics with Natural Language Interfaces for Educational Data</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Boxuan Ma, Hiroaki Funayama, Li Chen, Kazuki Niwayama</div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE 2026) · 2026</div>
+  </li><li>
+    <div><strong>Investigating Oddness Annotation Ambiguity in LLM-Generated Stories for Elementary School Kanji Learning</strong></div>
+    <div class="pub-authors">Kento Yoshimura, Kouta Nakayama, Takashi Kodama, Momoka Furuhashi, <strong class="author-pi">Kyousuke Takami</strong></div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE 2026) · 2026</div>
+  </li><li>
+    <div><strong>CodeExemplar: Example-Based Scaffolding for Introductory Programming in the GenAI Era</strong></div>
+    <div class="pub-authors">Boxuan Ma, <strong class="author-pi">Kyosuke Takami</strong>, Shin&#039;Ichi Konomi</div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE 2026) · 2026</div>
+  </li><li>
+    <div><strong>CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice</strong></div>
+    <div class="pub-authors">Boxuan Ma, Huiyong Li, <strong class="author-pi">Kyosuke Takami</strong>, Shin&#039;Ichi Konomi</div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE 2026) · 2026</div>
+  </li><li>
+    <div><strong>Investigating Learner-Aware Design of LLM-Generated Educational Feedback</strong></div>
+    <div class="pub-authors">Momoka Furuhashi, Kouta Nakayama, Noboru Kawai, Takashi Kodama, Saku Sugawara, <strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 · 2026 · <a href="https://aclanthology.org/2026.findings-aacl.4.pdf" target="_blank" rel="noreferrer">link</a></div>
+  </li><li>
+    <div><strong>How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?</strong></div>
+    <div class="pub-authors">Momoka Furuhashi, Kouta Nakayama, Takashi Kodama, Saku Sugawara, <strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference acceptance rate: 15.4%; 2,719 / 17,669 submissions) · 2026</div>
+  </li><li>
+    <div><strong>Beyond ICT Skills:Acceptance of Computer-Based Testing Among High School and University Students</strong></div>
+    <div class="pub-authors">Noboru Kawai, <strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">The 26 th International Conference on Advanced Learning Technologies (ICALT 2026) · 2026</div>
+  </li><li>
+    <div><strong>When Even Experts Disagree: Human-in-the-Loop Evaluation of LLM-Generated Hypotheses for Learning Analytics</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Rwitajit Majumdar, Brendan Flanagan</div>
+    <div class="muted">IEEE Access · 2026 · <a href="https://doi.org/10.1109/ACCESS.2026.3708316" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>From Rule-Based to LLM-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Masahiko Haruno</div>
+    <div class="muted">Artificial Intelligence in Education (AIED 2026), Accepted as SHORT paper (acceptance rate 15.3%) · 2026 · <a href="https://doi.org/10.1007/978-3-032-29760-0_42" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan&#039;s National Assessment of Academic Ability</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Yuka Tateisi, Satoshi Sekine, Yusuke Miyao</div>
+    <div class="muted">arXiv:2605.11663 (preprint) · 2026 · <a href="https://arxiv.org/abs/2605.11663v1" target="_blank" rel="noreferrer">link</a></div>
+  </li><li>
+    <div><strong>Which Feedback Works for Whom? Differential Effects of LLM-Generated Feedback Elements Across Learner Profiles</strong></div>
+    <div class="pub-authors">Momoka Furuhashi, Kouta Nakayama, Noboru Kawai, Takashi Kodama, Saku Sugawara, <strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">arXiv:2602.11650 (preprint) · 2026 · <a href="https://arxiv.org/abs/2602.11650v1" target="_blank" rel="noreferrer">link</a></div>
+  </li><li>
+    <div><strong>Pilot Study of Self-explanation Based Automate Stuck Point Detection and Personalized Feed-back Recommendation by Educational eXplainable AI Tool in Middle School Math Classes</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Ryosuke Nakamoto, Yiling Dai, Brendan Flanagan, Hiroaki Ogata</div>
+    <div class="muted">Artificial Intelligence in Education, Practitioners Industry and Policy (PIP) track, AIED 2025 · 2025 · <a href="https://doi.org/10.1007/978-3-031-99261-2_11" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Evaluating Local LLMs on Japanese National University Entrance Examination Dataset in Comparison with Student Performance</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Satoshi Sekine, Yusuke Miyao</div>
+    <div class="muted">Proceedings of the 18th International Conference on Educational Data Mining , Palermo, Italy · 2025 · <a href="https://doi.org/10.5281/zenodo.15870238" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Examining motivational factors influencing self-explanation quality and mathematics achievement in online learning for junior high students</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Interactive Learning Environments · 2025 · <a href="https://doi.org/10.1080/10494820.2025.2484659" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Do personal recommendations need to be personalized? Investigating the relationships between student differences and educational recommendations</strong></div>
+    <div class="pub-authors">Yiling Dai, Heinz Ulrich Hoppe, Brendan Flanagan, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Smart Learning Environments · 2024 · <a href="https://doi.org/10.1186/s40561-024-00349-y" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Utilization of Japanese Public Educational Data by Retrieval Augmented Generation for Policy Research</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">32nd International Conference on Computers in Education Conference Proceedings (ICCE 2024) · 2024</div>
+  </li><li>
+    <div><strong>Social and Emotional Modes of Learning Within Digital Ecosystems: Emerging Research Agendas</strong></div>
+    <div class="pub-authors">Ola Erstad, Miroslava Černochová, Gerald Knezek, Takahisa Furuta, <strong class="author-pi">Kyosuke Takami</strong>, Changhao Liang</div>
+    <div class="muted">Technology, Knowledge and Learning · 2024 · <a href="https://doi.org/10.1007/s10758-024-09775-w" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>LLM-jp: A Cross-organizational Project for the Research and Development of Fully Open Japanese LLMs</strong></div>
+    <div class="pub-authors">LLM-jp, :, Akiko Aizawa, Eiji Aramaki, Bowen Chen, Fei Cheng, Hiroyuki Deguchi, Rintaro Enomoto, Kazuki Fujii, Kensuke Fukumoto, Takuya Fukushima, Namgi Han, Yuto Harada, Chikara Hashimoto, Tatsuya Hiraoka, Shohei Hisada, Sosuke Hosokawa, Lu Jie, Keisuke Kamata, Teruhito Kanazawa, Hiroki Kanezashi, Hiroshi Kataoka, Satoru Katsumata, Daisuke Kawahara, Seiya Kawano, Atsushi Keyaki, Keisuke Kiryu, Hirokazu Kiyomaru, Takashi Kodama, Takahiro Kubo, Yohei Kuga, Ryoma Kumon, Shuhei Kurita, Sadao Kurohashi, Conglong Li, Taiki Maekawa, Hiroshi Matsuda, Yusuke Miyao, Kentaro Mizuki, Sakae Mizuki, Yugo Murawaki, Ryo Nakamura, Taishi Nakamura, Kouta Nakayama, Tomoka Nakazato, Takuro Niitsuma, Jiro Nishitoba, Yusuke Oda, Hayato Ogawa, Takumi Okamoto, Naoaki Okazaki, Yohei Oseki, Shintaro Ozaki, Koki Ryu, Rafal Rzepka, Keisuke Sakaguchi, Shota Sasaki, Satoshi Sekine, Kohei Suda, Saku Sugawara, Issa Sugiura, Hiroaki Sugiyama, Hisami Suzuki, Jun Suzuki, Toyotaro Suzumura, Kensuke Tachibana, Yu Takagi, <strong class="author-pi">Kyosuke Takami</strong>, Koichi Takeda, Masashi Takeshita, Masahiro Tanaka, Kenjiro Taura, Arseny Tolmachev, Nobuhiro Ueda, Zhen Wan, Shuntaro Yada, Sakiko Yahata, Yuya Yamamoto, Yusuke Yamauchi, Hitomi Yanaka, Rio Yokota, Koichiro Yoshino</div>
+    <div class="muted">arXiv:2407.03963 (preprint) · 2024 · <a href="http://arxiv.org/abs/2407.03963v1" target="_blank" rel="noreferrer">link</a></div>
+  </li><li>
+    <div><strong>Co-designing Data-Driven Educational Technology and Practice: Reflections from the Japanese Context</strong></div>
+    <div class="pub-authors">Hiroaki Ogata, Changhao Liang, Yuko Toyokawa, Chia-Yu Hsu, Kohei Nakamura, Taisei Yamauchi, Brendan Flanagan, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Izumi Horikoshi, Rwitajit Majumdar</div>
+    <div class="muted">Technology, Knowledge and Learning · 2024 · <a href="https://link.springer.com/content/pdf/10.1007/s10758-024-09759-w.pdf" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.1007/s10758-024-09759-w" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Rephrasing “Social Emotional Learning” using Quantitative Text Analysis</strong></div>
+    <div class="pub-authors">Takahisa Furuta, Ola Erstad, Gerald Knezek, Anantha Duraia, <strong class="author-pi">Kyosuke Takami</strong>, Changhao Liang</div>
+    <div class="muted">EdMedia+ Innovate Learning · 2024</div>
+  </li><li>
+    <div><strong>Auto-Scoring of Math Self-Explanations by Combining Visual and Language Analysis</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">The 24th International Conference on Advanced Learning Technologies (ICALT 2024) · 2024</div>
+  </li><li>
+    <div><strong>An Automated Impasse Detection System Based on the Analysis of Self- Explanations in Mathematics [Best Student Paper Nomination]]</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">The 24th International Conference on Advanced Learning Technologies (ICALT 2024) · 2024</div>
+  </li><li>
+    <div><strong>Evaluating the Effectiveness of Bayesian Knowledge Tracing Model-Based Explainable Recommender</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Brendan Flanagan, Yiling Dai, Hiroaki Ogata</div>
+    <div class="muted">International Journal of Distance Education Technologies · 2024 · <a href="https://www.igi-global.com/viewtitle.aspx?TitleId=337600" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.4018/ijdet.337600" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Integrating self-explanation and operational data for impasse detection in mathematical learning.</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, Taisei Yamauchi, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Res. Pract. Technol. Enhanc. Learn. · 2024 · <a href="https://dblp.uni-trier.de/db/journals/rptel/rptel20.html#NakamotoFDYTO24" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.58459/rptel.2025.20019" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Personality-based tailored explainable recommendation for trustworthy smart learning system in the age of artificial intelligence</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Brendan Flanagan, Yiling Dai, Hiroaki Ogata</div>
+    <div class="muted">Smart Learning Environments · 2023 · <a href="https://doi.org/10.1186/s40561-023-00282-6" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Exploring ChatGPT Performance on PISA Multiple Choice Sample Questions Comparing English and Japanese Expression</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong></div>
+    <div class="muted">The workshop “The Applications of Generative Artificial Intelligence (GAI) in Education” of the 31st International Conference on Computers in Education (ICCE 2023) · 2023</div>
+  </li><li>
+    <div><strong>Improved Automated Labeling of Mathematical Exercises in Japanese</strong></div>
+    <div class="pub-authors">Taisei Yamauchi, Ryosuke Nakamoto, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Brendan Flanagan, Hiroaki Ogata</div>
+    <div class="muted">31th International Conference on Computers in Education Conference Proceedings 2023 · 2023</div>
+  </li><li>
+    <div><strong>Matching Intervention Messages Considering Complex Personality Types of High School Students</strong></div>
+    <div class="pub-authors">Taisei Yamauchi, Yuta Nakamizo, <strong class="author-pi">Kyosuke Takami</strong>, Rwitajit Majumdar, Hiroaki Ogata</div>
+    <div class="muted">31th International Conference on Computers in Education Conference Proceedings 2023 · 2023</div>
+  </li><li>
+    <div><strong>Enhancing Self-Explanation Learning through a Real-Time Feedback System: An Empirical Evaluation Study</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, Taisei Yamauchi, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Sustainability · 2023 · <a href="https://www.mdpi.com/2071-1050/15/21/15577/pdf" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.3390/su152115577" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Enhancing Automated Scoring of Math Self-Explanation Quality Using LLM-Generated Datasets: A Semi-Supervised Approach</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Taisei Yamauchi, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Computers · 2023 · <a href="https://www.mdpi.com/2073-431X/12/11/217/pdf" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.3390/computers12110217" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Automated labeling of PDF mathematical exercises with word N-grams VSM classification</strong></div>
+    <div class="pub-authors">Taisei Yamauchi, Brendan Flanagan, Ryosuke Nakamoto, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Smart Learning Environments · 2023 · <a href="https://link.springer.com/content/pdf/10.1186/s40561-023-00271-9.pdf" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.1186/s40561-023-00271-9" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Beyond recommendation acceptance: explanation’s learning effects in a math recommender system</strong></div>
+    <div class="pub-authors">Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Brendan Flanagan, Hiroaki Ogata</div>
+    <div class="muted">Research and Practice in Technology Enhanced Learning · 2023 · <a href="https://rptel.apsce.net/index.php/RPTEL/article/download/2024-19020/2024-19020" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.58459/rptel.2024.19020" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>EXAIT: Educational eXplainable Artificial Intelligent Tools for personalized learning</strong></div>
+    <div class="pub-authors">Hiroaki Ogata, Brendan Flanagan, <strong class="author-pi">Kyosuke Takami</strong>, Yiling Dai, Ryosuke Nakamoto, Kensuke Takii</div>
+    <div class="muted">Research and Practice in Technology Enhanced Learning · 2023 · <a href="https://rptel.apsce.net/index.php/RPTEL/article/download/2024-19019/2024-19019" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.58459/rptel.2024.19019" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Unsupervised techniques for generating a standard sample self-explanation answer with knowledge components in a math quiz</strong></div>
+    <div class="pub-authors">Ryosuke Nakamoto, Brendan Flanagan, Yiling Dai, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">Research and Practice in Technology Enhanced Learning · 2023 · <a href="https://rptel.apsce.net/index.php/RPTEL/article/download/2024-19016/2024-19016" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.58459/rptel.2024.19016" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Learning with Explainable AI-Recommendations at School: Extracting Patterns of Self-directed Learning from Learning Logs [Best Full Paper Nomination]</strong></div>
+    <div class="pub-authors">Rwitajit Majumdar, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki Ogata</div>
+    <div class="muted">The 23rd International Conference on Advanced Learning Technologies (ICALT 2023) · 2023</div>
+  </li><li>
+    <div><strong>Toward Trustworthy Explainable Recommendation: Personality Based Tailored Explanation for Improving E-learning Engagements and Motivation to Learn</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Brendan Flanagan, Yiling Dai, Hiroaki Ogata</div>
+    <div class="muted">Companion Proceedings 13th International Conference on Learning Analytics &amp; Knowledge (LAK23) · 2023</div>
+  </li><li>
+    <div><strong>Fusion of Explainable Recommender System and Open Learner Model</strong></div>
+    <div class="pub-authors">Yiling Dai, Brendan Flanagan, <strong class="author-pi">Kyosuke Takami</strong>, Hiroaki, Ogata</div>
+    <div class="muted">Companion Proceedings 13th International Conference on Learning Analytics &amp; Knowledge (LAK23) · 2023</div>
+  </li><li>
+    <div><strong>Automated Test Set Quiz Maker Optimizing Solving Time and Parameters of Bayesian Knowledge Tracing Model Extracted from Learning Log</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke TAKAMI</strong>, Gou MIYABEb, Brendan FLANAGANa, Hiroaki OGATA</div>
+    <div class="muted">30th International Conference on Computers in Education Conference Proceedings · 2022</div>
+  </li><li>
+    <div><strong>Nudge Messages for E-Learning Engagement and Student’s Personality Traits: Effects and Implication for Personalization</strong></div>
+    <div class="pub-authors">Taisei YAMAUCHI, <strong class="author-pi">Kyosuke TAKAMI</strong>, Brendan FLANAGAN, Hiroaki OGATA</div>
+    <div class="muted">30th International Conference on Computers in Education Conference Proceedings · 2022</div>
+  </li><li>
+    <div><strong>Investigation on Practical Effects of the Explanation in a K-12 Math Recommender System</strong></div>
+    <div class="pub-authors">Yiling DAI, <strong class="author-pi">Kyosuke TAKAMI</strong>, Brendan FLANAGAN, Hiroaki OGATA</div>
+    <div class="muted">30th International Conference on Computers in Education Conference Proceedings · 2022</div>
+  </li><li>
+    <div><strong>An Automatic Self-explanation Sample Answer Generation with Knowledge Components in a Math Quiz</strong></div>
+    <div class="pub-authors">Nakamoto, R, Flanagan, B, Dai, Y, Takami, K, Ogata, H</div>
+    <div class="muted">International Conference on Artificial Intelligence in Education (AIED 2022) · 2022 · <a href="https://doi.org/10.1007/978-3-031-11647-6_46" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Educational Explainable Recommender Usage and its Effectiveness in High School Summer Vacation Assignment</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Yiling Dai, Brendan Flanagan, Hiroaki Ogata</div>
+    <div class="muted">LAK22: 12th International Learning Analytics and Knowledge Conference · 2022 · <a href="https://dl.acm.org/doi/pdf/10.1145/3506860.3506882" target="_blank" rel="noreferrer">link</a> · <a href="https://doi.org/10.1145/3506860.3506882" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Preliminary Personal Trait Prediction from High school Summer Vacation e-learning Behavior.</strong></div>
+    <div class="pub-authors">Takami, K, Flanagan, B, Majumdar, R, Ogata, H</div>
+    <div class="muted">Companion Proceedings of the 12th International Conference on Learning Analytics and Knowledge. · 2022</div>
+  </li><li>
+    <div><strong>Interpretable Math Quiz Recommender System for Japanese High School Students.</strong></div>
+    <div class="pub-authors">Dai, Y, Flanagan, B, Takami, K, Ogata, H</div>
+    <div class="muted">Companion Proceedings of the 12th International Conference on Learning Analytics and Knowledge. · 2022</div>
+  </li><li>
+    <div><strong>Toward Educational Explainable Recommender System: Explanation Generation based on Bayesian Knowledge Tracing Parameters.</strong></div>
+    <div class="pub-authors">Takami, K., Flanagan, B., Dai, Y., Ogata, H.</div>
+    <div class="muted">29th International Conference on Computers in Education Conference Proceedings. · 2021</div>
+  </li><li>
+    <div><strong>Identifying Students’ Stuck Points Using Self-Explanations and Pen Stroke Data in a Mathematics Quiz.</strong></div>
+    <div class="pub-authors">Nakamoto R., Flanagan B., Takami K., Dai Y., Ogata H.</div>
+    <div class="muted">29th International Conference on Computers in Education Conference Proceedings. · 2021</div>
+  </li><li>
+    <div><strong>EXAIT: A Symbiotic Explanation Learning System</strong></div>
+    <div class="pub-authors">Brendan Flanagan, <strong class="author-pi">Kyosuke Takami</strong>, Kensuke Takii, Yiling Dai, Rwitajit Majumdar, Hiroaki Ogata</div>
+    <div class="muted">29TH INTERNATIONAL CONFERENCE ON COMPUTERS IN EDUCATION (ICCE 2021), VOL I · 2021</div>
+  </li><li>
+    <div><strong>CodeExemplar: Example-Based Scaffolding for Introductory Programming in the GenAI Era</strong></div>
+    <div class="pub-authors">Boxuan Ma, <strong class="author-pi">Kyosuke Takami</strong>, Shin&#039;Ichi Konomi</div>
+    <div class="muted">The 34th International Conference on Computers in Education (ICCE 2026) · 2020</div>
+  </li><li>
+    <div><strong>Dissociable behavioral and neural correlates for target-changing and conforming behaviors in interpersonal aggression</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Masahiko Haruno</div>
+    <div class="muted">eNeuro · 2020 · <a href="https://doi.org/10.1523/ENEURO.0273-19.2020" target="_blank" rel="noreferrer">doi</a></div>
+  </li><li>
+    <div><strong>Behavioral and functional connectivity basis for peer-influenced bystander participation in bullying.</strong></div>
+    <div class="pub-authors"><strong class="author-pi">Kyosuke Takami</strong>, Masahiko Haruno</div>
+    <div class="muted">Social cognitive and affective neuroscience · 2019 · <a href="https://doi.org/10.1093/scan/nsy109" target="_blank" rel="noreferrer">doi</a></div>
+  </li></ol><!-- /static:pub-list --></div>
       </div>
     </section>
 
     <section class="section" id="talks" aria-labelledby="talkTitle">
       <div class="section-head"><h2 id="talkTitle">講演・発表</h2></div>
-      <div class="card"><ol class="publist" id="talkList"><li class="muted">読み込み中…</li></ol></div>
+      <div class="card"><ol class="publist" id="talkList"><!-- static:talks --><li>
+      <div><strong>データとAIが変えるこれからの学校 国産教育AIエージェント社会実装に向けて</strong></div>
+      <div class="muted">関西教育ICT展 · 2026</div>
+    </li><li>
+      <div><strong>小学校漢字学習におけるLLM生成物語の「違和感」に関する類型化</strong></div>
+      <div class="muted">2026年度 人工知能学会全国大会（第40回） · 2026 · 吉村 賢人, 坂口 雄哉, 高見 享佑</div>
+    </li><li>
+      <div><strong>教育AIエージェントの社会実装に向けて</strong></div>
+      <div class="muted">New Education Expo 2026 in 東京 · 2026 · 高見享佑</div>
+    </li><li>
+      <div><strong>LLM による教育的フィードバックの生成と評価</strong></div>
+      <div class="muted">言語処理学会 第32回年次大会 発表論文集（2026年3月） · 2026 · 古橋 萌々香, 中山 功太, 児玉 貴志, 菅原 朔, 高見 享佑</div>
+    </li><li>
+      <div><strong>生成ＡＩが拓く教育未来 〜令和学校づくりに向けたＡＩ活用ステップと視点〜</strong></div>
+      <div class="muted">令和７年度 京都府総合教育センター研究発表会 · 2026 · 高見享佑</div>
+    </li><li>
+      <div><strong>「LAサイクルで考えるAI時代の教員データサイエンススキル」</strong></div>
+      <div class="muted">SIG3研究会「教員養成系大学を基軸としたLA実践導入に向けて～いま教師に求められる教育データの見取り～」 一般社団法人エビデンス駆動型教育研究協議会・ITコンソーシアム京都・法政大学情報メディア教育研究センター · 2025 · 高見享佑</div>
+    </li><li>
+      <div><strong>教育データサイエンスで解き明かす いじめ・不登校</strong></div>
+      <div class="muted">日本教育心理学会第 67 回総会 · 2025 · 高見享佑</div>
+    </li><li>
+      <div><strong>CBTにおける利用者体験の評価尺度に関する検討</strong></div>
+      <div class="muted">日本教育工学会 2025年秋季全国大会 · 2025 · 河井 昇, 高見 享佑</div>
+    </li><li>
+      <div><strong>Exploring Classroom Climate and Personality in Adolescent Social Networks: Implications for Anti-Bullying Interventions</strong></div>
+      <div class="muted">World Anti-Bullying Forum 2025 · 2025 · Kyosuke Takami, Masahiko Haruno</div>
+    </li><li>
+      <div><strong>AI時代の教育データ利活用による学びの可能性 ～研究と実践～ 趣旨説明 パネル・モデレーター</strong></div>
+      <div class="muted">国立教育政策研究所 令和６年度教育研究公開シンポジウム · 2024 · 高見享佑</div>
+    </li><li>
+      <div><strong>Digital Transformation and the Utilization of Educational Data in the Age of AI</strong></div>
+      <div class="muted">G20 Education Dialogue Education, Technology and Quality Growth in the Digital Era, Beijing, China · 2024 · Kyosuke Takami</div>
+    </li><li>
+      <div><strong>全国学力・学習状況調査問題による LLM 評価データセット構築に向けて</strong></div>
+      <div class="muted">日本教育工学会 2024年秋季全国大会 · 2024 · 高見享佑, 宮尾祐介, 関根聡, 相澤彰子, 黒橋禎夫</div>
+    </li><li>
+      <div><strong>教育データとAIが創る学びの可能性</strong></div>
+      <div class="muted">法政大学情報メディア教育研究センターシンポジウム2024 AIと教育 · 2024 · 高見享佑</div>
+    </li><li>
+      <div><strong>教育データサイエンス：データの利活用から見える学びの最前線</strong></div>
+      <div class="muted">私学マネジメント定例セミナー · 2024 · 高見享佑</div>
+    </li><li>
+      <div><strong>教育データサイエンス： AIとデータが導く未来の学び</strong></div>
+      <div class="muted">オンラインラーニングフォーラム2023 · 2023 · 高見享佑</div>
+    </li><li>
+      <div><strong>公教育データ・プラットフォームについて</strong></div>
+      <div class="muted">第4回SIG研究会（SIG1/5研究会 テーマ：「教育データプラットフォームの展開」 ） · 2023 · 高見享佑</div>
+    </li><li>
+      <div><strong>学習者の自己説明とAIの説明生成の共進化による教育学習支援環境EXAITの研究開発</strong></div>
+      <div class="muted">NEDO「AI NEXT FORUM 2023 -ビジネスとAI最新技術が出会う、新たなイノベーションが芽生える-」 · 2023 · 高見享佑</div>
+    </li><li>
+      <div><strong>AIを活用したラーニングアナリティクス研究と今後の展望</strong></div>
+      <div class="muted">New Education Expo 2022 in 東京 · 2022 · 高見享佑</div>
+    </li><li>
+      <div><strong>「ラーニングアナリティクスと説明できる AI」</strong></div>
+      <div class="muted">「ラーニングアナリティクスの研究と実践の最新動向」公開シンポジウム、 IT コンソーシアム京都 教育 DX 部会 および （一社）エビデンス駆動型教育研究協議会 共催 · 2022 · 高見享佑</div>
+    </li><li>
+      <div><strong>Dissociable Behavioral and Neural Correlates for Target-Changing and Conforming Behaviors in Experimental Bullying Situation</strong></div>
+      <div class="muted">World Anti-Bullying Forum 2021 · 2021 · Kyosuke Takami, Masahiko Haruno</div>
+    </li><li>
+      <div><strong>SNSによる問題事例とその対応 スマホ=学び</strong></div>
+      <div class="muted">大阪府「安全で安心な学校づくり推進事業」テーマ別研修会実践発表 · 2019 · 高見享佑</div>
+    </li><li>
+      <div><strong>Behavioral and Functional Connectivity Basis for Peer Influenced Bystander Participation in Bullying</strong></div>
+      <div class="muted">World Anti-Bullying Forum 2019 · 2019 · Kyosuke Takami, Masahiko Haruno</div>
+    </li><li>
+      <div><strong>国立教育政策研究所 令和７年度公開シンポジウム いま、なぜ教育データサイエンス教育か、そしてどう進めるか 第２部事例報告・ディスカッション ファシリテーター</strong></div>
+      <div class="muted"> · 高見享佑</div>
+    </li><!-- /static:talks --></ol></div>
     </section>
 
     <section class="section" id="awards" aria-labelledby="awardTitle">
       <div class="section-head"><h2 id="awardTitle">受賞</h2></div>
-      <div class="card"><ul class="service-list" id="awardList"></ul></div>
+      <div class="card"><ul class="service-list" id="awardList"><!-- static:awards --><li><strong>Honorable Mention Poster the 13th International Learning Analytics and Knowledge Conference (LAK23)</strong>
+          <div class="muted">“Toward Trustworthy Explainable Recommendation: Personality Based Tailored Explanation for Improving E-learning Engagements and Motivation to Learn” · SOCIETY for LEARNING ANALYTICS RESEARCH (SOLAR) · 2023</div></li><!-- /static:awards --></ul></div>
     </section>
   </main>
 
@@ -119,6 +405,6 @@
       <div class="muted">© <span id="yearNow"></span> 高見研究室（Takami Lab）· 大阪教育大学。業績データはresearchmapから同期しています。</div>
     </div>
   </footer>
-  <script type="module" src="assets/app.js?v=20261210"></script>
+  <script type="module" src="assets/app.js?v=20261210b"></script>
 </body>
 </html>

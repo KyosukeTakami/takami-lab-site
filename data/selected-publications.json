@@ -1,13 +1,19 @@
 {
-  "_comment": "Selected publications shown on the home page (manually maintained; NOT overwritten by researchmap sync). Array order = display order. status: published | accepted | preprint. peerReviewed distinguishes refereed work from preprints. Only add links (doi/paper/code/dataset/project) that actually exist. 'rmId' = researchmap published_papers id (used for cross-reference only). 'figure' = optional { src, alt_en, alt_ja } for a representative figure.",
+  "_comment": "Selected publications shown on the home page (manually maintained; NOT overwritten by researchmap sync). Array order = display order. status: published | accepted | preprint; peerReviewed distinguishes refereed work from preprints. Only add links that actually exist (links.paper / links.doi / links.code / links.dataset; links.funding = anchor of a featured project, e.g. #project-bridge). 'projectPage' = slug of data/project-pages/<slug>.json. keyFinding / contribution ({en, ja}) are rendered ONLY when 'evidence.source' records where the statement is verified (e.g., the paper abstract); never add unverified results. 'figure' = { src: 'assets/figures/<file>', width, height, alt: {en, ja}, caption: {en, ja}, credit } — hidden when absent; use only real figures from the paper (check the publisher's reuse terms). 'bibtex' = official BibTeX (ACL Anthology / arXiv / DOI content negotiation). 'rmId' = researchmap published_papers id.",
   "items": [
     {
       "id": "emnlp2026",
       "rmId": "54703047",
       "title": "How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?",
-      "authors": ["Momoka Furuhashi", "Kouta Nakayama", "Takashi Kodama", "Saku Sugawara", "Kyosuke Takami"],
+      "authors": [
+        "Momoka Furuhashi",
+        "Kouta Nakayama",
+        "Takashi Kodama",
+        "Saku Sugawara",
+        "Kyosuke Takami"
+      ],
       "venue": "EMNLP 2026",
-      "venueFull": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+      "venueFull": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
       "track": "Main Conference",
       "year": "2026",
       "status": "published",
@@ -16,15 +22,39 @@
         "en": "Human-grounded evaluation of LLM-based learner simulation.",
         "ja": "LLMによる学習者シミュレーションを、実際の学習者の評価に基づいて検証。"
       },
-      "themes": ["individual"],
-      "links": {},
-      "_todo": "Add paper URL / DOI (e.g., ACL Anthology) once confirmed."
+      "themes": [
+        "individual"
+      ],
+      "links": {
+        "paper": "https://aclanthology.org/2026.emnlp-main.1378/",
+        "doi": "10.18653/2026.emnlp-main.1378"
+      },
+      "contribution": {
+        "en": "Tests LLM-based learner simulation against real learner evaluations of feedback on high-school biology questions, at both the group and individual levels, comparing six models with and without learner-specific information (personality traits and evaluation examples).",
+        "ja": "高校生物の問題に対するフィードバックへの実際の学習者評価データを用い、集団・個人の両レベルでLLMによる学習者シミュレーションを検証。6つのモデルについて、学習者固有の情報（パーソナリティ特性・評価例）の有無を比較。"
+      },
+      "keyFinding": {
+        "en": "LLMs still have a limited ability to simulate learner evaluations. Providing learner profiles and examples improves score calibration and individual-level simulation, but more often fails to improve group-level consistency.",
+        "ja": "LLMが学習者の評価を再現する能力はまだ限定的である。学習者プロファイルや評価例を与えるとスコアの較正と個人レベルのシミュレーションは改善するが、集団レベルの一貫性は改善しないことの方が多い。"
+      },
+      "evidence": {
+        "source": {
+          "en": "Paper abstract (ACL Anthology)",
+          "ja": "論文アブストラクト（ACL Anthology）"
+        },
+        "url": "https://aclanthology.org/2026.emnlp-main.1378/"
+      },
+      "bibtex": "@inproceedings{furuhashi-etal-2026-well,\n    title = \"How Well Can {LLM}s Simulate Real Learner Evaluations of Educational Feedback?\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1378/\",\n    doi = \"10.18653/2026.emnlp-main.1378\",\n    pages = \"31473--31493\",\n    ISBN = \"979-8-89176-459-0\"\n}"
     },
     {
       "id": "lak2027",
       "rmId": "55636757",
       "title": "Same Score, Different Needs: Response-Type-Based Learner Profiling at Scale Using Japan’s National Assessment of Academic Ability",
-      "authors": ["Kyosuke Takami", "Yuka Tateisi", "Yusuke Miyao"],
+      "authors": [
+        "Kyosuke Takami",
+        "Yuka Tateisi",
+        "Yusuke Miyao"
+      ],
       "venue": "LAK 2027",
       "venueFull": "17th International Conference on Learning Analytics & Knowledge (LAK27)",
       "track": "Full Paper",
@@ -35,14 +65,20 @@
         "en": "National-scale learner profiling based on student response patterns.",
         "ja": "解答反応パターンに基づく、全国規模の学習者プロファイリング。"
       },
-      "themes": ["societal", "individual"],
+      "themes": [
+        "societal",
+        "individual"
+      ],
       "links": {}
     },
     {
       "id": "aied2026",
       "rmId": "53059725",
       "title": "From Rule-Based to LLM-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks",
-      "authors": ["Kyosuke Takami", "Masahiko Haruno"],
+      "authors": [
+        "Kyosuke Takami",
+        "Masahiko Haruno"
+      ],
       "venue": "AIED 2026",
       "venueFull": "Artificial Intelligence in Education (AIED 2026)",
       "track": "Short Paper",
@@ -53,14 +89,23 @@
         "en": "Human-grounded simulation of classroom social networks.",
         "ja": "人間の実データに較正された、教室の社会ネットワークのシミュレーション。"
       },
-      "themes": ["collective"],
-      "links": { "doi": "10.1007/978-3-032-29760-0_42" }
+      "themes": [
+        "collective"
+      ],
+      "links": {
+        "doi": "10.1007/978-3-032-29760-0_42"
+      },
+      "bibtex": "@inproceedings{takami2026rulebased,\n  title     = {From Rule-Based to {LLM}-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks},\n  author    = {Takami, Kyosuke and Haruno, Masahiko},\n  booktitle = {Artificial Intelligence in Education},\n  series    = {Lecture Notes in Computer Science},\n  publisher = {Springer Nature Switzerland},\n  pages     = {380--388},\n  year      = {2026},\n  isbn      = {978-3-032-29760-0},\n  doi       = {10.1007/978-3-032-29760-0_42}\n}"
     },
     {
       "id": "ieeeaccess2026",
       "rmId": "54374474",
       "title": "When Even Experts Disagree: Human-in-the-Loop Evaluation of LLM-Generated Hypotheses for Learning Analytics",
-      "authors": ["Kyosuke Takami", "Rwitajit Majumdar", "Brendan Flanagan"],
+      "authors": [
+        "Kyosuke Takami",
+        "Rwitajit Majumdar",
+        "Brendan Flanagan"
+      ],
       "venue": "IEEE Access",
       "venueFull": "IEEE Access",
       "track": "Journal Article",
@@ -71,17 +116,26 @@
         "en": "Human evaluation of AI-generated scientific hypotheses and stakeholder disagreement.",
         "ja": "AIが生成した科学的仮説の人間評価と、評価者間の不一致の分析。"
       },
-      "themes": ["individual", "societal"],
+      "themes": [
+        "individual",
+        "societal"
+      ],
       "links": {
         "doi": "10.1109/ACCESS.2026.3708316",
         "dataset": "https://github.com/KyosukeTakami/HypoGen_LA"
-      }
+      },
+      "bibtex": "@article{takami2026experts,\n  title   = {When Even Experts Disagree: Human-in-the-Loop Evaluation of {LLM}-Generated Hypotheses for Learning Analytics},\n  author  = {Takami, Kyosuke and Majumdar, Rwitajit and Flanagan, Brendan},\n  journal = {IEEE Access},\n  volume  = {14},\n  pages   = {106842--106860},\n  year    = {2026},\n  doi     = {10.1109/ACCESS.2026.3708316}\n}"
     },
     {
       "id": "hgmb2026",
       "rmId": "53646689",
       "title": "Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability",
-      "authors": ["Kyosuke Takami", "Yuka Tateisi", "Satoshi Sekine", "Yusuke Miyao"],
+      "authors": [
+        "Kyosuke Takami",
+        "Yuka Tateisi",
+        "Satoshi Sekine",
+        "Yusuke Miyao"
+      ],
       "venue": "arXiv",
       "venueFull": "arXiv:2605.11663",
       "track": "Preprint",
@@ -92,17 +146,44 @@
         "en": "A large-scale multimodal educational benchmark grounded in real student response distributions.",
         "ja": "実際の生徒の解答分布に基づく、大規模マルチモーダル教育ベンチマーク。"
       },
-      "themes": ["individual", "societal"],
+      "themes": [
+        "individual",
+        "societal"
+      ],
       "links": {
         "paper": "https://arxiv.org/abs/2605.11663",
         "dataset": "https://github.com/KyosukeTakami/gakucho-benchmark"
-      }
+      },
+      "projectPage": "human-grounded-multimodal-benchmark",
+      "contribution": {
+        "en": "A multimodal dataset of officially released middle-school items (Science, Mathematics, Japanese Language) from Japan's National Assessment of Academic Ability that preserves real exam layouts, diagrams, and Japanese educational text, paired with nationwide aggregated student response distributions (N ≈ 900,000) for direct human–model comparison.",
+        "ja": "全国学力・学習状況調査の中学校公開問題（理科・数学・国語）から構築したマルチモーダル・データセット。実際の試験レイアウト、図、日本語の教育テキストを保持し、全国の生徒の集計解答分布（N ≈ 900,000）と組み合わせることで、人間とモデルの成績を直接比較できる。"
+      },
+      "keyFinding": {
+        "en": "Benchmarking recent multimodal LLMs (exact-match accuracy; character-level F1 for open-ended responses) showed substantial variation across subjects and strong sensitivity to visual reasoning demands.",
+        "ja": "近年のマルチモーダルLLMを評価（完全一致正答率、記述式は文字単位F1）した結果、教科間で大きなばらつきがあり、視覚的推論の要求に強く影響されることが示された。"
+      },
+      "evidence": {
+        "source": {
+          "en": "Paper abstract (arXiv:2605.11663)",
+          "ja": "論文アブストラクト（arXiv:2605.11663）"
+        },
+        "url": "https://arxiv.org/abs/2605.11663"
+      },
+      "bibtex": "@misc{takami2026humangroundedmultimodalbenchmark900kscale,\n      title={Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability},\n      author={Kyosuke Takami and Yuka Tateisi and Satoshi Sekine and Yusuke Miyao},\n      year={2026},\n      eprint={2605.11663},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.11663}\n}"
     },
     {
       "id": "aacl2026",
       "rmId": "55451040",
       "title": "Investigating Learner-Aware Design of LLM-Generated Educational Feedback",
-      "authors": ["Momoka Furuhashi", "Kouta Nakayama", "Noboru Kawai", "Takashi Kodama", "Saku Sugawara", "Kyosuke Takami"],
+      "authors": [
+        "Momoka Furuhashi",
+        "Kouta Nakayama",
+        "Noboru Kawai",
+        "Takashi Kodama",
+        "Saku Sugawara",
+        "Kyosuke Takami"
+      ],
       "venue": "IJCNLP-AACL 2026",
       "venueFull": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
       "track": "Findings",
@@ -113,14 +194,42 @@
         "en": "Learner-aware generation and evaluation of educational feedback.",
         "ja": "学習者特性を考慮した教育的フィードバックの生成と評価。"
       },
-      "themes": ["individual"],
-      "links": { "paper": "https://aclanthology.org/2026.findings-aacl.4.pdf", "project": "#project-bridge" }
+      "themes": [
+        "individual"
+      ],
+      "links": {
+        "paper": "https://aclanthology.org/2026.findings-aacl.4/",
+        "doi": "10.18653/2026.findings-aacl.4",
+        "funding": "#project-bridge"
+      },
+      "contribution": {
+        "en": "Defines six feedback designs for multiple-choice biology questions (a baseline and five variants with additional feedback elements) and evaluates them with 321 high school students, using immediate revision performance and six subjective criteria across personality-based learner profiles.",
+        "ja": "多肢選択式の生物問題に対する6種類のフィードバック設計（ベースラインと、要素を追加した5つの変種）を定義し、高校生321名を対象に、直後の解答修正成績と6つの主観評価基準により、パーソナリティに基づく学習者プロファイルごとに評価。"
+      },
+      "keyFinding": {
+        "en": "Presenting task-relevant information clearly is associated with better immediate revision performance and is favorably evaluated across learner profiles; evaluation patterns showed descriptive differences, particularly for informational novelty and affective framing.",
+        "ja": "課題に関連する情報を明確に提示することは、直後の解答修正成績の向上と関連し、学習者プロファイルを問わず好意的に評価された。評価パターンには、特に情報の新規性と感情的な表現に関して記述的な差がみられた。"
+      },
+      "evidence": {
+        "source": {
+          "en": "Paper abstract (ACL Anthology)",
+          "ja": "論文アブストラクト（ACL Anthology）"
+        },
+        "url": "https://aclanthology.org/2026.findings-aacl.4/"
+      },
+      "bibtex": "@inproceedings{furuhashi-etal-2026-investigating,\n    title = \"Investigating Learner-Aware Design of {LLM}-Generated Educational Feedback\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kawai, Noboru  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Zhang, Yue  and\n      Xu, Ruifeng  and\n      Purwarianti, Ayu  and\n      Rong, Tong  and\n      Suzuki, Jun\",\n    booktitle = \"Findings of the {A}ssociation for {C}omputational {L}inguistics: {IJCNLP}-{AACL} 2026\",\n    month = nov,\n    year = \"2026\",\n    address = \"Hengqin, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.findings-aacl.4/\",\n    doi = \"10.18653/2026.findings-aacl.4\",\n    pages = \"45--73\",\n    ISBN = \"979-8-89176-444-6\"\n}"
     },
     {
       "id": "icce2026",
       "rmId": "55467197",
       "title": "Privacy-Preserving LLM-Assisted Learning Analytics with Natural Language Interfaces for Educational Data",
-      "authors": ["Kyosuke Takami", "Boxuan Ma", "Hiroaki Funayama", "Li Chen", "Kazuki Niwayama"],
+      "authors": [
+        "Kyosuke Takami",
+        "Boxuan Ma",
+        "Hiroaki Funayama",
+        "Li Chen",
+        "Kazuki Niwayama"
+      ],
       "venue": "ICCE 2026",
       "venueFull": "The 34th International Conference on Computers in Education (ICCE 2026)",
       "track": "Conference Paper",
@@ -131,8 +240,12 @@
         "en": "Privacy-preserving architectures for LLM-assisted analysis of real educational data.",
         "ja": "実際の教育データをLLMで分析するための、プライバシー保護型アーキテクチャ。"
       },
-      "themes": ["societal"],
-      "links": { "project": "#project-bridge" },
+      "themes": [
+        "societal"
+      ],
+      "links": {
+        "funding": "#project-bridge"
+      },
       "_todo": "Add proceedings URL once available."
     }
   ]

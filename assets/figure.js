@@ -102,6 +102,11 @@ function arrows(gapTop, t) {
 
 export function renderMultiscaleFigure(container, lang = "en") {
   if (!container) return;
+  container.innerHTML = multiscaleFigureHtml(lang);
+}
+
+// Pure function (no DOM): also used by scripts/build_static.mjs for pre-rendering.
+export function multiscaleFigureHtml(lang = "en") {
   const t = T[lang] || T.en;
 
   const bands = SCALES.map((sc) => {
@@ -142,5 +147,5 @@ export function renderMultiscaleFigure(container, lang = "en") {
     <span class="ms-key"><svg width="12" height="12" aria-hidden="true"><rect class="ms-node-accent" x="1" y="1" width="10" height="10" rx="2"/></svg> ${esc(t.agent)}</span>
   </p>`;
 
-  container.innerHTML = svg;
+  return svg;
 }

@@ -1,11 +1,14 @@
 {
-  "_comment": "Research themes shown on the home page (manually maintained; NOT overwritten by researchmap sync). Order of the array = display order. 'scale' links each theme to the multiscale figure. 'ref' in representative items may point to a selected publication id (pub:<id>) or featured project id (project:<id>).",
+  "_comment": "Research themes shown on the home page (manually maintained; NOT overwritten by researchmap sync). Order of the array = display order. 'scale' links each theme to the multiscale figure. 'ref' in representative items may point to a selected publication id (pub:<id>) or featured project id (project:<id>), resource (resource:<id>) or project page (page:<slug>).",
   "themes": [
     {
       "id": "individual",
       "scale": "individual",
       "number": 1,
-      "label": { "en": "Individual Intelligence", "ja": "個人の知能" },
+      "label": {
+        "en": "Individual Intelligence",
+        "ja": "個人の知能"
+      },
       "title": {
         "en": "Human-Grounded AI & Learner Foundation Models",
         "ja": "人間の実データに基づくAIと学習者基盤モデル"
@@ -41,18 +44,51 @@
         ]
       },
       "representative": [
-        { "label": { "en": "EMNLP 2026 Main Conference", "ja": "EMNLP 2026 Main Conference" }, "ref": "pub:emnlp2026" },
-        { "label": { "en": "IJCNLP-AACL 2026 Findings", "ja": "IJCNLP-AACL 2026 Findings" }, "ref": "pub:aacl2026" },
-        { "label": { "en": "Human-Grounded Multimodal Benchmark (preprint)", "ja": "Human-Grounded Multimodal Benchmark（プレプリント）" }, "ref": "pub:hgmb2026" },
-        { "label": { "en": "EDM 2025", "ja": "EDM 2025" }, "ref": "resource:center-examination-jp" },
-        { "label": { "en": "Explainable educational recommendation", "ja": "説明可能な教育推薦" }, "ref": null }
+        {
+          "label": {
+            "en": "EMNLP 2026 Main Conference",
+            "ja": "EMNLP 2026 Main Conference"
+          },
+          "ref": "pub:emnlp2026"
+        },
+        {
+          "label": {
+            "en": "IJCNLP-AACL 2026 Findings",
+            "ja": "IJCNLP-AACL 2026 Findings"
+          },
+          "ref": "pub:aacl2026"
+        },
+        {
+          "label": {
+            "en": "Human-Grounded Multimodal Benchmark (preprint)",
+            "ja": "Human-Grounded Multimodal Benchmark（プレプリント）"
+          },
+          "ref": "page:human-grounded-multimodal-benchmark"
+        },
+        {
+          "label": {
+            "en": "EDM 2025",
+            "ja": "EDM 2025"
+          },
+          "ref": "resource:center-examination-jp"
+        },
+        {
+          "label": {
+            "en": "Explainable educational recommendation",
+            "ja": "説明可能な教育推薦"
+          },
+          "ref": null
+        }
       ]
     },
     {
       "id": "collective",
       "scale": "collective",
       "number": 2,
-      "label": { "en": "Collective Intelligence", "ja": "集団の知能" },
+      "label": {
+        "en": "Collective Intelligence",
+        "ja": "集団の知能"
+      },
       "title": {
         "en": "Multi-Agent Simulation & Social Learning Dynamics",
         "ja": "マルチエージェントシミュレーションと社会的学習ダイナミクス"
@@ -88,17 +124,44 @@
         ]
       },
       "representative": [
-        { "label": { "en": "AIED 2026", "ja": "AIED 2026" }, "ref": "pub:aied2026" },
-        { "label": { "en": "Classroom social network simulation", "ja": "教室の社会ネットワークシミュレーション" }, "ref": "pub:aied2026" },
-        { "label": { "en": "Social neuroscience of interpersonal aggression", "ja": "対人攻撃の社会神経科学" }, "ref": null },
-        { "label": { "en": "World Anti-Bullying Forum", "ja": "World Anti-Bullying Forum" }, "ref": null }
+        {
+          "label": {
+            "en": "AIED 2026",
+            "ja": "AIED 2026"
+          },
+          "ref": "pub:aied2026"
+        },
+        {
+          "label": {
+            "en": "Classroom social network simulation",
+            "ja": "教室の社会ネットワークシミュレーション"
+          },
+          "ref": "pub:aied2026"
+        },
+        {
+          "label": {
+            "en": "Social neuroscience of interpersonal aggression",
+            "ja": "対人攻撃の社会神経科学"
+          },
+          "ref": null
+        },
+        {
+          "label": {
+            "en": "World Anti-Bullying Forum",
+            "ja": "World Anti-Bullying Forum"
+          },
+          "ref": null
+        }
       ]
     },
     {
       "id": "societal",
       "scale": "societal",
       "number": 3,
-      "label": { "en": "Societal-Scale Learning Systems", "ja": "社会規模の学習システム" },
+      "label": {
+        "en": "Societal-Scale Learning Systems",
+        "ja": "社会規模の学習システム"
+      },
       "title": {
         "en": "Large-Scale Learning Analytics & AI-Mediated Educational Systems",
         "ja": "大規模ラーニングアナリティクスとAIによる教育社会システム"
@@ -136,11 +199,41 @@
         ]
       },
       "representative": [
-        { "label": { "en": "LAK 2027 Full Paper (accepted)", "ja": "LAK 2027 Full Paper（採択）" }, "ref": "pub:lak2027" },
-        { "label": { "en": "LAK 2027 Practitioner Report (accepted)", "ja": "LAK 2027 Practitioner Report（採択）" }, "ref": null },
-        { "label": { "en": "National Assessment of Academic Ability", "ja": "全国学力・学習状況調査" }, "ref": "pub:lak2027" },
-        { "label": { "en": "Privacy-Preserving LLM-Assisted Learning Analytics", "ja": "プライバシー保護型LLM支援ラーニングアナリティクス" }, "ref": "pub:icce2026" },
-        { "label": { "en": "BRIDGE research project", "ja": "BRIDGE研究プロジェクト" }, "ref": "project:bridge" }
+        {
+          "label": {
+            "en": "LAK 2027 Full Paper (accepted)",
+            "ja": "LAK 2027 Full Paper（採択）"
+          },
+          "ref": "pub:lak2027"
+        },
+        {
+          "label": {
+            "en": "LAK 2027 Practitioner Report (accepted)",
+            "ja": "LAK 2027 Practitioner Report（採択）"
+          },
+          "ref": null
+        },
+        {
+          "label": {
+            "en": "National Assessment of Academic Ability",
+            "ja": "全国学力・学習状況調査"
+          },
+          "ref": "pub:lak2027"
+        },
+        {
+          "label": {
+            "en": "Privacy-Preserving LLM-Assisted Learning Analytics",
+            "ja": "プライバシー保護型LLM支援ラーニングアナリティクス"
+          },
+          "ref": "pub:icce2026"
+        },
+        {
+          "label": {
+            "en": "BRIDGE research project",
+            "ja": "BRIDGE研究プロジェクト"
+          },
+          "ref": "project:bridge"
+        }
       ]
     }
   ]

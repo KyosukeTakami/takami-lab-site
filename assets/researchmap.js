@@ -1,5 +1,7 @@
-const CACHE_DIR = "data/researchmap";
-const CONFIG_PATH = "site.config.json";
+// Pages in sub-directories (e.g. projects/) set <html data-root="../">
+const ROOT = (typeof document !== "undefined" && document.documentElement?.dataset?.root) || "";
+const CACHE_DIR = `${ROOT}data/researchmap`;
+const CONFIG_PATH = `${ROOT}site.config.json`;
 
 // Load config (static)
 export async function loadConfig() {
@@ -13,7 +15,7 @@ export async function loadConfig() {
 // These files are never touched by the researchmap sync. Returns null on failure.
 export async function loadContent(name) {
   try {
-    const res = await fetch(`data/${name}.json`, { cache: "no-cache" });
+    const res = await fetch(`${ROOT}data/${name}.json`, { cache: "no-cache" });
     if (!res.ok) return null;
     return await res.json();
   } catch {
@@ -116,13 +118,15 @@ async function fetchAllItems({ baseUrl, permalink, type, force = false }) {
 // ---- normalization (API fields vary; keep it defensive) ----
 
 // Prefer the page language (<html lang>): EN pages show English titles when available
+// (normalizeItems also accepts an explicit lang, used by the static pre-renderer in Node)
 const PREFER_LANG = (typeof document !== "undefined" &&
   (document.documentElement.lang || "").toLowerCase().startsWith("ja")) ? "ja" : "en";
+let ACTIVE_LANG = PREFER_LANG;
 
 function text(field) {
   if (!field) return "";
   if (typeof field === "string") return field;
-  if (field[PREFER_LANG]) return field[PREFER_LANG];
+  if (field[ACTIVE_LANG]) return field[ACTIVE_LANG];
   if (field.ja) return field.ja;
   if (field.en) return field.en;
   const k = Object.keys(field)[0];
@@ -132,7 +136,7 @@ function text(field) {
 function joinPeople(field) {
   // examples seen in community code: {ja:[{name:""}], en:[{name:""}]}
   if (!field || typeof field !== "object") return "";
-  const arr = field[PREFER_LANG] || field.ja || field.en || [];
+  const arr = field[ACTIVE_LANG] || field.ja || field.en || [];
   if (!Array.isArray(arr)) return "";
   return arr.map((x) => x?.name).filter(Boolean).join(", ");
 }
@@ -153,8 +157,9 @@ function relatedIds(it, key) {
 
 const yearOf = (d) => (String(d || "").match(/^\d{4}/) || [""])[0];
 
-export function normalizeItems(items, type) {
+export function normalizeItems(items, type, lang = PREFER_LANG) {
   if (!Array.isArray(items)) return [];
+  ACTIVE_LANG = lang === "ja" ? "ja" : "en";
   const out = items.map((it) => {
     if (!it || typeof it !== "object") return null;
     const id = String(it["rm:id"] || "");

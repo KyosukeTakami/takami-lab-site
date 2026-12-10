@@ -1,0 +1,79 @@
+{
+  "slug": "human-grounded-multimodal-benchmark",
+  "status": "published",
+  "title": {
+    "en": "Human-Grounded Multimodal Benchmark from Japan's National Assessment of Academic Ability",
+    "ja": "全国学力・学習状況調査に基づく、人間の実データに根ざしたマルチモーダル・ベンチマーク"
+  },
+  "shortTitle": { "en": "Human-Grounded Multimodal Benchmark", "ja": "Human-Grounded Multimodal Benchmark" },
+  "tagline": {
+    "en": "Evaluating multimodal LLMs on authentic school examinations, with nationwide student response distributions (N ≈ 900,000).",
+    "ja": "実際の学力調査問題と全国約90万人分の解答分布を用いて、マルチモーダルLLMを人間と比較評価する。"
+  },
+  "description": {
+    "en": "A multimodal benchmark built from officially released middle-school items of Japan's National Assessment of Academic Ability, with nationwide aggregated student response distributions for direct human–model comparison.",
+    "ja": "全国学力・学習状況調査の中学校公開問題から構築したマルチモーダル・ベンチマーク。全国の生徒の集計解答分布により、人間とモデルの成績を直接比較できます。"
+  },
+  "themes": ["individual", "societal"],
+  "mainPaper": "hgmb2026",
+  "overview": {
+    "en": [
+      "Authentic school examinations provide a high-validity test bed for evaluating multimodal large language models (MLLMs), yet benchmarks grounded in Japanese K-12 assessments remain scarce.",
+      "This project constructs a multimodal dataset from Japan's National Assessment of Academic Ability, comprising officially released middle-school items in Science, Mathematics, and Japanese Language. Unlike benchmarks based on synthetic or curated data, the dataset preserves real exam layouts, diagrams, and Japanese educational text, together with nationwide aggregated student response distributions (N ≈ 900,000). These features enable direct comparison between human and model performance under a unified evaluation framework."
+    ],
+    "ja": [
+      "実際の学校の試験は、マルチモーダル大規模言語モデル（MLLM）を評価するための妥当性の高いテストベッドですが、日本の初等中等教育の評価に基づくベンチマークはほとんどありません。",
+      "本プロジェクトでは、全国学力・学習状況調査の中学校公開問題（理科・数学・国語）からマルチモーダル・データセットを構築しました。合成データや人手で整えたデータに基づく既存のベンチマークとは異なり、実際の試験レイアウト、図、日本語の教育テキストを保持し、全国の生徒の集計解答分布（N ≈ 900,000）を併せて収録しています。これにより、統一された評価枠組みのもとで人間とモデルの成績を直接比較できます。"
+    ]
+  },
+  "contributions": [
+    {
+      "en": "A multimodal dataset of officially released middle-school items (Science, Mathematics, Japanese Language) that preserves real exam layouts, diagrams, and Japanese educational text.",
+      "ja": "実際の試験レイアウト、図、日本語の教育テキストを保持した、中学校公開問題（理科・数学・国語）のマルチモーダル・データセット。"
+    },
+    {
+      "en": "Nationwide aggregated student response distributions (N ≈ 900,000) that enable direct comparison between human and model performance under a unified evaluation framework.",
+      "ja": "統一された評価枠組みで人間とモデルの成績を直接比較できる、全国の生徒の集計解答分布（N ≈ 900,000）。"
+    },
+    {
+      "en": "Human evaluation and LLM-as-judge analyses that assess the reliability of automatic scoring.",
+      "ja": "自動採点の信頼性を検証するための、人間による評価と LLM-as-judge による分析。"
+    }
+  ],
+  "keyResults": [
+    {
+      "en": "Recent multimodal LLMs, evaluated with exact-match accuracy and character-level F1 for open-ended responses, showed substantial variation across subjects and strong sensitivity to visual reasoning demands.",
+      "ja": "近年のマルチモーダルLLMを完全一致正答率と記述式の文字単位F1で評価した結果、教科間で大きなばらつきがあり、視覚的推論の要求に強く影響されることが示されました。"
+    }
+  ],
+  "evidence": {
+    "source": { "en": "Paper abstract (arXiv:2605.11663)", "ja": "論文アブストラクト（arXiv:2605.11663）" },
+    "url": "https://arxiv.org/abs/2605.11663"
+  },
+  "figures": [],
+  "dataset": {
+    "name": "gakucho-benchmark (GitHub)",
+    "url": "https://github.com/KyosukeTakami/gakucho-benchmark",
+    "description": {
+      "en": "Curriculum-grounded multimodal benchmark built from officially released Grade 9 items, preserving figures, mathematical expressions, and vertical Japanese text for vision-language evaluation.",
+      "ja": "中学3年生向けの公開問題から構築した、学習指導要領に根ざしたマルチモーダル・ベンチマーク。図・数式・縦書きの日本語を保持し、視覚言語モデルの評価に利用できます。"
+    },
+    "modalities": {
+      "en": "Text and images (figures, diagrams, mathematical expressions, vertical Japanese text); aggregated human performance statistics",
+      "ja": "テキストと画像（図・ダイアグラム・数式・縦書きの日本語）、および集計された人間の成績統計"
+    },
+    "format": { "en": "JSON Lines (one question item per line)", "ja": "JSON Lines（1行に1問）" },
+    "size": { "en": "", "ja": "" },
+    "access": { "en": "Public GitHub repository", "ja": "GitHubで公開" }
+  },
+  "code": [
+    { "label": "Conversion & grading scripts (GitHub)", "url": "https://github.com/KyosukeTakami/gakucho-benchmark" }
+  ],
+  "license": {
+    "paper": { "name": { "en": "CC BY 4.0 (arXiv preprint)", "ja": "CC BY 4.0（arXivプレプリント）" }, "url": "https://creativecommons.org/licenses/by/4.0/" },
+    "dataset": { "name": { "en": "", "ja": "" }, "url": "" },
+    "code": { "name": { "en": "", "ja": "" }, "url": "" }
+  },
+  "related": ["selected:lak2027", "rm:50175565"],
+  "_todo": "The GitHub repository has no LICENSE file: add one and fill license.dataset / license.code. Dataset size (number of items) is left empty until confirmed. Add real paper figures under assets/figures/ if desired."
+}

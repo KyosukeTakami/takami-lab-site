@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- GENERATED from templates/project-page.html + data/project-pages/{{SLUG}}.json by scripts/build_static.mjs — edit those, not this file. -->
+<html lang="{{LANG}}" data-root="../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{PAGE_TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <meta name="theme-color" content="#0a1120" />
+  <meta property="og:site_name" content="Takami Lab" />
+  <meta property="og:title" content="{{PAGE_TITLE}}" />
+  <meta property="og:description" content="{{DESCRIPTION}}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="{{CANONICAL}}" />
+  <meta property="og:image" content="{{OG_IMAGE}}" />
+  <meta property="og:locale" content="{{OG_LOCALE}}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="{{CANONICAL}}" />
+  <link rel="alternate" hreflang="en" href="{{URL_EN}}" />
+  <link rel="alternate" hreflang="ja" href="{{URL_JA}}" />
+  <link rel="alternate" hreflang="x-default" href="{{URL_EN}}" />
+  <link rel="stylesheet" href="../assets/styles.css?v={{V}}" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{T_SKIP}}</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../{{HOME}}" aria-label="{{T_BRAND_LABEL}}">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <line x1="16" y1="8" x2="16" y2="24" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="11" y="5" width="10" height="5" rx="1.5" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="22" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="12.6" y1="16" x2="19.4" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="25" r="3" fill="#2dd4bf"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">{{T_BRAND}}</span>
+          <span class="brand-sub">Human–AI Learning Systems</span>
+        </span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="{{T_NAV_LABEL}}">
+        <a href="../{{HOME}}">{{T_HOME}}</a>
+        <a href="../{{HOME}}#research" aria-current="page">{{T_RESEARCH}}</a>
+        <a href="../{{PUBS}}">{{T_PUBS}}</a>
+        <a href="../{{HOME}}#people">{{T_PEOPLE}}</a>
+        <a href="../{{HOME}}#projects">{{T_PROJECTS}}</a>
+        <a href="../{{HOME}}#resources">{{T_RESOURCES}}</a>
+        <a href="../{{HOME}}#join">{{T_JOIN}}</a>
+        <a href="../{{HOME}}#collaborate">{{T_COLLAB}}</a>
+        <a href="../{{HOME}}#contact">{{T_CONTACT}}</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn small" href="{{ALT_HREF}}" lang="{{ALT_LANG}}" hreflang="{{ALT_LANG}}">{{T_ALT_LABEL}}</a>
+        <button class="btn small icon" id="toggleTheme" type="button" aria-label="{{T_THEME}}">◐</button>
+        <button class="btn small nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">{{T_MENU}}</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container project-page" data-page="project">
+{{MAIN}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="{{T_SUBNAV}}">
+        <a href="../{{HOME}}#research">{{T_RESEARCH}}</a>
+        <a href="../{{HOME}}#publications">{{T_SELECTED}}</a>
+        <a href="../{{PUBS}}">{{T_ALLPUBS}}</a>
+        <a href="../{{HOME}}#resources">{{T_RESOURCES}}</a>
+        <a href="{{ALT_HREF}}" lang="{{ALT_LANG}}">{{T_ALT_LABEL}}</a>
+      </nav>
+      <div class="muted">© <span id="yearNow">{{YEAR}}</span> {{T_FOOTER}}</div>
+    </div>
+  </footer>
+  <script type="module" src="../assets/app.js?v={{V}}"></script>
+</body>
+</html>

@@ -21,7 +21,13 @@
   "professor": {
     "name_ja": "高見 享佑",
     "name_en": "Kyosuke Takami",
-    "name_variants": ["Kyosuke Takami", "Kyousuke Takami", "Takami Kyosuke", "高見 享佑", "高見享佑"],
+    "name_variants": [
+      "Kyosuke Takami",
+      "Kyousuke Takami",
+      "Takami Kyosuke",
+      "高見 享佑",
+      "高見享佑"
+    ],
     "title_ja": "准教授",
     "title_en": "Associate Professor",
     "affiliation_ja": "大阪教育大学 数理・知能情報部門",
@@ -31,7 +37,8 @@
   "meta": {
     "siteUrl": "https://kyosuketakami.github.io/takami-lab-site",
     "ogImage": "assets/og-image.png",
-    "twitterHandle": ""
+    "twitterHandle": "",
+    "assetVersion": "20261210b"
   },
   "researchmap": {
     "permalink": "takamikyo",

@@ -1,0 +1,42 @@
+{
+  "_comment": "TEMPLATE for a project page. Copy to data/project-pages/<slug>.json (files starting with '_' are ignored), fill in, then run `node scripts/build_static.mjs`. It generates projects/<slug>.html (EN) and projects/<slug>-ja.html (JA), adds them to sitemap.xml, and validates the data. Empty fields are hidden. Only include verified information: contributions/keyResults are rendered only when 'evidence.source' is set (e.g., the paper abstract). Figures must be real figures from the paper stored under assets/figures/ (check the publisher's reuse terms). 'bibtex' is optional (defaults to the BibTeX of mainPaper in selected-publications.json). Set status to 'published' to generate the page.",
+  "slug": "my-project",
+  "status": "draft",
+  "title": { "en": "", "ja": "" },
+  "shortTitle": { "en": "", "ja": "" },
+  "tagline": { "en": "", "ja": "" },
+  "description": { "en": "One or two sentences for search engines (meta description).", "ja": "" },
+  "themes": ["individual"],
+  "mainPaper": "id-in-selected-publications.json",
+  "overview": { "en": ["Paragraph 1", "Paragraph 2"], "ja": ["段落1", "段落2"] },
+  "contributions": [{ "en": "", "ja": "" }],
+  "keyResults": [{ "en": "", "ja": "" }],
+  "evidence": { "source": { "en": "Paper abstract (venue)", "ja": "論文アブストラクト（掲載先）" }, "url": "https://..." },
+  "figures": [
+    {
+      "src": "assets/figures/my-project-fig1.png",
+      "width": 1600,
+      "height": 900,
+      "alt": { "en": "Describe the figure", "ja": "図の説明" },
+      "caption": { "en": "Figure 1. ...", "ja": "図1. ..." },
+      "credit": { "en": "From Takami et al. (2026), CC BY 4.0", "ja": "Takami et al. (2026) より（CC BY 4.0）" }
+    }
+  ],
+  "dataset": {
+    "name": "",
+    "url": "",
+    "description": { "en": "", "ja": "" },
+    "modalities": { "en": "", "ja": "" },
+    "format": { "en": "", "ja": "" },
+    "size": { "en": "", "ja": "" },
+    "access": { "en": "", "ja": "" }
+  },
+  "code": [{ "label": "GitHub", "url": "" }],
+  "license": {
+    "paper": { "name": { "en": "", "ja": "" }, "url": "" },
+    "dataset": { "name": { "en": "", "ja": "" }, "url": "" },
+    "code": { "name": { "en": "", "ja": "" }, "url": "" }
+  },
+  "bibtex": "",
+  "related": ["selected:<id>", "rm:<researchmap published_papers id>", "resource:<id in resources.json>"]
+}

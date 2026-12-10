@@ -1,5 +1,5 @@
 {
-  "_comment": "Open research resources (manually maintained). Only list resources that are publicly released (status: 'public'). Items with any other status are not rendered. Omit fields that cannot be verified (e.g., size, license) instead of guessing. 'type' examples: dataset, benchmark, model, simulator, tool, pipeline.",
+  "_comment": "Open research resources (manually maintained). Only list resources that are publicly released (status: 'public'). Items with any other status are not rendered. Omit fields that cannot be verified (e.g., size, license) instead of guessing. 'type' examples: dataset, benchmark, model, simulator, tool, pipeline. 'projectPage' = slug of a page in data/project-pages/.",
   "items": [
     {
       "id": "hypogen-la",
@@ -14,10 +14,21 @@
         "en": "Supports research on LLM-generated scientific hypotheses and their human evaluation.",
         "ja": "LLMによる科学的仮説生成とその人間評価に関する研究を支援します。"
       },
-      "modalities": { "en": "Text (keywords, abstracts, hypotheses; CSV/JSON)", "ja": "テキスト（キーワード・要旨・仮説；CSV/JSON）" },
-      "license": { "en": "Academic, non-commercial research use only (see repository terms)", "ja": "学術・非商用研究目的に限る（リポジトリの利用条件を参照）" },
-      "publications": ["ieeeaccess2026"],
-      "note": { "en": "Participant-level human evaluation data are not included.", "ja": "参加者レベルの人間評価データは含まれません。" },
+      "modalities": {
+        "en": "Text (keywords, abstracts, hypotheses; CSV/JSON)",
+        "ja": "テキスト（キーワード・要旨・仮説；CSV/JSON）"
+      },
+      "license": {
+        "en": "Academic, non-commercial research use only (see repository terms)",
+        "ja": "学術・非商用研究目的に限る（リポジトリの利用条件を参照）"
+      },
+      "publications": [
+        "ieeeaccess2026"
+      ],
+      "note": {
+        "en": "Participant-level human evaluation data are not included.",
+        "ja": "参加者レベルの人間評価データは含まれません。"
+      },
       "repo": "https://github.com/KyosukeTakami/HypoGen_LA",
       "docs": "https://github.com/KyosukeTakami/HypoGen_LA#readme"
     },
@@ -34,8 +45,14 @@
         "en": "Evaluating (local) LLMs in direct comparison with human test-takers.",
         "ja": "（ローカル）LLMを人間の受験者と直接比較して評価します。"
       },
-      "modalities": { "en": "Text (JSON); Physics, Chemistry, Biology", "ja": "テキスト（JSON）；物理・化学・生物" },
-      "license": { "en": "Academic, non-commercial research use only (see repository terms)", "ja": "学術・非商用研究目的に限る（リポジトリの利用条件を参照）" },
+      "modalities": {
+        "en": "Text (JSON); Physics, Chemistry, Biology",
+        "ja": "テキスト（JSON）；物理・化学・生物"
+      },
+      "license": {
+        "en": "Academic, non-commercial research use only (see repository terms)",
+        "ja": "学術・非商用研究目的に限る（リポジトリの利用条件を参照）"
+      },
       "citation": "Kyosuke Takami, Satoshi Sekine, & Yusuke Miyao. (2025). Evaluating Local LLMs on Japanese National University Entrance Examination Dataset in Comparison with Student Performance. Proceedings of the 18th International Conference on Educational Data Mining, 582–585. https://doi.org/10.5281/zenodo.15870238",
       "doi": "10.5281/zenodo.15870238",
       "publications": [],
@@ -55,10 +72,16 @@
         "en": "Vision-language evaluation on educational content as actually presented to students, with aggregated human response statistics.",
         "ja": "実際に生徒が目にする形式の教育コンテンツに対する視覚言語評価を、全国の解答統計と併せて行います。"
       },
-      "modalities": { "en": "Text + images (figures, diagrams, vertical Japanese text); JSONL", "ja": "テキスト＋画像（図・ダイアグラム・縦書き）；JSONL" },
-      "publications": ["hgmb2026"],
+      "modalities": {
+        "en": "Text + images (figures, diagrams, vertical Japanese text); JSONL",
+        "ja": "テキスト＋画像（図・ダイアグラム・縦書き）；JSONL"
+      },
+      "publications": [
+        "hgmb2026"
+      ],
       "repo": "https://github.com/KyosukeTakami/gakucho-benchmark",
-      "docs": "https://github.com/KyosukeTakami/gakucho-benchmark#readme"
+      "docs": "https://github.com/KyosukeTakami/gakucho-benchmark#readme",
+      "projectPage": "human-grounded-multimodal-benchmark"
     }
   ]
 }

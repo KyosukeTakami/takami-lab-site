@@ -15,10 +15,24 @@
       },
       "period": "2026-04 – 2028-03",
       "role": "co",
-      "objectives": { "en": "", "ja": "" },
-      "outcomes": { "en": "", "ja": "" },
-      "partners": { "en": "", "ja": "" },
-      "links": [{ "label": "Cabinet Office (BRIDGE plan, PDF)", "url": "https://www8.cao.go.jp/cstp/bridge/keikaku/r8-01_bridge_r8.pdf" }],
+      "objectives": {
+        "en": "",
+        "ja": ""
+      },
+      "outcomes": {
+        "en": "",
+        "ja": ""
+      },
+      "partners": {
+        "en": "",
+        "ja": ""
+      },
+      "links": [
+        {
+          "label": "Cabinet Office (BRIDGE plan, PDF)",
+          "url": "https://www8.cao.go.jp/cstp/bridge/keikaku/r8-01_bridge_r8.pdf"
+        }
+      ],
       "_todo": "Confirm publicly disclosable objectives, expected outcomes, partner institutions, and the official English project title."
     },
     {
@@ -34,7 +48,12 @@
       },
       "period": "2023-04 – 2027-03",
       "role": "pi",
-      "links": [{ "label": "KAKEN", "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23K17012" }]
+      "links": [
+        {
+          "label": "KAKEN",
+          "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23K17012"
+        }
+      ]
     },
     {
       "id": "kakenhi-23h01001",
@@ -44,12 +63,17 @@
         "en": "Extraction and Use of Highly Explainable and Transferable Indicators for AI in Education"
       },
       "funding": {
-        "en": "JSPS KAKENHI Grant-in-Aid for Scientific Research (B) (JP23H01001)",
-        "ja": "日本学術振興会 科学研究費助成事業 基盤研究(B)（JP23H01001）"
+        "en": "JSPS KAKENHI Grant-in-Aid for Scientific Research (B) (JP23K25698; JP23H01001 in FY2023)",
+        "ja": "日本学術振興会 科学研究費助成事業 基盤研究(B)（JP23K25698、2023年度はJP23H01001）"
       },
       "period": "2023-04 – 2026-03",
       "role": "co",
-      "links": [{ "label": "KAKEN", "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23H01001" }]
+      "links": [
+        {
+          "label": "KAKEN",
+          "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23K25698"
+        }
+      ]
     }
   ]
 }
