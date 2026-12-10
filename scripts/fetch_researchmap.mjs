@@ -1,7 +1,10 @@
 /**
  * Fetch researchmap WebAPI and write cache JSON for GitHub Pages.
  * - Reads site.config.json (researchmap.permalink, researchmap.types)
- * - Writes data/researchmap/{type}.json and data/researchmap/meta.json
+ * - Writes ONLY data/researchmap/{type}.json and data/researchmap/meta.json
+ *   (manually maintained content in data/*.json is never touched)
+ * - If a type fails to fetch, or unexpectedly returns 0 items while a non-empty
+ *   cache exists, the last successfully fetched cache for that type is kept.
  *
  * NOTE:
  *   researchmap WebAPI examples & parameters are documented in community notes like:
@@ -20,6 +23,14 @@ const outDir = path.join(repoRoot, "data", "researchmap");
 
 async function readJson(p) {
   return JSON.parse(await fs.readFile(p, "utf-8"));
+}
+
+async function readJsonOr(p, fallback) {
+  try {
+    return await readJson(p);
+  } catch {
+    return fallback;
+  }
 }
 
 async function writeJson(p, obj) {
@@ -98,21 +109,55 @@ async function main() {
 
   await fs.mkdir(outDir, { recursive: true });
 
+  const prevMeta = await readJsonOr(path.join(outDir, "meta.json"), {});
   const fetchedAt = new Date().toISOString();
-  const meta = { fetchedAt, permalink, baseUrl, types, source: "github-actions-cache" };
-
+  const status = {};
   let total = 0;
+  let okCount = 0;
 
   for (const t of types) {
-    const items = await fetchAllItems({ baseUrl, permalink, type: t });
-    total += items.length;
-    await writeJson(path.join(outDir, `${t}.json`), items);
-    console.log(`${t}: ${items.length}`);
+    const file = path.join(outDir, `${t}.json`);
+    const cached = await readJsonOr(file, []);
+    try {
+      const items = await fetchAllItems({ baseUrl, permalink, type: t });
+      if (items.length === 0 && Array.isArray(cached) && cached.length > 0) {
+        // Suspicious empty response: keep last good cache
+        status[t] = { ok: false, kept: cached.length, error: "empty response; kept previous cache" };
+        total += cached.length;
+        console.warn(`${t}: empty response — keeping previous cache (${cached.length})`);
+        continue;
+      }
+      await writeJson(file, items);
+      status[t] = { ok: true, count: items.length };
+      total += items.length;
+      okCount += 1;
+      console.log(`${t}: ${items.length}`);
+    } catch (e) {
+      const kept = Array.isArray(cached) ? cached.length : 0;
+      status[t] = { ok: false, kept, error: String(e?.message || e).slice(0, 300) };
+      total += kept;
+      console.warn(`${t}: fetch failed — keeping previous cache (${kept})\n${e?.message || e}`);
+    }
   }
 
-  meta.itemsTotal = total;
+  if (okCount === 0) {
+    // Nothing succeeded: leave meta.json (last successful sync) untouched
+    console.error("All researchmap fetches failed; cache left unchanged.");
+    process.exit(1);
+  }
+
+  const meta = {
+    fetchedAt,
+    permalink,
+    baseUrl,
+    types,
+    source: "github-actions-cache",
+    itemsTotal: total,
+    status,
+    lastFullSuccessAt: okCount === types.length ? fetchedAt : (prevMeta.lastFullSuccessAt ?? prevMeta.fetchedAt ?? null),
+  };
   await writeJson(path.join(outDir, "meta.json"), meta);
-  console.log(`Done. total=${total}`);
+  console.log(`Done. total=${total} (${okCount}/${types.length} types updated)`);
 }
 
 main().catch((e) => {

@@ -1,0 +1,67 @@
+{
+  "_comment": "Lab news (manually maintained; NOT overwritten by researchmap sync). 'date' is YYYY-MM or YYYY-MM-DD; items are sorted newest-first automatically. The home page shows the latest ui.newsOnHome items; the rest are in an expandable archive. Only add facts that can be verified.",
+  "items": [
+    {
+      "date": "2026-12",
+      "category": "accepted",
+      "text": {
+        "en": "One Practitioner Report accepted at LAK 2027.",
+        "ja": "LAK 2027 に Practitioner Report が1件採択されました。"
+      }
+    },
+    {
+      "date": "2026-11",
+      "category": "accepted",
+      "text": {
+        "en": "Two Full Papers accepted at LAK 2027.",
+        "ja": "LAK 2027 に Full Paper が2件採択されました。"
+      },
+      "link": "#pub-lak2027"
+    },
+    {
+      "date": "2026-11",
+      "category": "presented",
+      "text": {
+        "en": "Papers presented at ICCE 2026.",
+        "ja": "ICCE 2026 で論文を発表しました。"
+      },
+      "link": "#pub-icce2026"
+    },
+    {
+      "date": "2026-11",
+      "category": "published",
+      "text": {
+        "en": "A paper published in Findings of IJCNLP-AACL 2026.",
+        "ja": "Findings of IJCNLP-AACL 2026 に論文が掲載されました。"
+      },
+      "link": "#pub-aacl2026"
+    },
+    {
+      "date": "2026-10",
+      "category": "presented",
+      "text": {
+        "en": "Our work on LLM-based learner simulation presented at the EMNLP 2026 Main Conference.",
+        "ja": "LLMによる学習者シミュレーションに関する研究を EMNLP 2026 Main Conference で発表しました。"
+      },
+      "link": "#pub-emnlp2026"
+    },
+    {
+      "date": "2026-06",
+      "category": "accepted",
+      "text": {
+        "en": "Our work on classroom social network simulation accepted at AIED 2026.",
+        "ja": "教室の社会ネットワークシミュレーションに関する研究が AIED 2026 に採択されました。"
+      },
+      "link": "#pub-aied2026"
+    },
+    {
+      "date": "2026-04",
+      "category": "project",
+      "text": {
+        "en": "A new research project supported by the Cabinet Office's BRIDGE program launched (Kyosuke Takami participates as a co-investigator).",
+        "ja": "内閣府「研究開発とSociety5.0との橋渡しプログラム（BRIDGE）」による新たな研究プロジェクトが始動しました（高見は研究分担者として参画）。"
+      },
+      "link": "#project-bridge"
+    }
+  ]
+}

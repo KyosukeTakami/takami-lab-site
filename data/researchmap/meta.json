@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-01-04T16:12:51.935Z",
+  "fetchedAt": "2026-12-10T10:24:57.741Z",
   "permalink": "takamikyo",
   "baseUrl": "https://api.researchmap.jp",
   "types": [
@@ -9,5 +9,24 @@
     "awards"
   ],
   "source": "github-actions-cache",
-  "itemsTotal": 57
+  "itemsTotal": 82,
+  "status": {
+    "published_papers": {
+      "ok": true,
+      "count": 54
+    },
+    "presentations": {
+      "ok": true,
+      "count": 23
+    },
+    "research_projects": {
+      "ok": true,
+      "count": 4
+    },
+    "awards": {
+      "ok": true,
+      "count": 1
+    }
+  },
+  "lastFullSuccessAt": "2026-12-10T10:24:57.741Z"
 }

@@ -3,348 +3,506 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>教育AI・データサイエンス研究室 | Human–AI Education Science Lab</title>
-  <meta name="description" content="AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学。Human–AI Learning Systems, Educational Foundation Models, AI-mediated Social Infrastructures の研究を推進します。" />
+  <title>高見研究室 | Human–AI Learning Systems | 大阪教育大学</title>
+  <meta name="description" content="大阪教育大学 高見研究室（Takami Lab）は、人工知能、学習者モデリング、大規模言語モデル、計算社会科学、大規模教育データを用いて、人間とAIが共存する学習システムを研究しています。" />
+  <meta name="theme-color" content="#0a1120" />
 
-  <!-- OGP -->
-  <meta property="og:title" content="教育AI・データサイエンス研究室 | Human–AI Education Science Lab" />
-  <meta property="og:description" content="AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学" />
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Takami Lab" />
+  <meta property="og:title" content="高見研究室 | Human–AI Learning Systems | 大阪教育大学" />
+  <meta property="og:description" content="人間とAIが共存する学習社会の計算科学 — AI、学習者モデリング、LLM、計算社会科学、大規模教育データ。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
   <meta property="og:image" content="https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png" />
   <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="canonical" href="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
-  <link rel="stylesheet" href="assets/styles.css?v=20260707" />
+  <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261210" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="assets/app.js?v=20261210" />
 
-  <!-- JSON-LD: Organization -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "教育AI・データサイエンス研究室",
-    "alternateName": "Human–AI Education Science Lab",
-    "url": "https://kyosuketakami.github.io/takami-lab-site/",
-    "logo": "https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png",
-    "description": "AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "takami-k75@ex.osaka-kyoiku.ac.jp",
-      "contactType": "Research Inquiries"
-    }
-  }
-  </script>
-
-  <!-- JSON-LD: Person -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "高見 享佑",
-    "givenName": "享佑",
-    "familyName": "高見",
-    "alternateName": "Kyosuke Takami",
-    "jobTitle": "准教授",
-    "affiliation": {
-      "@type": "Organization",
-      "name": "大阪教育大学"
-    },
-    "url": "https://researchmap.jp/takamikyo",
-    "sameAs": [
-      "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ",
-      "https://researchmap.jp/takamikyo"
-    ],
-    "knowsAbout": [
-      "Human–AI Learning Systems",
-      "Educational Foundation Models",
-      "AI-mediated Social Infrastructures in Education"
+    "@graph": [
+      {
+        "@type": "ResearchOrganization",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/#lab",
+        "name": "高見研究室",
+        "alternateName": ["Takami Lab", "Human–AI Learning Systems"],
+        "description": "人間とAIが共存する学習社会の計算科学",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/ja.html",
+        "logo": "https://kyosuketakami.github.io/takami-lab-site/assets/favicon.svg",
+        "parentOrganization": { "@type": "CollegeOrUniversity", "name": "大阪教育大学" },
+        "founder": { "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi" },
+        "address": { "@type": "PostalAddress", "addressCountry": "JP" },
+        "email": "takami-k75@ex.osaka-kyoiku.ac.jp"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/ja.html#page",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/ja.html",
+        "name": "高見研究室 | Human–AI Learning Systems | 大阪教育大学",
+        "inLanguage": "ja",
+        "mainEntity": { "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi",
+        "name": "高見 享佑",
+        "givenName": "享佑",
+        "familyName": "高見",
+        "alternateName": "Kyosuke Takami",
+        "jobTitle": "准教授",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "大阪教育大学" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "大阪大学" },
+        "image": "https://kyosuketakami.github.io/takami-lab-site/assets/profile.jpg",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/ja.html",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ",
+          "https://orcid.org/0000-0002-0913-4641",
+          "https://researchmap.jp/takamikyo",
+          "https://github.com/KyosukeTakami"
+        ]
+      }
     ]
-  }
-  </script>
-
-  <!-- JSON-LD: Dataset -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    "name": "LA仮説生成データセット",
-    "description": "Learning Analytics研究のための仮説生成データセット",
-    "url": "https://github.com/KyosukeTakami/HypoGen_LA",
-    "creator": {
-      "@type": "Person",
-      "name": "高見 享佑"
-    }
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
   <header class="site-header">
     <div class="container header-row">
-      <a class="brand" href="#top" id="top">
-        <span class="brand-mark" aria-hidden="true">◎</span>
+      <a class="brand" href="#top" aria-label="高見研究室 トップ">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <line x1="16" y1="8" x2="16" y2="24" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="11" y="5" width="10" height="5" rx="1.5" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="22" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="12.6" y1="16" x2="19.4" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="25" r="3" fill="#2dd4bf"/>
+        </svg>
         <span class="brand-text">
-          <span class="brand-title" id="labName">教育AI・データサイエンス研究室</span>
-          <span class="brand-sub" id="labTagline">Human–AI Education Science</span>
+          <span class="brand-title">高見研究室 <span class="muted note">Takami Lab</span></span>
+          <span class="brand-sub">Human–AI Learning Systems</span>
         </span>
       </a>
 
-      <nav class="nav" role="navigation" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#datasets">Datasets</a>
-        <a href="join.html">Join Us</a>
-        <a href="#contact">Contact</a>
+      <nav class="nav" id="siteNav" aria-label="メインナビゲーション">
+        <a href="#top">ホーム</a>
+        <a href="#research">研究</a>
+        <a href="#publications">業績</a>
+        <a href="#people">メンバー</a>
+        <a href="#projects">プロジェクト</a>
+        <a href="#resources">研究資源</a>
+        <a href="#join">参加希望の方へ</a>
+        <a href="#collaborate">共同研究</a>
+        <a href="#contact">お問い合わせ</a>
       </nav>
 
       <div class="header-actions">
-        <a class="btn" href="index.html" aria-label="English version">EN</a>
-        <button class="btn ghost" id="toggleTheme" type="button" aria-label="Toggle theme">🌓</button>
-        <a class="btn" id="researchmapLink" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
+        <a class="btn small" href="index.html" lang="en" hreflang="en">English</a>
+        <button class="btn small icon" id="toggleTheme" type="button" aria-label="ダークモード切替">◐</button>
+        <button class="btn small nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">メニュー</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-left">
-        <h1 id="heroTitle">教育AI・データサイエンス研究室</h1>
-        <p class="lead" id="heroLead">
-          AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学者（Human–AI Education Scientist）として、人間・AIエージェント・社会ネットワークの相互作用から生じる学習現象の科学的理解を目指します。
-        </p>
+  <main id="main" class="container" data-page="home">
+    <span id="homePage" hidden></span>
 
-        <div class="hero-metrics" id="metrics">
-          <div class="metric">
-            <div class="metric-num" id="mPapers">–</div>
-            <div class="metric-label">Papers</div>
-          </div>
-          <div class="metric">
-            <div class="metric-num" id="mTalks">–</div>
-            <div class="metric-label">Talks</div>
-          </div>
-          <div class="metric">
-            <div class="metric-num" id="mProjects">–</div>
-            <div class="metric-label">Projects</div>
-          </div>
-        </div>
+    <!-- 1. Hero -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="eyebrow">高見研究室 · 大阪教育大学</div>
+      <h1 id="heroTitle">Human–AI Learning Systems</h1>
+      <p class="subtitle">人間とAIが共存する学習社会の計算科学</p>
+      <p class="subtitle-ja" lang="en">Computational Science of Learning, Intelligence, and Society</p>
 
-        <div class="hero-ctas">
-          <a class="btn primary" href="#research">Research</a>
-          <a class="btn primary" href="join.html">Join Us</a>
-          <a class="btn" href="#datasets">Datasets</a>
-          <a class="btn" href="#contact">Contact</a>
-        </div>
-        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-          <button class="btn" id="refreshBtn" type="button">researchmap から再取得</button>
-          <span class="muted" id="dataStatus"></span>
-        </div>
+      <div class="hero-body">
+        <p class="question">AIは人間の学習・認知・社会的行動をどこまで理解し、再現できるのか。そして、AIの導入は、人間が学ぶ社会の構造をどのように変えるのか。</p>
+        <p>高見研究室では、人工知能、計算モデリング、ラーニングアナリティクス、認知科学、社会ネットワーク分析を統合し、これらの問いに取り組んでいます。</p>
+        <p>個人の認知・学習過程から、教室内の社会的ダイナミクス、学校・社会規模の教育システムまで、複数のスケールを対象に、人間の実際の行動や教育データに基づいたAIモデルの構築と検証を行います。</p>
+        <p>長期的には、人間とAIが相互作用する学習システムのマルチスケールな計算論的理解を目指し、AIの基礎研究と現実の教育・社会課題をつなぐ研究を推進します。</p>
       </div>
 
-      <div class="hero-right">
-        <div class="card glass">
-          <div class="card-title">最新アップデート</div>
-          <ul class="timeline" id="updates">
-            <li>researchmap の業績を自動同期して表示します。</li>
-            <li><span class="kbd">Ctrl</span>+<span class="kbd">K</span> で検索（公開ページ内）</li>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#research">研究を見る</a>
+        <a class="btn" href="#publications">代表論文</a>
+        <a class="btn" href="#join">研究室への参加</a>
+        <a class="btn" href="#collaborate">共同研究のご相談</a>
+      </div>
+
+      <p class="hero-stats" id="metrics">
+        論文 <strong id="mPapers">–</strong> · 講演 <strong id="mTalks">–</strong> · 研究課題 <strong id="mProjects">–</strong>
+        — <a class="link" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a> から自動同期
+      </p>
+    </section>
+
+    <!-- 2. Research vision -->
+    <section class="section" id="vision" aria-labelledby="visionTitle">
+      <div class="eyebrow">研究ビジョン · 長期目標</div>
+      <h2 class="vision-statement" id="visionTitle">人間とAIが共存する学習システムのマルチスケール計算論的統合理論の構築</h2>
+      <p class="muted" lang="en" style="margin-top:-6px">Toward a Multiscale Computational Theory of Human–AI Learning Systems</p>
+      <p style="max-width:820px">
+        私たちは、教育をAIの単なる応用先としてではなく、人間の知能・学習・社会的行動の原理を解明するための実証フィールドとして捉えます。
+        教室・学校・国の教育システムは、個人の認知、社会的相互作用、制度的構造が交わる、生態学的妥当性の高い貴重なデータの場であり、
+        そこにAIが新たな参加者として加わりつつあります。
+      </p>
+      <p class="muted" style="max-width:820px">
+        マルチスケールな統合理論は、すでに完成した成果ではなく、研究室の長期的な研究目標です。現在は、各スケールでその構成要素を構築・検証しています。
+      </p>
+
+      <div class="grid-2 vision-grid">
+        <div class="card">
+          <div class="status-label">現在の到達点</div>
+          <ul class="bullets">
+            <li>LLMによる学習者シミュレーションの、人間データに基づく検証（EMNLP 2026）</li>
+            <li>解答パターンに基づく全国規模の学習者プロファイリング（LAK 2027 採択）</li>
+            <li>LLMエージェントを用いた教室の社会ネットワークの較正シミュレーション（AIED 2026）</li>
+            <li>実教育データに対するプライバシー保護型LLM支援分析（ICCE 2026）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="status-label">今後目指す方向</div>
+          <ul class="bullets">
+            <li>人間の実際の行動に根拠づけられた学習者基盤モデル</li>
+            <li>個人・集団・社会のモデルを結合するマルチスケールな枠組み</li>
+            <li>AIエージェントが学習コミュニティと教育システムをどう変えるかの解明</li>
+            <li>公教育のための責任あるAI基盤</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <!-- 3. News -->
+    <section class="section" id="news" aria-labelledby="newsTitle">
       <div class="section-head">
-        <h2>About</h2>
-        <p class="muted">研究室紹介・教員プロフィール</p>
+        <div>
+          <div class="eyebrow">News</div>
+          <h2 id="newsTitle">最新ニュース</h2>
+        </div>
+      </div>
+      <div id="newsList"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <!-- 4. Research themes -->
+    <section class="section" id="research" aria-labelledby="researchTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Research Agenda</div>
+          <h2 id="researchTitle">研究テーマ：個人・集団・社会</h2>
+          <p class="muted">異なるスケールで人間とAIの学習システムを研究する、相互に結びついた3つの研究プログラム。</p>
+        </div>
+      </div>
+      <div class="theme-grid" id="themeCards"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <!-- 5. Framework -->
+    <section class="section" id="framework" aria-labelledby="frameworkTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Multiscale Research Framework</div>
+          <h2 id="frameworkTitle">個人から社会へ、社会から個人へ</h2>
+          <p class="muted">個人の学習が集団のダイナミクスや社会的パターンを生み出し（ボトムアップ）、制度や社会構造が個人の学習を方向づける（トップダウン）。</p>
+        </div>
+      </div>
+      <div class="framework">
+        <div class="figure-wrap" id="multiscaleFigure">
+          <noscript><p>社会スケール（学校・制度・社会）↕ 集団スケール（教室・社会ネットワーク・エージェント）↕ 個人スケール（認知・個性・学習）</p></noscript>
+        </div>
+        <div>
+          <h3 class="sub-head" style="margin-top:0">横断的な研究基盤</h3>
+          <ul class="foundation-list">
+            <li><strong>Foundation Models</strong><span>研究対象であり研究手段でもあるLLM・マルチモーダルモデル。</span></li>
+            <li><strong>Human Behavioral Data</strong><span>モデルを根拠づけ、検証するための実際の反応・相互作用・成果のデータ。</span></li>
+            <li><strong>Multimodal Learning Analytics</strong><span>テキスト、画像、ログ、評価データを横断する学習分析。</span></li>
+            <li><strong>Computational Modeling</strong><span>学習の認知モデル・統計モデル・マルチレベルモデル。</span></li>
+            <li><strong>Multi-Agent Simulation</strong><span>エージェントベース／LLMベースの社会的学習シミュレーション。</span></li>
+            <li><strong>Responsible and Privacy-Preserving AI</strong><span>公教育のためのローカル・プライバシー配慮型AI。</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Selected publications -->
+    <section class="section" id="publications" aria-labelledby="pubTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Publications</div>
+          <h2 id="pubTitle">代表論文</h2>
+          <p class="muted">採択済み・未刊行の論文とプレプリント（査読前）はその旨を明記しています。</p>
+        </div>
+        <a class="btn" href="publications-ja.html">全業績・講演一覧 →</a>
+      </div>
+      <div class="pub-grid" id="selectedPubs"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <!-- 7. Featured projects -->
+    <section class="section" id="projects" aria-labelledby="projTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Projects / Grants</div>
+          <h2 id="projTitle">主要プロジェクト</h2>
+          <p class="muted">研究代表者・研究分担者の別を明記しています。</p>
+        </div>
+      </div>
+      <div class="project-grid" id="featuredProjects"><p class="muted">読み込み中…</p></div>
+      <details class="more">
+        <summary>全ての研究課題（researchmapから自動同期）</summary>
+        <ol class="publist" id="projectList"></ol>
+      </details>
+    </section>
+
+    <!-- 8. Resources -->
+    <section class="section" id="resources" aria-labelledby="resTitle">
+      <span id="datasets"></span>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Open Research Resources</div>
+          <h2 id="resTitle">公開研究資源</h2>
+          <p class="muted">公開済みのデータセット・ベンチマーク・コード。利用前に各リポジトリの利用条件をご確認ください。</p>
+        </div>
+        <a class="btn" href="https://github.com/KyosukeTakami" target="_blank" rel="noreferrer">GitHub →</a>
+      </div>
+      <div class="resource-grid" id="resourceCards"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <!-- 9. People -->
+    <section class="section" id="people" aria-labelledby="peopleTitle">
+      <span id="about"></span>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">People</div>
+          <h2 id="peopleTitle">研究室主宰者・メンバー</h2>
+        </div>
+      </div>
+      <div class="professor-card" id="piCard"><p class="muted">読み込み中…</p></div>
+      <div id="memberGroups" hidden></div>
+    </section>
+
+    <!-- Academic service & awards -->
+    <section class="section" id="service" aria-labelledby="serviceTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Academic Service &amp; Awards</div>
+          <h2 id="serviceTitle">学術活動・受賞</h2>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>受賞</h3>
+          <ul class="service-list" id="awardList"></ul>
+          <p class="muted small">賞の名称はresearchmapの登録情報に準拠しています。</p>
+        </div>
+        <div class="card">
+          <h3>学術コミュニティへの貢献</h3>
+          <ul class="service-list" id="serviceList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Infrastructure -->
+    <section class="section" id="infrastructure" aria-labelledby="infraTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Research Infrastructure</div>
+          <h2 id="infraTitle">研究環境</h2>
+        </div>
+      </div>
+      <div class="grid-2" id="infraCards"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <!-- 11a. Join -->
+    <section class="section" id="join" aria-labelledby="joinTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Join Us</div>
+          <h2 id="joinTitle">高見研究室への参加</h2>
+        </div>
+      </div>
+      <div class="card highlight-card">
+        <p>人工知能、機械学習、自然言語処理、計算社会科学、学習科学、教育データサイエンスに関心のある、意欲的な学生・研究者からのお問い合わせを歓迎します。</p>
+        <p>本研究室では、実際の教育データ、計算モデル、AIシステムを用いて、人間の学習と知能に関する基礎的な問いに取り組むことができます。</p>
+        <p style="margin:0">特に、AIの進展と、人間の行動・学習の科学的理解とをつなぐ研究を志す方を歓迎します。</p>
       </div>
 
-      <!-- 教員プロフィールカード -->
-      <div class="professor-card">
-        <img src="assets/profile.jpg" alt="高見 享佑" class="professor-image" />
-        <div class="professor-info">
-          <h3>高見 享佑（Kyosuke Takami）<span class="title">准教授</span></h3>
-          <p class="affiliation muted">大阪教育大学 数理・知能情報部門</p>
-          <p class="bio">
-            AIが人間の学習社会をどのように変えるかを研究する計算論的教育科学者（Human–AI Education Scientist）。
-            大規模言語モデル、マルチモーダル学習データ、社会ネットワーク分析を統合し、
-            AI介入が動機づけ・意思決定・人間関係に与える影響を計算論的に解明する。
-          </p>
-          <ul class="research-interests">
-            <li>Human–AI Learning Systems</li>
-            <li>Educational Foundation Models</li>
-            <li>AI-mediated Social Infrastructures</li>
+      <div class="grid-3" style="margin-top:16px">
+        <div class="card">
+          <h3>参加の形態</h3>
+          <ul class="bullets">
+            <li>学部生の卒業研究</li>
+            <li>修士課程での研究</li>
+            <li>博士課程学生との共同研究</li>
+            <li>国際研究インターンシップ</li>
+            <li>訪問学生・訪問研究者</li>
+            <li>ポスドクフェローシップへの応募</li>
           </ul>
-          <div class="professor-links">
-            <a href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">Email</a>
-            <a href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
-            <a href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&hl=ja" target="_blank" rel="noreferrer">Google Scholar</a>
+        </div>
+        <div class="card">
+          <h3>フェローシップ等</h3>
+          <p class="small muted">各制度の応募資格・受入条件に応じて検討可能です。</p>
+          <ul class="bullets">
+            <li>日本学術振興会（JSPS）特別研究員・外国人特別研究員</li>
+            <li>国際的な訪問研究プログラム</li>
+            <li>共同研究資金</li>
+            <li>所属大学の派遣・留学制度</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>歓迎するバックグラウンド</h3>
+          <div class="chips">
+            <span class="chip">計算機科学</span>
+            <span class="chip">人工知能</span>
+            <span class="chip">機械学習</span>
+            <span class="chip">自然言語処理</span>
+            <span class="chip">データサイエンス</span>
+            <span class="chip">計算論的神経科学</span>
+            <span class="chip">計算社会科学</span>
+            <span class="chip">認知科学</span>
+            <span class="chip">教育工学</span>
+            <span class="chip">学習科学</span>
           </div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card">
+          <h3>お問い合わせの際に</h3>
+          <p class="small">以下をお送りいただくとスムーズです。</p>
+          <ul class="bullets">
+            <li>CV（履歴書・業績一覧）</li>
+            <li>研究関心の簡単な説明</li>
+            <li>これまでの研究経験</li>
+            <li>GitHubや論文へのリンク（あれば）</li>
+            <li>希望する研究期間</li>
+            <li>想定している資金源（該当する場合）</li>
+          </ul>
+          <p style="margin-top:14px"><a class="btn primary" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp?subject=%E7%A0%94%E7%A9%B6%E5%AE%A4%E5%8F%82%E5%8A%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a></p>
+        </div>
+        <div class="card">
+          <h3>ご留意ください</h3>
+          <p class="small muted">
+            大学院への入学資格・入試、および指導可能な課程は、大阪教育大学の制度に従います。
+            お問い合わせいただくことで、入学、資金付きポスト、訪問研究者としての受入れが保証されるものではありません。
+            フェローシップ等への応募は、各制度の資格要件と審査に従います。
+          </p>
+          <p class="small" style="margin:0">
+            学部生・大学院進学希望の方は <a class="link" href="join.html">研究室参加案内（詳細）</a> もご覧ください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11b. Collaborate -->
+    <section class="section" id="collaborate" aria-labelledby="collabTitle">
+      <span id="visiting"></span>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Collaborate</div>
+          <h2 id="collabTitle">共同研究</h2>
+          <p class="muted">教育AI・ラーニングアナリティクスの研究者に限らず、AI・機械学習・自然言語処理・認知科学・計算社会科学の研究者との共同研究を歓迎します。</p>
         </div>
       </div>
 
       <div class="grid-2">
         <div class="card">
-          <h3>Vision</h3>
-          <p>
-            Human–AI Learning Systemsの科学的理解を通じて、教育AIを単なるツールではなく人間社会における新しい知的主体として捉えます。大規模言語モデル、マルチモーダル学習データ、社会ネットワーク分析を統合し、AI介入が動機づけ・意思決定・人間関係に与える影響を計算論的に解明します。
-          </p>
+          <h3>共同研究テーマの例</h3>
           <ul class="bullets">
-            <li>大規模言語モデル × マルチモーダル学習データ</li>
-            <li>社会ネットワーク分析 × AI介入効果</li>
-            <li>教育政策・学校現場との連携による社会実装</li>
+            <li>基盤モデルの人間データに基づく評価</li>
+            <li>LLMによる学習者シミュレーション</li>
+            <li>人間の認知の計算モデリング</li>
+            <li>パーソナリティを考慮したAI</li>
+            <li>マルチエージェントシステムと社会的行動の創発</li>
+            <li>教室の社会ネットワークシミュレーション</li>
+            <li>マルチスケール計算モデリング</li>
+            <li>教育基盤モデル</li>
+            <li>大規模教育ベンチマーク</li>
+            <li>プライバシー保護・責任あるAI</li>
+            <li>人間とAIの協働</li>
+            <li>文化横断的な教育AI</li>
           </ul>
         </div>
-
         <div class="card">
-          <h3>Join</h3>
-          <p>
-            計算論的教育科学、AI×教育、データサイエンスに興味のある学生・共同研究者を歓迎します。
-            <br />テーマ：Human–AI Learning Systems、Educational Foundation Models、AI-mediated Social Infrastructuresなど。
-          </p>
-          <div class="chips">
-            <span class="chip">LLM</span>
-            <span class="chip">Multimodal AI</span>
-            <span class="chip">Network Science</span>
-            <span class="chip">Computational Methods</span>
-            <span class="chip">Educational Policy</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="research" class="section">
-      <div class="section-head">
-        <h2>Research</h2>
-        <p class="muted">研究概要</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="card">
-          <h3>Human–AI Learning Systems</h3>
-          <p>人間・AIエージェント・社会ネットワークの相互作用から生じる学習現象を科学的に解明し、AI介入が学習者の動機づけ・意思決定・人間関係に与える影響を計算論的に理解します。</p>
-        </div>
-        <div class="card">
-          <h3>Educational Foundation Models</h3>
-          <p>大規模言語モデルとマルチモーダル学習データを統合し、教育における新しい知的主体としてのAIの可能性を探究します。個別最適化と社会的学習の両立を目指します。</p>
-        </div>
-        <div class="card">
-          <h3>AI-mediated Social Infrastructures in Education</h3>
-          <p>教育政策・学校現場との連携を通じて、科学的知見と社会実装を往還させます。AIが介在する教育の社会基盤を設計・評価し、持続可能な教育システムを構築します。</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="section-head">
-        <h2>Publications</h2>
-        <div class="section-actions">
-          <input class="input" id="searchInput" type="search" placeholder="Search title / venue / year…" />
-          <select class="select" id="yearFilter">
-            <option value="">All years</option>
-          </select>
+          <h3>本研究室が提供できること</h3>
+          <ul class="bullets">
+            <li>実際の人間行動・教育に関する研究フィールド</li>
+            <li>全国規模の教育データに関する研究経験</li>
+            <li>学習者モデリング・社会ネットワーク分析の専門性</li>
+            <li>教育学・認知科学の視点</li>
+            <li>ローカル／マルチGPUのAI計算環境（利用可能な範囲で）</li>
+            <li>学校現場での研究・教育政策に関する経験</li>
+            <li>教育実践者が参加する人間中心の評価</li>
+          </ul>
+          <p class="small muted" style="margin-top:10px">教育データの利用は、倫理審査とデータ利用契約の範囲に限られます（<a class="link" href="#infrastructure">研究環境</a>参照）。</p>
         </div>
       </div>
 
-      <div class="card">
-        <div class="list-head">
-          <span class="muted" id="pubCount">– items</span>
-          <a class="muted link" id="pubExport" href="#" download="publications.json">export json</a>
+      <h3 class="sub-head">交流・投稿対象の研究コミュニティ</h3>
+      <p class="small muted">以下は研究上の交流や投稿の対象とするコミュニティであり、すべてに採択・発表実績があることを示すものではありません。</p>
+      <dl class="community-list">
+        <div><dt>人工知能・機械学習</dt><dd>NeurIPS, ICML, ICLR, AAAI, IJCAI</dd></div>
+        <div><dt>自然言語処理</dt><dd>ACL, EMNLP, NAACL</dd></div>
+        <div><dt>教育AI・ラーニングアナリティクス</dt><dd>AIED, LAK, EDM, ICCE</dd></div>
+        <div><dt>学際領域</dt><dd>計算社会科学、認知科学、学習科学、ヒューマン・コンピュータ・インタラクション</dd></div>
+      </dl>
+      <p style="margin-top:18px"><a class="btn primary" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp?subject=%E5%85%B1%E5%90%8C%E7%A0%94%E7%A9%B6%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">共同研究を相談する</a></p>
+    </section>
+
+    <!-- 12. Contact -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2 id="contactTitle">お問い合わせ</h2>
         </div>
-        <ol class="publist" id="pubList">
-          <li class="muted">Loading…</li>
-        </ol>
       </div>
-    </section>
-
-    <section id="datasets" class="section">
-      <div class="section-head">
-        <h2>Public Datasets</h2>
-        <p class="muted">公開データセット</p>
-      </div>
-
-      <div class="card">
-        <ul class="bullets">
-          <li>
-            <strong>LA仮説生成データセット</strong><br />
-            <a class="link" href="https://github.com/KyosukeTakami/HypoGen_LA" target="_blank" rel="noreferrer">https://github.com/KyosukeTakami/HypoGen_LA</a>
-          </li>
-          <li>
-            <strong>LLMのためのセンター試験データセット</strong><br />
-            <a class="link" href="https://github.com/KyosukeTakami/center-examination-jp" target="_blank" rel="noreferrer">https://github.com/KyosukeTakami/center-examination-jp</a>
-          </li>
-          <li>
-            <strong>LLMのための全国学力・学習状況調査問題セット</strong><br />
-            <a class="link" href="https://github.com/KyosukeTakami/gakucho-benchmark" target="_blank" rel="noreferrer">https://github.com/KyosukeTakami/gakucho-benchmark</a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="talks" class="section">
-      <div class="section-head">
-        <h2>Talks / Presentations</h2>
-        <p class="muted">researchmap の「講演・口頭発表等」から自動生成</p>
-      </div>
-
-      <div class="card">
-        <ol class="publist" id="talkList">
-          <li class="muted">Loading…</li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-head">
-        <h2>Projects / Grants</h2>
-        <p class="muted">researchmap の「共同研究・競争的資金等の研究課題」から自動生成</p>
-      </div>
-
-      <div class="grid-2" id="projectCards">
-        <div class="card muted">Loading…</div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="section-head">
-        <h2>Contact</h2>
-        <p class="muted">メールと研究者ページへのリンク</p>
-      </div>
-
       <div class="card">
         <div class="contact-grid">
           <div>
-            <div class="label">Affiliation</div>
-            <div>大阪教育大学 数理・知能情報部門</div>
+            <div class="label">所属</div>
+            <div>大阪教育大学 数理・知能情報部門 高見研究室</div>
           </div>
           <div>
             <div class="label">Email</div>
             <div><a class="link" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">takami-k75@ex.osaka-kyoiku.ac.jp</a></div>
           </div>
           <div>
-            <div class="label">researchmap</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://researchmap.jp/takamikyo">https://researchmap.jp/takamikyo</a></div>
-          </div>
-          <div>
-            <div class="label">GitHub</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://github.com/KyosukeTakami">https://github.com/KyosukeTakami</a></div>
-          </div>
-          <div>
-            <div class="label">Google Scholar</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&hl=ja">Google Scholar Profile</a></div>
+            <div class="label">研究者情報</div>
+            <div class="pub-links">
+              <a class="link" target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ&amp;hl=ja">Google Scholar</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://orcid.org/0000-0002-0913-4641">ORCID</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://researchmap.jp/takamikyo">researchmap</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://github.com/KyosukeTakami">GitHub</a>
+            </div>
           </div>
         </div>
       </div>
-
-      <footer class="site-footer">
-        <div class="muted">
-          © <span id="yearNow"></span> <span id="footerLab">教育AI・データサイエンス研究室</span> · Built for GitHub Pages
-        </div>
-      </footer>
     </section>
   </main>
 
-  <script type="module" src="assets/app.js?v=20260707"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="サブナビゲーション">
+        <a href="#news">ニュース</a>
+        <a href="#framework">研究の枠組み</a>
+        <a href="#infrastructure">研究環境</a>
+        <a href="#service">学術活動・受賞</a>
+        <a href="publications-ja.html">全業績</a>
+        <a href="publications-ja.html#talks">講演</a>
+        <a href="join.html">参加案内（詳細）</a>
+        <a href="index.html" lang="en">English</a>
+      </nav>
+      <div class="muted">© <span id="yearNow"></span> 高見研究室（Takami Lab）· 大阪教育大学。業績データはresearchmapから同期しています。</div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js?v=20261210"></script>
 </body>
 </html>

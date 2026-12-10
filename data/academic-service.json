@@ -1,0 +1,41 @@
+{
+  "_comment": "Academic service (manually maintained). Awards are NOT listed here: they are rendered automatically from researchmap (data/researchmap/awards.json) so that official award names stay in sync. Never list papers under review, confidential review assignments, or reviewed-paper details. 'source': 'researchmap' (verified against researchmap committee_memberships) or 'self-reported' (please confirm before publishing).",
+  "items": [
+    {
+      "role": { "en": "Program Committee", "ja": "プログラム委員" },
+      "venue": "International Conference on Learning Analytics and Knowledge (LAK)",
+      "period": "2022–2024",
+      "source": "researchmap"
+    },
+    {
+      "role": { "en": "Program Committee", "ja": "プログラム委員" },
+      "venue": "LAK 2027",
+      "period": "2027",
+      "source": "self-reported"
+    },
+    {
+      "role": { "en": "Program Committee", "ja": "プログラム委員" },
+      "venue": "International Conference on Computers in Education (ICCE)",
+      "period": "2021–2024",
+      "source": "researchmap"
+    },
+    {
+      "role": { "en": "Reviewer", "ja": "査読者" },
+      "venue": "ICLR 2027",
+      "period": "2027",
+      "source": "self-reported"
+    },
+    {
+      "role": { "en": "Reviewer", "ja": "査読者" },
+      "venue": "ACL Rolling Review",
+      "period": "",
+      "source": "self-reported"
+    },
+    {
+      "role": { "en": "Co-chair, SIG 3 (Learning Analytics in K-12 Practice)", "ja": "SIG 3（初等中等教育におけるLAの実践）co-chair" },
+      "venue": "Research Council of Evidence-Driven Education",
+      "period": "2022–Present",
+      "source": "researchmap"
+    }
+  ]
+}

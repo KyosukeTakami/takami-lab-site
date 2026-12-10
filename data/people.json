@@ -1,0 +1,35 @@
+{
+  "_comment": "Lab members (manually maintained; NOT overwritten by researchmap sync). Categories with an empty 'members' array are hidden on the public page. Only list people who are actually affiliated with the lab (no external collaborators, no unconfirmed incoming members). Member fields: name_en, name_ja, role {en,ja}, topic {en,ja}, image, links {website, github, scholar, orcid}, years (for alumni).",
+  "pi": {
+    "name_en": "Kyosuke Takami, Ph.D.",
+    "name_ja": "高見 享佑（博士（理学））",
+    "image": "assets/profile.jpg",
+    "positions": [
+      { "en": "Associate Professor, Osaka Kyoiku University", "ja": "大阪教育大学 准教授" },
+      {
+        "en": "Head, Education AI and Data Science Division, Collaborative Innovation Center, Osaka Kyoiku University",
+        "ja": "大阪教育大学 産学官イノベーション共創センター 教育AI・データサイエンス共創推進部門 部門長"
+      }
+    ],
+    "career": [
+      { "period": "2025–Present", "en": "Osaka Kyoiku University — Associate Professor", "ja": "大阪教育大学 — 准教授" },
+      { "period": "2023–2025", "en": "National Institute for Educational Policy Research (Educational Data Science Center) — Senior Researcher", "ja": "国立教育政策研究所 教育データサイエンスセンター — 主任研究官" },
+      { "period": "2021–2023", "en": "Kyoto University (Academic Center for Computing and Media Studies) — Researcher", "ja": "京都大学 学術情報メディアセンター — 特定研究員" },
+      { "period": "2013–2021", "en": "National Institute of Information and Communications Technology — Research Collaborator", "ja": "情報通信研究機構 脳情報通信融合研究センター — 協力研究員" },
+      { "period": "", "en": "Former high school teacher", "ja": "元 高等学校教諭" },
+      { "period": "2019", "en": "Ph.D. in Science, Osaka University", "ja": "博士（理学）, 大阪大学" }
+    ],
+    "interests": {
+      "en": ["Artificial Intelligence", "Large Language Models", "Learning Analytics", "Computational Social Science", "Learner Modeling", "Human Simulation", "Social Neuroscience"],
+      "ja": ["人工知能", "大規模言語モデル", "ラーニングアナリティクス", "計算社会科学", "学習者モデリング", "人間シミュレーション", "社会神経科学"]
+    }
+  },
+  "categories": [
+    { "id": "researchers", "label": { "en": "Researchers", "ja": "研究員" }, "members": [] },
+    { "id": "doctoral", "label": { "en": "Doctoral Students", "ja": "博士課程学生" }, "members": [] },
+    { "id": "masters", "label": { "en": "Master's Students", "ja": "修士課程学生" }, "members": [] },
+    { "id": "undergraduate", "label": { "en": "Undergraduate Students", "ja": "学部生" }, "members": [] },
+    { "id": "visiting", "label": { "en": "Visiting Researchers", "ja": "訪問研究者" }, "members": [] },
+    { "id": "alumni", "label": { "en": "Alumni", "ja": "修了生・卒業生" }, "members": [] }
+  ]
+}

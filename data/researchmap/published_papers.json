@@ -1,5 +1,920 @@
 [
   {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55636757",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55636757",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-12-10T09:27:28Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-12-10T09:35:00Z",
+    "paper_title": {
+      "ja": "Same Score, Different Needs: Response-Type-Based Learner Profiling at Scale Using Japan’s National Assessment of Academic Ability"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Yuka Tateisi"
+        },
+        {
+          "name": "Yusuke Miyao"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+    ],
+    "publication_date": "2027-03",
+    "publication_name": {
+      "ja": "17th International Conference on Learning Analytics & Knowledge (LAK27) accepted in Main conference Full paper (overall acceptance rate of 25.9%)"
+    },
+    "referee": true,
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55636722",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55636722",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-12-10T09:21:13Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-12-10T09:21:13Z",
+    "paper_title": {
+      "ja": "Aggregated-Only, Local-First AI for Teacher Workshops: A Municipal Deployment of a Well-Being Data Dashboard with an LLM Assistant"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Kzuki Niwayama"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+    ],
+    "publication_date": "2027-03",
+    "publication_name": {
+      "ja": "Companion Proceedings of 17th International Conference on Learning Analytics & Knowledge (LAK27) accepted in Practitioner Track"
+    },
+    "languages": [
+      "eng"
+    ],
+    "referee": true,
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55540899",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55540899",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-25T13:40:54Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-12-10T09:35:38Z",
+    "paper_title": {
+      "ja": "How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Huiyong Li"
+        },
+        {
+          "name": "Li Chen"
+        },
+        {
+          "name": "Yiling Dai"
+        },
+        {
+          "name": "Gen Li"
+        },
+        {
+          "name": "Wei Shi"
+        },
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Shin'ichi Konomi"
+        }
+      ]
+    },
+    "publication_date": "2027-03",
+    "publication_name": {
+      "ja": "17th International Conference on Learning Analytics & Knowledge (LAK27) accepted in Main conference Full paper (overall acceptance rate of 25.9%)"
+    },
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55540800",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55540800",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-25T13:25:20Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-25T13:25:20Z",
+    "paper_title": {
+      "ja": "Knowing Isn’t What You Think: Designing a Dashboard for Supporting Knowledge Monitoring"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Li Chen"
+        },
+        {
+          "name": "Gen Li"
+        },
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Ryota Yamamoto"
+        },
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Xuewang Geng"
+        },
+        {
+          "name": "Masanori Yamada, Atsushi"
+        },
+        {
+          "name": "Shimada"
+        }
+      ]
+    },
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE2026)"
+    },
+    "languages": [
+      "eng"
+    ],
+    "referee": true,
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467197",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55467197",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-12T12:38:59Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T12:40:47Z",
+    "paper_title": {
+      "ja": "Privacy-Preserving LLM-Assisted Learning Analytics with Natural Language Interfaces for Educational Data"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Hiroaki Funayama"
+        },
+        {
+          "name": "Li Chen"
+        },
+        {
+          "name": "Kazuki Niwayama"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+    ],
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE 2026)"
+    },
+    "referee": true,
+    "invited": false,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050",
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467195",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55467195",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-12T12:37:29Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T12:41:14Z",
+    "paper_title": {
+      "ja": "Investigating Oddness Annotation Ambiguity in LLM-Generated Stories for Elementary School Kanji Learning"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kento Yoshimura, Kouta Nakayama, Takashi Kodama, Momoka Furuhashi and Kyousuke Takami"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+    ],
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE 2026)"
+    },
+    "referee": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050",
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467190",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55467190",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-12T12:35:57Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T12:42:14Z",
+    "paper_title": {
+      "ja": "CodeExemplar: Example-Based Scaffolding for Introductory Programming in the GenAI Era"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Shin'Ichi Konomi"
+        }
+      ]
+    },
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE 2026)"
+    },
+    "referee": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55466773",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55466773",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-12T10:52:57Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T12:36:22Z",
+    "paper_title": {
+      "ja": "CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Huiyong Li"
+        },
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Shin'Ichi Konomi"
+        }
+      ]
+    },
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE 2026)"
+    },
+    "referee": true,
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55451040",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55451040",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-10T06:45:01Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-10T06:45:01Z",
+    "paper_title": {
+      "ja": "Investigating Learner-Aware Design of LLM-Generated Educational Feedback"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Momoka Furuhashi"
+        },
+        {
+          "name": "Kouta Nakayama"
+        },
+        {
+          "name": "Noboru Kawai"
+        },
+        {
+          "name": "Takashi Kodama"
+        },
+        {
+          "name": "Saku Sugawara"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+    ],
+    "publisher": {
+      "ja": "Association for Computational Linguistics"
+    },
+    "publication_date": "2026-11",
+    "publication_name": {
+      "ja": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+    },
+    "languages": [
+      "eng"
+    ],
+    "referee": true,
+    "published_paper_type": "international_conference_proceedings",
+    "is_international_journal": true,
+    "rm:is_open_access": true,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050",
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://aclanthology.org/2026.findings-aacl.4.pdf",
+        "label": "url",
+        "is_downloadable": true
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/54703047",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "54703047",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-08-21T11:13:09Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T10:55:53Z",
+    "paper_title": {
+      "ja": "How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?",
+      "en": "How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Momoka Furuhashi"
+        },
+        {
+          "name": "Kouta Nakayama"
+        },
+        {
+          "name": "Takashi Kodama"
+        },
+        {
+          "name": "Saku Sugawara"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ],
+      "en": [
+        {
+          "name": "Momoka Furuhashi"
+        },
+        {
+          "name": "Kouta Nakayama"
+        },
+        {
+          "name": "Takashi Kodama"
+        },
+        {
+          "name": "Saku Sugawara"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+    ],
+    "publication_date": "2026-10",
+    "publication_name": {
+      "ja": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference acceptance rate: 15.4%; 2,719 / 17,669 submissions)",
+      "en": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference acceptance rate: 15.4%; 2,719 / 17,669 submissions)"
+    },
+    "languages": [
+      "eng"
+    ],
+    "referee": true,
+    "rm:is_open_access": false
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/54703015",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "54703015",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-08-21T11:04:21Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-08-27T02:17:23Z",
+    "paper_title": {
+      "ja": "Beyond ICT Skills:Acceptance of Computer-Based Testing Among High School and University Students",
+      "en": "Beyond ICT Skills:Acceptance of Computer-Based Testing Among High School and University Students"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Noboru Kawai"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ],
+      "en": [
+        {
+          "name": "Noboru Kawai"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+    ],
+    "publisher": {
+      "ja": "IEEE Technical Committee on Learning Technology"
+    },
+    "publication_date": "2026-07-09",
+    "publication_name": {
+      "ja": "The 26 th International Conference on Advanced Learning Technologies (ICALT 2026)",
+      "en": "The 26 th International Conference on Advanced Learning Technologies (ICALT 2026)"
+    },
+    "languages": [
+      "eng"
+    ],
+    "referee": true,
+    "published_paper_type": "international_conference_proceedings",
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050",
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/54374474",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "54374474",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-07-12T02:27:44Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-08-27T02:17:56Z",
+    "paper_title": {
+      "ja": "When Even Experts Disagree: Human-in-the-Loop Evaluation of LLM-Generated Hypotheses for Learning Analytics",
+      "en": "When Even Experts Disagree: Human-in-the-Loop Evaluation of LLM-Generated Hypotheses for Learning Analytics"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Rwitajit Majumdar"
+        },
+        {
+          "name": "Brendan Flanagan"
+        }
+      ],
+      "en": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Rwitajit Majumdar"
+        },
+        {
+          "name": "Brendan Flanagan"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+    ],
+    "publication_date": "2026-06-29",
+    "publication_name": {
+      "ja": "IEEE Access",
+      "en": "IEEE Access"
+    },
+    "referee": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "doi": [
+        "10.1109/ACCESS.2026.3708316"
+      ],
+      "rm:research_project_id": [
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "label": "doi",
+        "@id": "https://doi.org/10.1109/ACCESS.2026.3708316",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/53059725",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "53059725",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-03-25T10:00:40Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-08-22T11:26:52Z",
+    "paper_title": {
+      "ja": "From Rule-Based to LLM-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Masahiko Haruno"
+        }
+      ]
+    },
+    "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+    ],
+    "publication_date": "2026-06-28",
+    "publication_name": {
+      "ja": "Artificial Intelligence in Education (AIED 2026), Accepted as SHORT paper (acceptance rate 15.3%)"
+    },
+    "referee": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "doi": [
+        "10.1007/978-3-032-29760-0_42"
+      ],
+      "rm:research_project_id": [
+        "42081302",
+        "42081300",
+        "32107445"
+      ]
+    },
+    "see_also": [
+      {
+        "label": "doi",
+        "@id": "https://doi.org/10.1007/978-3-032-29760-0_42",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/32107445",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/53646689",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "53646689",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-05-13T13:07:16Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-05-13T13:07:16Z",
+    "paper_title": {
+      "en": "Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability"
+    },
+    "authors": {
+      "en": [
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Yuka Tateisi"
+        },
+        {
+          "name": "Satoshi Sekine"
+        },
+        {
+          "name": "Yusuke Miyao"
+        }
+      ]
+    },
+    "description": {
+      "en": "Authentic school examinations provide a high-validity test bed for evaluating multimodal large language models (MLLMs), yet benchmarks grounded in Japanese K-12 assessments remain scarce. We present a multimodal dataset constructed from Japan's National Assessment of Academic Ability, comprising officially released middle-school items in Science, Mathematics, and Japanese Language. Unlike existing benchmarks based on synthetic or curated data, our dataset preserves real exam layouts, diagrams, and Japanese educational text, together with nationwide aggregated student response distributions (N $\\approx$ 900{,}000). These features enable direct comparison between human and model performance under a unified evaluation framework. We benchmark recent multimodal LLMs using exact-match accuracy and character-level F1 for open-ended responses, observing substantial variation across subjects and strong sensitivity to visual reasoning demands. Human evaluation and LLM-as-judge analyses further assess the reliability of automatic scoring. Our dataset establishes a reproducible, human-grounded benchmark for multimodal educational reasoning and supports future research on evaluation, feedback generation, and explainable AI in authentic assessment contexts. Our dataset is available at: https://github.com/KyosukeTakami/gakucho-benchmark"
+    },
+    "publication_date": "2026-05-12",
+    "rm:is_open_access": true,
+    "identifiers": {
+      "arxiv_id": [
+        "arXiv:2605.11663"
+      ]
+    },
+    "see_also": [
+      {
+        "label": "arxiv",
+        "@id": "http://arxiv.org/abs/arXiv:2605.11663",
+        "is_downloadable": false
+      },
+      {
+        "label": "url",
+        "@id": "https://arxiv.org/abs/2605.11663v1",
+        "is_downloadable": false
+      },
+      {
+        "label": "url",
+        "@id": "https://arxiv.org/pdf/2605.11663v1",
+        "is_downloadable": true
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/52193714",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "52193714",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-02-13T03:57:46Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-02-13T03:58:48Z",
+    "paper_title": {
+      "en": "Which Feedback Works for Whom? Differential Effects of LLM-Generated Feedback Elements Across Learner Profiles"
+    },
+    "authors": {
+      "en": [
+        {
+          "name": "Momoka Furuhashi"
+        },
+        {
+          "name": "Kouta Nakayama"
+        },
+        {
+          "name": "Noboru Kawai"
+        },
+        {
+          "name": "Takashi Kodama"
+        },
+        {
+          "name": "Saku Sugawara"
+        },
+        {
+          "name": "Kyosuke Takami"
+        }
+      ]
+    },
+    "description": {
+      "en": "Large language models (LLMs) show promise for automatically generating feedback in education settings. However, it remains unclear how specific feedback elements, such as tone and information coverage, contribute to learning outcomes and learner acceptance, particularly across learners with different personality traits. In this study, we define six feedback elements and generate feedback for multiple-choice biology questions using GPT-5. We conduct a learning experiment with 321 first-year high school students and evaluate feedback effectiveness using two learning outcomes measures and subjective evaluations across six criteria. We further analyze differences in how feedback acceptance varies across learners based on Big Five personality traits. Our results show that effective feedback elements share common patterns supporting learning outcomes, while learners' subjective preferences differ across personality-based clusters. These findings highlight the importance of selecting and adapting feedback elements according to learners' personality traits when we design LLM-generated feedback, and provide practical implications for personalized feedback design in education."
+    },
+    "publication_date": "2026-02-12",
+    "rm:is_open_access": true,
+    "identifiers": {
+      "arxiv_id": [
+        "arXiv:2602.11650"
+      ],
+      "rm:research_project_id": [
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "label": "arxiv",
+        "@id": "http://arxiv.org/abs/arXiv:2602.11650",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://arxiv.org/abs/2602.11650v1",
+        "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://arxiv.org/pdf/2602.11650v1",
+        "label": "url",
+        "is_downloadable": true
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
     "@id": "https://api.researchmap.jp/takamikyo/published_papers/50175602",
     "@type": "published_papers",
     "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
@@ -1117,7 +2032,7 @@
       },
       {
         "label": "DBLP",
-        "@id": "https://dblp.uni-trier.de/rec/journals/rptel/NakamotoFDYTO24",
+        "@id": "https://dblp.org/rec/journals/rptel/NakamotoFDYTO24",
         "is_downloadable": false
       },
       {
@@ -2570,6 +3485,42 @@
         "is_downloadable": false
       }
     ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/published_papers/55466791",
+    "@type": "published_papers",
+    "@reverse": "https://api.researchmap.jp/takamikyo/published_papers",
+    "rm:id": "55466791",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-11-12T10:54:37Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-11-12T10:54:37Z",
+    "paper_title": {
+      "ja": "CodeExemplar: Example-Based Scaffolding for Introductory Programming in the GenAI Era"
+    },
+    "authors": {
+      "ja": [
+        {
+          "name": "Boxuan Ma"
+        },
+        {
+          "name": "Kyosuke Takami"
+        },
+        {
+          "name": "Shin'Ichi Konomi"
+        }
+      ]
+    },
+    "publication_date": "2020-11",
+    "publication_name": {
+      "ja": "The 34th International Conference on Computers in Education (ICCE 2026)"
+    },
+    "rm:is_open_access": false
   },
   {
     "@id": "https://api.researchmap.jp/takamikyo/published_papers/32104970",

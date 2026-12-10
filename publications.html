@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Publications &amp; Talks | Takami Lab | Osaka Kyoiku University</title>
+  <meta name="description" content="Complete list of publications, talks, and awards of Takami Lab (Kyosuke Takami, Osaka Kyoiku University), synchronized from researchmap." />
+  <meta name="theme-color" content="#0a1120" />
+  <meta property="og:site_name" content="Takami Lab" />
+  <meta property="og:title" content="Publications &amp; Talks | Takami Lab" />
+  <meta property="og:description" content="Publications, talks, and awards synchronized from researchmap." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
+  <meta property="og:image" content="https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png" />
+  <meta property="og:locale" content="en_US" />
+  <link rel="canonical" href="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
+  <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
+  <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/publications-ja.html" />
+  <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/publications.html" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261210" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="Takami Lab — home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <line x1="16" y1="8" x2="16" y2="24" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="11" y="5" width="10" height="5" rx="1.5" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="22" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="12.6" y1="16" x2="19.4" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="25" r="3" fill="#2dd4bf"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Takami Lab</span>
+          <span class="brand-sub">Human–AI Learning Systems</span>
+        </span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#research">Research</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="index.html#people">People</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#resources">Resources</a>
+        <a href="index.html#join">Join Us</a>
+        <a href="index.html#collaborate">Collaborate</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn small" href="publications-ja.html" lang="ja" hreflang="ja">日本語</a>
+        <button class="btn small icon" id="toggleTheme" type="button" aria-label="Toggle dark mode">◐</button>
+        <button class="btn small nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" data-page="publications">
+    <section class="page-hero">
+      <div class="eyebrow">Publications</div>
+      <h1>Publications, Talks &amp; Awards</h1>
+      <p class="muted" style="max-width:760px">
+        Complete list automatically synchronized from <a class="link" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
+        (<strong id="mPapers">–</strong> papers · <strong id="mTalks">–</strong> talks · <strong id="mProjects">–</strong> projects).
+        For representative work, see <a class="link" href="index.html#publications">Selected Publications</a>.
+      </p>
+      <div class="section-actions" style="margin-top:10px">
+        <button class="btn small" id="refreshBtn" type="button">Refresh from researchmap</button>
+        <span class="muted small" id="dataStatus" role="status"></span>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="allPubTitle">
+      <div class="section-head">
+        <h2 id="allPubTitle">All Publications</h2>
+        <div class="section-actions">
+          <label class="visually-hidden" for="searchInput">Search publications</label>
+          <input class="input" id="searchInput" type="search" placeholder="Search title / venue / author / year…  (Ctrl+K)" />
+          <label class="visually-hidden" for="yearFilter">Filter by year</label>
+          <select class="select" id="yearFilter"><option value="">All years</option></select>
+          <label class="visually-hidden" for="viewMode">Group publications</label>
+          <select class="select" id="viewMode">
+            <option value="year">By year</option>
+            <option value="theme">By research theme (auto)</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <div class="list-head">
+          <span class="muted small" id="pubCount" role="status">– items</span>
+          <a class="link small" id="pubExport" href="#" download="publications.json">Export JSON</a>
+        </div>
+        <div id="pubList"><p class="muted">Loading…</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="talks" aria-labelledby="talkTitle">
+      <div class="section-head"><h2 id="talkTitle">Talks / Presentations</h2></div>
+      <div class="card"><ol class="publist" id="talkList"><li class="muted">Loading…</li></ol></div>
+    </section>
+
+    <section class="section" id="awards" aria-labelledby="awardTitle">
+      <div class="section-head"><h2 id="awardTitle">Awards</h2></div>
+      <div class="card"><ul class="service-list" id="awardList"></ul></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Secondary navigation">
+        <a href="index.html#news">News</a>
+        <a href="index.html#infrastructure">Infrastructure</a>
+        <a href="index.html#service">Academic Service &amp; Awards</a>
+        <a href="publications-ja.html" lang="ja">日本語</a>
+      </nav>
+      <div class="muted">© <span id="yearNow"></span> Takami Lab · Osaka Kyoiku University. Publication data synced from researchmap.</div>
+    </div>
+  </footer>
+  <script type="module" src="assets/app.js?v=20261210"></script>
+</body>
+</html>

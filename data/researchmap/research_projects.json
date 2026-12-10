@@ -1,11 +1,81 @@
 [
   {
+    "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+    "@type": "research_projects",
+    "@reverse": "https://api.researchmap.jp/takamikyo/research_projects",
+    "rm:id": "53559050",
+    "rm:user_id": "R000019012",
+    "identifiers_id_modified": "2026-11-12 12:42:14",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-05-04T18:34:23Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-05-04T18:34:23Z",
+    "research_project_title": {
+      "ja": "教育向けAIモデルの構築と人と協調するエージェントAI教育支援エコシステムの開発"
+    },
+    "offer_organization": {
+      "ja": "内閣府"
+    },
+    "system_name": {
+      "ja": "研究開発とSociety5.0との橋渡しプログラム（BRIDGE）"
+    },
+    "from_date": "2026-04",
+    "to_date": "2028-03",
+    "research_project_owner_role": "coinvestigator",
+    "see_also": [
+      {
+        "@id": "https://www8.cao.go.jp/cstp/bridge/keikaku/r8-01_bridge_r8.pdf",
+        "label": "url"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467197"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467195"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467190"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55451040"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/54703015"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53881013"
+      }
+    ],
+    "identifiers": {
+      "rm:published_paper_id": [
+        "55467197",
+        "55467195",
+        "55467190",
+        "55451040",
+        "54703015"
+      ],
+      "rm:presentation_id": [
+        "53881013"
+      ]
+    }
+  },
+  {
     "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
     "@type": "research_projects",
     "@reverse": "https://api.researchmap.jp/takamikyo/research_projects",
     "rm:id": "42081302",
     "rm:user_id": "R000019012",
-    "identifiers_id_modified": "2025-07-29 02:26:20",
+    "identifiers_id_modified": "2026-11-12 12:41:14",
     "display": "disclosed",
     "major_achievement": false,
     "rm:creator_id": "R000019012",
@@ -52,6 +122,13 @@
         "JP23K17012"
       ],
       "rm:published_paper_id": [
+        "55467197",
+        "55467195",
+        "55451040",
+        "54703015",
+        "54374474",
+        "53059725",
+        "52193714",
         "50175602",
         "50175565",
         "47181618",
@@ -69,17 +146,53 @@
         "43119328"
       ],
       "rm:presentation_id": [
+        "53881013",
+        "53184276",
+        "52241544",
+        "53881016",
+        "53559036",
         "48164865",
         "47694713",
         "45639819",
         "44509498",
         "44169464"
+      ],
+      "rm:social_contribution_id": [
+        "53184360"
       ]
     },
     "see_also": [
       {
         "label": "kaken",
         "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23K17012"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467197"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467195"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55451040"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/54703015"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/54374474"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/53059725"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/52193714"
       },
       {
         "label": "rm:published_papers",
@@ -143,6 +256,26 @@
       },
       {
         "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53881013"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53184276"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/52241544"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53881016"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53559036"
+      },
+      {
+        "label": "rm:presentations",
         "@id": "https://api.researchmap.jp/takamikyo/presentations/48164865"
       },
       {
@@ -160,6 +293,10 @@
       {
         "label": "rm:presentations",
         "@id": "https://api.researchmap.jp/takamikyo/presentations/44169464"
+      },
+      {
+        "label": "rm:social_contribution",
+        "@id": "https://api.researchmap.jp/takamikyo/social_contribution/53184360"
       }
     ]
   },
@@ -169,7 +306,7 @@
     "@reverse": "https://api.researchmap.jp/takamikyo/research_projects",
     "rm:id": "42081300",
     "rm:user_id": "R000019012",
-    "identifiers_id_modified": "2025-07-29 02:26:20",
+    "identifiers_id_modified": "2026-11-12 12:41:14",
     "display": "disclosed",
     "major_achievement": false,
     "rm:creator_id": "R000019012",
@@ -225,6 +362,13 @@
         "JP23H01001"
       ],
       "rm:published_paper_id": [
+        "55467197",
+        "55467195",
+        "55451040",
+        "54703015",
+        "54374474",
+        "53059725",
+        "52193714",
         "50175602",
         "50175565",
         "48733617",
@@ -243,17 +387,52 @@
         "43119328"
       ],
       "rm:presentation_id": [
+        "53881013",
+        "53184276",
+        "52241544",
+        "53881016",
         "48164865",
         "47694713",
         "45639819",
         "44509498",
         "44169464"
+      ],
+      "rm:social_contribution_id": [
+        "53184360"
       ]
     },
     "see_also": [
       {
         "label": "kaken",
         "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23H01001"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467197"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55467195"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/55451040"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/54703015"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/54374474"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/53059725"
+      },
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/52193714"
       },
       {
         "label": "rm:published_papers",
@@ -321,6 +500,22 @@
       },
       {
         "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53881013"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53184276"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/52241544"
+      },
+      {
+        "label": "rm:presentations",
+        "@id": "https://api.researchmap.jp/takamikyo/presentations/53881016"
+      },
+      {
+        "label": "rm:presentations",
         "@id": "https://api.researchmap.jp/takamikyo/presentations/48164865"
       },
       {
@@ -338,6 +533,10 @@
       {
         "label": "rm:presentations",
         "@id": "https://api.researchmap.jp/takamikyo/presentations/44169464"
+      },
+      {
+        "label": "rm:social_contribution",
+        "@id": "https://api.researchmap.jp/takamikyo/social_contribution/53184360"
       }
     ]
   },
@@ -347,7 +546,7 @@
     "@reverse": "https://api.researchmap.jp/takamikyo/research_projects",
     "rm:id": "32107445",
     "rm:user_id": "R000019012",
-    "identifiers_id_modified": "2025-12-14 14:14:02",
+    "identifiers_id_modified": "2026-08-22 11:26:52",
     "display": "disclosed",
     "major_achievement": false,
     "rm:creator_id": "R000019012",
@@ -376,11 +575,18 @@
     "to_date": "2021-03",
     "research_project_owner_role": "principal_investigator",
     "identifiers": {
+      "rm:published_paper_id": [
+        "53059725"
+      ],
       "rm:presentation_id": [
         "51855572"
       ]
     },
     "see_also": [
+      {
+        "label": "rm:published_papers",
+        "@id": "https://api.researchmap.jp/takamikyo/published_papers/53059725"
+      },
       {
         "label": "rm:presentations",
         "@id": "https://api.researchmap.jp/takamikyo/presentations/51855572"

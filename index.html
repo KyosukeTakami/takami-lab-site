@@ -3,444 +3,512 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Kyosuke Takami Lab | Human-Centered Educational AI and Learning Analytics</title>
-  <meta name="description" content="Educational AI and learning analytics research in Japan: small/local language models, real-world school data, teacher support, assessment, and classroom decision-making. Open to international collaboration." />
+  <title>Takami Lab | Human–AI Learning Systems | Osaka Kyoiku University</title>
+  <meta name="description" content="Takami Lab at Osaka Kyoiku University studies human–AI learning systems through artificial intelligence, learner modeling, large language models, computational social science, and large-scale educational data." />
+  <meta name="theme-color" content="#0a1120" />
 
-  <!-- OGP -->
-  <meta property="og:title" content="Kyosuke Takami Lab | Human-Centered Educational AI and Learning Analytics" />
-  <meta property="og:description" content="Small/local LLMs × Learning Analytics × Real School Contexts in Japan. Open to international collaboration." />
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Takami Lab" />
+  <meta property="og:title" content="Takami Lab | Human–AI Learning Systems | Osaka Kyoiku University" />
+  <meta property="og:description" content="Computational Science of Learning, Intelligence, and Society — AI, learner modeling, LLMs, computational social science, and large-scale educational data." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kyosuketakami.github.io/takami-lab-site/" />
   <meta property="og:image" content="https://kyosuketakami.github.io/takami-lab-site/assets/og-image.png" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="canonical" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
-  <link rel="stylesheet" href="assets/styles.css?v=20260707" />
+  <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261210" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="assets/app.js?v=20261210" />
 
-  <!-- JSON-LD: Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Kyosuke Takami",
-    "givenName": "Kyosuke",
-    "familyName": "Takami",
-    "alternateName": "高見 享佑",
-    "jobTitle": "Associate Professor",
-    "affiliation": {
-      "@type": "Organization",
-      "name": "Osaka Kyoiku University"
-    },
-    "url": "https://kyosuketakami.github.io/takami-lab-site/",
-    "sameAs": [
-      "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ",
-      "https://researchmap.jp/takamikyo",
-      "https://github.com/KyosukeTakami"
-    ],
-    "knowsAbout": [
-      "Artificial Intelligence in Education",
-      "Learning Analytics",
-      "Educational Data Mining",
-      "Small and Local Language Models",
-      "Human–AI Interaction",
-      "AI-Supported Assessment"
+    "@graph": [
+      {
+        "@type": "ResearchOrganization",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/#lab",
+        "name": "Takami Lab",
+        "alternateName": ["Human–AI Learning Systems", "高見研究室"],
+        "description": "Computational Science of Learning, Intelligence, and Society",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/",
+        "logo": "https://kyosuketakami.github.io/takami-lab-site/assets/favicon.svg",
+        "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Osaka Kyoiku University" },
+        "founder": { "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi" },
+        "address": { "@type": "PostalAddress", "addressCountry": "JP" },
+        "email": "takami-k75@ex.osaka-kyoiku.ac.jp",
+        "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Large Language Models", "Learning Analytics", "Learner Modeling", "Computational Social Science", "Multi-Agent Simulation"]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/#page",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/",
+        "name": "Takami Lab | Human–AI Learning Systems | Osaka Kyoiku University",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kyosuketakami.github.io/takami-lab-site/#pi",
+        "name": "Kyosuke Takami",
+        "givenName": "Kyosuke",
+        "familyName": "Takami",
+        "alternateName": "高見 享佑",
+        "honorificSuffix": "Ph.D.",
+        "jobTitle": "Associate Professor",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Osaka Kyoiku University" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Osaka University" },
+        "image": "https://kyosuketakami.github.io/takami-lab-site/assets/profile.jpg",
+        "url": "https://kyosuketakami.github.io/takami-lab-site/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=GTQ7-qMAAAAJ",
+          "https://orcid.org/0000-0002-0913-4641",
+          "https://researchmap.jp/takamikyo",
+          "https://github.com/KyosukeTakami"
+        ],
+        "knowsAbout": ["Artificial Intelligence", "Large Language Models", "Learning Analytics", "Computational Social Science", "Learner Modeling", "Human Simulation", "Social Neuroscience"]
+      }
     ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-row">
-      <a class="brand" href="#top" id="top">
-        <span class="brand-mark" aria-hidden="true">◎</span>
+      <a class="brand" href="#top" aria-label="Takami Lab — home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <line x1="16" y1="8" x2="16" y2="24" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="11" y="5" width="10" height="5" rx="1.5" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="22" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="12.6" y1="16" x2="19.4" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="25" r="3" fill="#2dd4bf"/>
+        </svg>
         <span class="brand-text">
-          <span class="brand-title" id="labName" data-static>Kyosuke Takami Lab</span>
-          <span class="brand-sub" id="labTagline" data-static>Human-Centered Educational AI &amp; Learning Analytics</span>
+          <span class="brand-title">Takami Lab</span>
+          <span class="brand-sub">Human–AI Learning Systems</span>
         </span>
       </a>
 
-      <nav class="nav" role="navigation" aria-label="Main navigation">
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="#top">Home</a>
         <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
-        <a href="#datasets">Datasets</a>
+        <a href="#people">People</a>
+        <a href="#projects">Projects</a>
+        <a href="#resources">Resources</a>
+        <a href="#join">Join Us</a>
         <a href="#collaborate">Collaborate</a>
-        <a href="#visiting">Visiting</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a class="btn" href="ja.html" lang="ja" aria-label="日本語版">日本語</a>
-        <button class="btn ghost" id="toggleTheme" type="button" aria-label="Toggle theme">🌓</button>
-        <a class="btn" id="researchmapLink" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
+        <a class="btn small" href="ja.html" lang="ja" hreflang="ja">日本語</a>
+        <button class="btn small icon" id="toggleTheme" type="button" aria-label="Toggle dark mode">◐</button>
+        <button class="btn small nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">Menu</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-left">
-        <h1 id="heroTitle" data-static>Human-Centered Educational AI and Learning Analytics</h1>
-        <p class="lead" id="heroLead" data-static>
-          I study human-centered educational AI systems that connect learning analytics,
-          small/local language models, and real-world school data to support teachers,
-          assessment, and classroom decision-making.
-        </p>
-        <p class="lead">
-          My research sits at the intersection of Learning Analytics, Artificial Intelligence in Education,
-          Educational Data Mining, and Human–AI Interaction — with a focus on how AI can support teachers
-          and learners without replacing human judgment, and how educational AI can be deployed responsibly
-          in authentic school and teacher education contexts in Japan.
-        </p>
+  <main id="main" class="container" data-page="home">
+    <span id="homePage" hidden></span>
 
-        <div class="hero-metrics" id="metrics">
-          <div class="metric">
-            <div class="metric-num" id="mPapers">–</div>
-            <div class="metric-label">Papers</div>
-          </div>
-          <div class="metric">
-            <div class="metric-num" id="mTalks">–</div>
-            <div class="metric-label">Talks</div>
-          </div>
-          <div class="metric">
-            <div class="metric-num" id="mProjects">–</div>
-            <div class="metric-label">Projects</div>
-          </div>
-        </div>
+    <!-- 1. Hero -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="eyebrow">Takami Lab · Osaka Kyoiku University, Japan</div>
+      <h1 id="heroTitle">Human–AI Learning Systems</h1>
+      <p class="subtitle">Computational Science of Learning, Intelligence, and Society</p>
 
-        <div class="hero-ctas">
-          <a class="btn primary" href="#collaborate">Collaborate with me</a>
-          <a class="btn" href="#research">Research</a>
-          <a class="btn" href="#publications">Publications</a>
-          <a class="btn" href="#contact">Contact</a>
-        </div>
-        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-          <button class="btn" id="refreshBtn" type="button">Refresh from researchmap</button>
-          <span class="muted" id="dataStatus"></span>
-        </div>
+      <div class="hero-body">
+        <p class="question">How can AI help us understand human learning, cognition, and social behavior? And how does AI reshape the systems in which humans learn?</p>
+        <p>At Takami Lab, we investigate these questions by integrating artificial intelligence, computational modeling, learning analytics, cognitive science, and social network analysis.</p>
+        <p>Our research spans multiple scales, from individual cognition and learner modeling to classroom social dynamics and large-scale educational systems. We develop and evaluate AI models grounded in real human behavior, leveraging multimodal educational data, large language models, and multi-agent simulations.</p>
+        <p>Our long-term vision is to establish a multiscale computational understanding of human–AI learning systems, bridging fundamental AI research with authentic educational and societal challenges.</p>
+        <p>Based at Osaka Kyoiku University, Japan, we connect AI research with real-world schools, national-scale assessment data, and public education systems.</p>
       </div>
 
-      <div class="hero-right">
-        <div class="card glass">
-          <div class="card-title"><strong>At a glance</strong></div>
-          <ul class="timeline">
-            <li><strong>Small/Local LLMs</strong> × <strong>Learning Analytics</strong> × <strong>Real School Contexts in Japan</strong></li>
-            <li>Access to teacher education and school-based research settings</li>
-            <li>Japanese educational benchmark datasets &amp; tools (open on GitHub)</li>
-            <li>Publications and talks auto-synced from researchmap</li>
-          </ul>
-        </div>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#research">Explore Our Research</a>
+        <a class="btn" href="#publications">Selected Publications</a>
+        <a class="btn" href="#join">Join Our Lab</a>
+        <a class="btn" href="#collaborate">Collaborate with Us</a>
       </div>
+
+      <p class="hero-stats" id="metrics">
+        <strong id="mPapers">–</strong> papers · <strong id="mTalks">–</strong> talks · <strong id="mProjects">–</strong> funded projects
+        — synced from <a class="link" href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
+      </p>
     </section>
 
-    <section id="about" class="section">
-      <div class="section-head">
-        <h2>About</h2>
-        <p class="muted">Who I am</p>
-      </div>
+    <!-- 2. Research vision -->
+    <section class="section" id="vision" aria-labelledby="visionTitle">
+      <div class="eyebrow">Research Vision · Long-term goal</div>
+      <h2 class="vision-statement" id="visionTitle">Toward a Multiscale Computational Theory of Human–AI Learning Systems</h2>
+      <p style="max-width:820px">
+        We treat education not merely as an application domain for AI, but as an empirical field for uncovering the principles
+        of human intelligence, learning, and social behavior. Classrooms, schools, and national education systems offer
+        rare, ecologically valid data in which individual cognition, social interaction, and institutional structure meet —
+        and in which AI is now becoming a participant.
+      </p>
+      <p class="muted" style="max-width:820px">
+        An integrated multiscale theory is our long-term research goal, not a completed result. Our current work builds and
+        validates its components at each scale.
+      </p>
 
-      <div class="professor-card">
-        <img src="assets/profile.jpg" alt="Kyosuke Takami" class="professor-image" />
-        <div class="professor-info">
-          <h3>Kyosuke Takami<span class="title">Associate Professor</span></h3>
-          <p class="affiliation muted">Division of Mathematical and Information Sciences, Osaka Kyoiku University, Japan</p>
-          <p class="bio">
-            I am an educational AI and learning analytics researcher based in Japan. My work focuses on
-            designing, evaluating, and understanding human-centered AI systems for education, with a
-            particular emphasis on small/local language models, real-world school data, teacher support,
-            assessment, and classroom decision-making.
-          </p>
-          <ul class="research-interests">
-            <li>AI in Education</li>
-            <li>Learning Analytics</li>
-            <li>Educational Data Mining</li>
-            <li>Human–AI Interaction</li>
-          </ul>
-          <div class="professor-links">
-            <a href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">Email</a>
-            <a href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
-            <a href="https://researchmap.jp/takamikyo" target="_blank" rel="noreferrer">researchmap</a>
-            <a href="https://github.com/KyosukeTakami" target="_blank" rel="noreferrer">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="research" class="section">
-      <div class="section-head">
-        <h2>Research Agenda</h2>
-        <p class="muted">Three research threads</p>
-      </div>
-
-      <div class="grid-3">
+      <div class="grid-2 vision-grid">
         <div class="card">
-          <h3>Small/Local LLMs for Education</h3>
-          <p>
-            How small and locally deployable language models can support educational feedback,
-            assessment, inquiry learning, and teacher decision-making under real-world constraints
-            such as privacy, cost, transparency, and reliability. Includes benchmark datasets for
-            evaluating language models in Japanese educational contexts.
-          </p>
-        </div>
-        <div class="card">
-          <h3>Learning Analytics &amp; Teacher Support</h3>
-          <p>
-            Methods for analyzing learning data from classrooms, digital platforms, computer-based
-            testing (CBT), and teacher education settings — connecting computational models with
-            meaningful educational interpretation. Includes AI-supported assessment, explainable
-            recommenders, and self-explanation analysis.
-          </p>
-        </div>
-        <div class="card">
-          <h3>Human–AI Classroom Systems</h3>
-          <p>
-            How learners, teachers, AI agents, and classroom social networks interact. This includes
-            AI-supported inquiry learning, classroom social network simulation, and the effects of
-            AI-mediated interventions on learning, motivation, social relationships, and bullying
-            prevention.
-          </p>
-        </div>
-      </div>
-
-      <div class="card" style="margin-top:14px">
-        <h3>Research Vision</h3>
-        <p>
-          My long-term goal is to build a scientific foundation for educational AI systems that are not
-          only technically capable, but also pedagogically meaningful, socially responsible, and usable
-          in real educational institutions. Rather than treating AI as a standalone tool, my work views
-          AI as a new participant in human learning systems — I aim to understand how AI changes the
-          relationships among learners, teachers, data, assessment, and educational decision-making.
-        </p>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-head">
-        <h2>Projects / Grants</h2>
-        <p class="muted">Auto-generated from researchmap research projects</p>
-      </div>
-
-      <div class="grid-2" id="projectCards">
-        <div class="card muted">Loading…</div>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="section-head">
-        <h2>Publications</h2>
-        <div class="section-actions">
-          <input class="input" id="searchInput" type="search" placeholder="Search title / venue / year…" />
-          <select class="select" id="yearFilter">
-            <option value="">All years</option>
-          </select>
-          <select class="select" id="viewMode" aria-label="Group publications">
-            <option value="year">By year</option>
-            <option value="theme">By research thread</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="list-head">
-          <span class="muted" id="pubCount">– items</span>
-          <a class="muted link" id="pubExport" href="#" download="publications.json">export json</a>
-        </div>
-        <div id="pubList">
-          <p class="muted">Loading…</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="datasets" class="section">
-      <div class="section-head">
-        <h2>Datasets &amp; Tools</h2>
-        <p class="muted">Open resources on GitHub</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="card">
-          <h3 style="font-size:16px">HypoGen-LA</h3>
-          <p class="muted">Dataset for human evaluation of LLM-generated hypotheses in Learning Analytics research.</p>
-          <a class="link" href="https://github.com/KyosukeTakami/HypoGen_LA" target="_blank" rel="noreferrer">github.com/KyosukeTakami/HypoGen_LA</a>
-        </div>
-        <div class="card">
-          <h3 style="font-size:16px">JP Center Examination for LLMs</h3>
-          <p class="muted">Japanese National University Entrance Examination benchmark for evaluating (local) LLMs.</p>
-          <a class="link" href="https://github.com/KyosukeTakami/center-examination-jp" target="_blank" rel="noreferrer">github.com/KyosukeTakami/center-examination-jp</a>
-        </div>
-        <div class="card">
-          <h3 style="font-size:16px">Gakucho Benchmark</h3>
-          <p class="muted">Japanese national school achievement survey (全国学力・学習状況調査) question set for LLM evaluation.</p>
-          <a class="link" href="https://github.com/KyosukeTakami/gakucho-benchmark" target="_blank" rel="noreferrer">github.com/KyosukeTakami/gakucho-benchmark</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="talks" class="section">
-      <div class="section-head">
-        <h2>Talks / Presentations</h2>
-        <p class="muted">Auto-generated from researchmap presentations</p>
-      </div>
-
-      <div class="card">
-        <ol class="publist" id="talkList">
-          <li class="muted">Loading…</li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="collaborate" class="section">
-      <div class="section-head">
-        <h2>Collaborate</h2>
-        <p class="muted">What we can build together</p>
-      </div>
-
-      <div class="card highlight-card">
-        <p>
-          I welcome international collaborations with researchers in Artificial Intelligence in Education,
-          Learning Analytics, Educational Data Mining, Human–AI Interaction, and AI for Education.
-          My lab is particularly well positioned to collaborate on studies that require
-          <strong>real educational contexts in Japan</strong> — including teacher education, school-based
-          implementation, computer-based testing, learning analytics, and the evaluation of small/local
-          language models for education.
-        </p>
-      </div>
-
-      <h3 class="sub-head">Possible Collaboration Topics</h3>
-      <div class="grid-3">
-        <div class="card">
-          <h4>Small &amp; Local LLMs for Education</h4>
-          <p class="muted">Comparing small/local language models and frontier models for educational feedback, assessment, inquiry learning, and teacher support.</p>
-        </div>
-        <div class="card">
-          <h4>Privacy-Preserving Learning Analytics</h4>
-          <p class="muted">Designing educational AI systems that operate under privacy, institutional, and cost constraints in real schools.</p>
-        </div>
-        <div class="card">
-          <h4>Teacher–AI Collaboration</h4>
-          <p class="muted">Studying how teachers interact with AI systems for lesson planning, assessment, classroom analysis, and student support.</p>
-        </div>
-        <div class="card">
-          <h4>Classroom Social Network Simulation</h4>
-          <p class="muted">AI-based simulation models of classroom relationships, peer interaction, bullying prevention, and collaborative learning.</p>
-        </div>
-        <div class="card">
-          <h4>Cross-Cultural Educational AI</h4>
-          <p class="muted">Comparing how AI systems are perceived, used, and evaluated across educational systems, including Japan and international contexts.</p>
-        </div>
-        <div class="card">
-          <h4>Human-Centered Evaluation</h4>
-          <p class="muted">Mixed-methods evaluation of educational AI with teachers, students, and practitioners in authentic settings.</p>
-        </div>
-      </div>
-
-      <div class="grid-2" style="margin-top:14px">
-        <div class="card">
-          <h3>What My Lab Can Contribute</h3>
+          <div class="status-label">Where we are now</div>
           <ul class="bullets">
-            <li>Access to Japanese teacher education and school-based research contexts</li>
-            <li>Experience in learning analytics, educational data science, and AI-supported assessment</li>
-            <li>Collaboration with educational institutions and practitioners</li>
-            <li>Development and evaluation of small/local LLM systems</li>
-            <li>Japanese educational benchmark datasets and tools</li>
-            <li>Mixed-methods evaluation combining quantitative data, qualitative insights, and practitioner perspectives</li>
+            <li>Human-grounded evaluation of LLM-based learner simulation (EMNLP 2026)</li>
+            <li>National-scale learner profiling from response patterns (LAK 2027, accepted)</li>
+            <li>Calibrated simulation of classroom social networks with LLM-based agents (AIED 2026)</li>
+            <li>Privacy-preserving LLM-assisted analytics for real educational data (ICCE 2026)</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Target Venues</h3>
-          <p class="muted">
-            Potential outputs include papers for AIED, LAK, EDM, IJAIED,
-            Computers &amp; Education: Artificial Intelligence, IEEE Transactions on
-            Learning Technologies, and related venues.
-          </p>
+          <div class="status-label">Where we are heading</div>
+          <ul class="bullets">
+            <li>Learner foundation models grounded in real human behavior</li>
+            <li>Coupling individual, collective, and societal models into one multiscale framework</li>
+            <li>Understanding how AI agents reshape learning communities and educational systems</li>
+            <li>Responsible AI infrastructures for public education</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Latest news -->
+    <section class="section" id="news" aria-labelledby="newsTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Updates</div>
+          <h2 id="newsTitle">Latest News</h2>
+        </div>
+      </div>
+      <div id="newsList"><p class="muted">Loading…</p></div>
+    </section>
+
+    <!-- 4. Research themes -->
+    <section class="section" id="research" aria-labelledby="researchTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Research Agenda</div>
+          <h2 id="researchTitle">Research Themes: Individual, Collective, Societal</h2>
+          <p class="muted">Three interconnected research programs that study human–AI learning systems at different scales.</p>
+        </div>
+      </div>
+      <div class="theme-grid" id="themeCards"><p class="muted">Loading…</p></div>
+    </section>
+
+    <!-- 5. Multiscale framework -->
+    <section class="section" id="framework" aria-labelledby="frameworkTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Multiscale Research Framework</div>
+          <h2 id="frameworkTitle">From individuals to societies — and back</h2>
+          <p class="muted">Individual learning gives rise to collective dynamics and societal patterns (bottom-up), while institutions and social structures shape individual learning (top-down).</p>
+        </div>
+      </div>
+      <div class="framework">
+        <div class="figure-wrap" id="multiscaleFigure">
+          <noscript><p>Societal scale (schools, institutions, society) ↕ Collective scale (classrooms, social networks, agents) ↕ Individual scale (cognition, personality, learning).</p></noscript>
+        </div>
+        <div>
+          <h3 class="sub-head" style="margin-top:0">Cross-cutting foundations</h3>
+          <ul class="foundation-list">
+            <li><strong>Foundation Models</strong><span>LLMs and multimodal models as objects of study and as research instruments.</span></li>
+            <li><strong>Human Behavioral Data</strong><span>Real responses, interactions, and outcomes that ground and validate our models.</span></li>
+            <li><strong>Multimodal Learning Analytics</strong><span>Text, images, logs, and assessment data across learning contexts.</span></li>
+            <li><strong>Computational Modeling</strong><span>Cognitive, statistical, and multilevel models of learning.</span></li>
+            <li><strong>Multi-Agent Simulation</strong><span>Agent-based and LLM-based simulations of social learning dynamics.</span></li>
+            <li><strong>Responsible and Privacy-Preserving AI</strong><span>Local-first, privacy-aware AI for public education.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Selected publications -->
+    <section class="section" id="publications" aria-labelledby="pubTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Publications</div>
+          <h2 id="pubTitle">Selected Publications</h2>
+          <p class="muted">Representative work. Accepted-but-unpublished papers and preprints are labeled as such.</p>
+        </div>
+        <a class="btn" href="publications.html">All publications &amp; talks →</a>
+      </div>
+      <div class="pub-grid" id="selectedPubs"><p class="muted">Loading…</p></div>
+    </section>
+
+    <!-- 7. Featured projects -->
+    <section class="section" id="projects" aria-labelledby="projTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Projects / Grants</div>
+          <h2 id="projTitle">Featured Projects</h2>
+          <p class="muted">Principal Investigator (研究代表者) and Co-Investigator (研究分担者) roles are shown separately.</p>
+        </div>
+      </div>
+      <div class="project-grid" id="featuredProjects"><p class="muted">Loading…</p></div>
+      <details class="more">
+        <summary>All research projects (auto-synced from researchmap)</summary>
+        <ol class="publist" id="projectList"></ol>
+      </details>
+    </section>
+
+    <!-- 8. Open research resources -->
+    <section class="section" id="resources" aria-labelledby="resTitle">
+      <span id="datasets"></span>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Datasets &amp; Tools</div>
+          <h2 id="resTitle">Open Research Resources</h2>
+          <p class="muted">Publicly released datasets, benchmarks, and code. Please check each repository's terms before use.</p>
+        </div>
+        <a class="btn" href="https://github.com/KyosukeTakami" target="_blank" rel="noreferrer">GitHub →</a>
+      </div>
+      <div class="resource-grid" id="resourceCards"><p class="muted">Loading…</p></div>
+    </section>
+
+    <!-- 9. People -->
+    <section class="section" id="people" aria-labelledby="peopleTitle">
+      <span id="about"></span>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">People</div>
+          <h2 id="peopleTitle">Principal Investigator &amp; Lab Members</h2>
+        </div>
+      </div>
+      <div class="professor-card" id="piCard"><p class="muted">Loading…</p></div>
+      <div id="memberGroups" hidden></div>
+    </section>
+
+    <!-- Academic service & awards -->
+    <section class="section" id="service" aria-labelledby="serviceTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Community</div>
+          <h2 id="serviceTitle">Academic Service &amp; Awards</h2>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Awards</h3>
+          <ul class="service-list" id="awardList"></ul>
+          <p class="muted small">Award names follow researchmap.</p>
+        </div>
+        <div class="card">
+          <h3>Academic Service</h3>
+          <ul class="service-list" id="serviceList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Infrastructure -->
+    <section class="section" id="infrastructure" aria-labelledby="infraTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Research Environment</div>
+          <h2 id="infraTitle">Research Infrastructure</h2>
+        </div>
+      </div>
+      <div class="grid-2" id="infraCards"><p class="muted">Loading…</p></div>
+    </section>
+
+    <!-- 11a. Join us -->
+    <section class="section" id="join" aria-labelledby="joinTitle">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Join Us</div>
+          <h2 id="joinTitle">Join Takami Lab</h2>
+        </div>
+      </div>
+      <div class="card highlight-card">
+        <p>We welcome inquiries from motivated students and researchers interested in artificial intelligence, machine learning, natural language processing, computational social science, learning sciences, and educational data science.</p>
+        <p>Our lab offers opportunities to investigate fundamental questions about human learning and intelligence using authentic educational data, computational models, and AI systems.</p>
+        <p style="margin:0">We are particularly interested in researchers who wish to bridge advances in AI with the scientific understanding of human behavior and learning.</p>
+      </div>
+
+      <div class="grid-3" style="margin-top:16px">
+        <div class="card">
+          <h3>Potential opportunities</h3>
+          <ul class="bullets">
+            <li>Undergraduate Research</li>
+            <li>Master's Research</li>
+            <li>Doctoral Research Collaboration</li>
+            <li>International Research Internships</li>
+            <li>Visiting Students and Researchers</li>
+            <li>Postdoctoral Fellowship Applications</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Fellowship opportunities</h3>
+          <p class="small muted">The following may be considered, depending on each program's eligibility and hosting conditions:</p>
+          <ul class="bullets">
+            <li>JSPS Postdoctoral Fellowships</li>
+            <li>International Visiting Research Programs</li>
+            <li>Joint Research Funding</li>
+            <li>Home-University Mobility Programs</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Preferred research backgrounds</h3>
           <div class="chips">
-            <span class="chip">AIED</span>
-            <span class="chip">LAK</span>
-            <span class="chip">EDM</span>
-            <span class="chip">IJAIED</span>
-            <span class="chip">CAEAI</span>
-            <span class="chip">IEEE TLT</span>
+            <span class="chip">Computer Science</span>
+            <span class="chip">Artificial Intelligence</span>
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Natural Language Processing</span>
+            <span class="chip">Data Science</span>
+            <span class="chip">Computational Neuroscience</span>
+            <span class="chip">Computational Social Science</span>
+            <span class="chip">Cognitive Science</span>
+            <span class="chip">Educational Technology</span>
+            <span class="chip">Learning Sciences</span>
           </div>
-          <p style="margin-top:14px">
-            <a class="btn primary" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp?subject=Research%20collaboration">Propose a collaboration</a>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card">
+          <h3>How to contact</h3>
+          <p class="small">When you send an inquiry, please include:</p>
+          <ul class="bullets">
+            <li>CV</li>
+            <li>Brief statement of research interests</li>
+            <li>Relevant research experience</li>
+            <li>GitHub or publication links, if available</li>
+            <li>Proposed research period</li>
+            <li>Potential funding sources, if applicable</li>
+          </ul>
+          <p style="margin-top:14px"><a class="btn primary" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp?subject=Inquiry%20about%20joining%20Takami%20Lab">Email an inquiry</a></p>
+        </div>
+        <div class="card">
+          <h3>Please note</h3>
+          <p class="small muted">
+            Formal admission to graduate programs, eligibility, and the degree programs in which supervision is possible
+            are determined by Osaka Kyoiku University's regulations. Contacting the lab does not guarantee admission,
+            a funded position, or acceptance as a visiting researcher. Fellowship applications are subject to each program's
+            own eligibility rules and review.
+          </p>
+          <p class="small muted" style="margin:0">
+            Japanese-speaking undergraduate and graduate applicants: see the
+            <a class="link" href="join.html" lang="ja">Japanese guide (研究室参加案内)</a>.
           </p>
         </div>
       </div>
     </section>
 
-    <section id="visiting" class="section">
+    <!-- 11b. Collaborate -->
+    <section class="section" id="collaborate" aria-labelledby="collabTitle">
+      <span id="visiting"></span>
       <div class="section-head">
-        <h2>Visiting &amp; International Research</h2>
-        <p class="muted">Building long-term international partnerships</p>
+        <div>
+          <div class="eyebrow">Collaborate</div>
+          <h2 id="collabTitle">Collaborate with Us</h2>
+          <p class="muted">We welcome collaborations with researchers in AI, machine learning, NLP, cognitive science, and computational social science — not only in educational AI and learning analytics.</p>
+        </div>
       </div>
 
-      <div class="card">
-        <p>
-          I am interested in building long-term international collaborations with research groups working
-          on AI in Education, Learning Analytics, Human–AI Interaction, and responsible AI for learning.
-        </p>
-        <p>
-          A central motivation of my international research agenda is to connect advances in AI with
-          authentic educational settings. Japan provides an important context for studying how educational
-          AI can be designed, evaluated, and governed in real schools, teacher education programs, and
-          public education systems — and I can bring this field site to international partners.
-        </p>
-        <p>
-          Through international collaboration, I aim to develop comparative and cross-cultural studies on
-          small/local language models, teacher–AI collaboration, learning analytics, AI-supported
-          assessment, and classroom decision-making. I am particularly interested in future visiting
-          research opportunities with groups that share an interest in human-centered educational AI,
-          including research communities around AIED, LAK, EDM, and related international networks.
-        </p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Collaboration topics</h3>
+          <ul class="bullets">
+            <li>Human-grounded evaluation of foundation models</li>
+            <li>LLM-based learner simulation</li>
+            <li>Computational modeling of human cognition</li>
+            <li>Personality-aware AI</li>
+            <li>Multi-agent systems and emergent social behavior</li>
+            <li>Classroom social network simulation</li>
+            <li>Multiscale computational modeling</li>
+            <li>Educational foundation models</li>
+            <li>Large-scale educational benchmarks</li>
+            <li>Privacy-preserving and responsible AI</li>
+            <li>Human–AI collaboration</li>
+            <li>Cross-cultural educational AI</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What our lab can contribute</h3>
+          <ul class="bullets">
+            <li>Authentic human behavioral and educational research contexts</li>
+            <li>Experience with national-scale educational data</li>
+            <li>Expertise in learner modeling and social network analysis</li>
+            <li>Educational and cognitive science perspectives</li>
+            <li>Local and multi-GPU AI computing environments, subject to availability</li>
+            <li>Experience with school-based research and educational policy</li>
+            <li>Human-centered evaluation involving educational practitioners</li>
+          </ul>
+          <p class="small muted" style="margin-top:10px">Access to educational data is governed by ethics review and data-use agreements (see <a class="link" href="#infrastructure">Research Infrastructure</a>).</p>
+        </div>
       </div>
+
+      <h3 class="sub-head">Research communities we engage with</h3>
+      <p class="small muted">These are communities we follow, engage with, and target for submissions — not a list of venues where we have already published.</p>
+      <dl class="community-list">
+        <div><dt>Artificial Intelligence &amp; Machine Learning</dt><dd>NeurIPS, ICML, ICLR, AAAI, IJCAI</dd></div>
+        <div><dt>Natural Language Processing</dt><dd>ACL, EMNLP, NAACL</dd></div>
+        <div><dt>AI in Education &amp; Learning Analytics</dt><dd>AIED, LAK, EDM, ICCE</dd></div>
+        <div><dt>Interdisciplinary Research</dt><dd>Computational Social Science, Cognitive Science, Learning Sciences, Human–Computer Interaction</dd></div>
+      </dl>
+      <p style="margin-top:18px"><a class="btn primary" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp?subject=Research%20collaboration">Propose a collaboration</a></p>
     </section>
 
-    <section id="contact" class="section">
+    <!-- 12. Contact -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
       <div class="section-head">
-        <h2>Contact</h2>
-        <p class="muted">Email and researcher profiles</p>
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2 id="contactTitle">Contact</h2>
+        </div>
       </div>
-
       <div class="card">
         <div class="contact-grid">
           <div>
             <div class="label">Affiliation</div>
-            <div>Division of Mathematical and Information Sciences, Osaka Kyoiku University, Japan</div>
+            <div>Takami Lab, Division of Mathematical and Information Sciences, Osaka Kyoiku University, Japan</div>
           </div>
           <div>
             <div class="label">Email</div>
             <div><a class="link" href="mailto:takami-k75@ex.osaka-kyoiku.ac.jp">takami-k75@ex.osaka-kyoiku.ac.jp</a></div>
           </div>
           <div>
-            <div class="label">Google Scholar</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ">Google Scholar Profile</a></div>
-          </div>
-          <div>
-            <div class="label">researchmap</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://researchmap.jp/takamikyo">researchmap.jp/takamikyo</a></div>
-          </div>
-          <div>
-            <div class="label">GitHub</div>
-            <div><a class="link" target="_blank" rel="noreferrer" href="https://github.com/KyosukeTakami">github.com/KyosukeTakami</a></div>
-          </div>
-          <div>
-            <div class="label">Language</div>
-            <div><a class="link" href="ja.html" lang="ja">日本語版はこちら</a></div>
+            <div class="label">Profiles</div>
+            <div class="pub-links">
+              <a class="link" target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=GTQ7-qMAAAAJ">Google Scholar</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://orcid.org/0000-0002-0913-4641">ORCID</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://researchmap.jp/takamikyo">researchmap</a>
+              <a class="link" target="_blank" rel="noreferrer" href="https://github.com/KyosukeTakami">GitHub</a>
+            </div>
           </div>
         </div>
       </div>
-
-      <footer class="site-footer">
-        <div class="muted">
-          © <span id="yearNow"></span> <span id="footerLab" data-static>Kyosuke Takami Lab</span> · Built for GitHub Pages
-        </div>
-      </footer>
     </section>
   </main>
 
-  <script type="module" src="assets/app.js?v=20260707"></script>
+  <!-- 13. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Secondary navigation">
+        <a href="#news">News</a>
+        <a href="#framework">Framework</a>
+        <a href="#infrastructure">Infrastructure</a>
+        <a href="#service">Academic Service &amp; Awards</a>
+        <a href="publications.html">All Publications</a>
+        <a href="publications.html#talks">Talks</a>
+        <a href="ja.html" lang="ja">日本語</a>
+      </nav>
+      <div class="muted">© <span id="yearNow"></span> Takami Lab · Human–AI Learning Systems · Osaka Kyoiku University. Publication data synced from researchmap.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js?v=20261210"></script>
 </body>
 </html>

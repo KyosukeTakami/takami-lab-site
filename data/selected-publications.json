@@ -1,0 +1,139 @@
+{
+  "_comment": "Selected publications shown on the home page (manually maintained; NOT overwritten by researchmap sync). Array order = display order. status: published | accepted | preprint. peerReviewed distinguishes refereed work from preprints. Only add links (doi/paper/code/dataset/project) that actually exist. 'rmId' = researchmap published_papers id (used for cross-reference only). 'figure' = optional { src, alt_en, alt_ja } for a representative figure.",
+  "items": [
+    {
+      "id": "emnlp2026",
+      "rmId": "54703047",
+      "title": "How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?",
+      "authors": ["Momoka Furuhashi", "Kouta Nakayama", "Takashi Kodama", "Saku Sugawara", "Kyosuke Takami"],
+      "venue": "EMNLP 2026",
+      "venueFull": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+      "track": "Main Conference",
+      "year": "2026",
+      "status": "published",
+      "peerReviewed": true,
+      "summary": {
+        "en": "Human-grounded evaluation of LLM-based learner simulation.",
+        "ja": "LLMによる学習者シミュレーションを、実際の学習者の評価に基づいて検証。"
+      },
+      "themes": ["individual"],
+      "links": {},
+      "_todo": "Add paper URL / DOI (e.g., ACL Anthology) once confirmed."
+    },
+    {
+      "id": "lak2027",
+      "rmId": "55636757",
+      "title": "Same Score, Different Needs: Response-Type-Based Learner Profiling at Scale Using Japan’s National Assessment of Academic Ability",
+      "authors": ["Kyosuke Takami", "Yuka Tateisi", "Yusuke Miyao"],
+      "venue": "LAK 2027",
+      "venueFull": "17th International Conference on Learning Analytics & Knowledge (LAK27)",
+      "track": "Full Paper",
+      "year": "2027",
+      "status": "accepted",
+      "peerReviewed": true,
+      "summary": {
+        "en": "National-scale learner profiling based on student response patterns.",
+        "ja": "解答反応パターンに基づく、全国規模の学習者プロファイリング。"
+      },
+      "themes": ["societal", "individual"],
+      "links": {}
+    },
+    {
+      "id": "aied2026",
+      "rmId": "53059725",
+      "title": "From Rule-Based to LLM-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks",
+      "authors": ["Kyosuke Takami", "Masahiko Haruno"],
+      "venue": "AIED 2026",
+      "venueFull": "Artificial Intelligence in Education (AIED 2026)",
+      "track": "Short Paper",
+      "year": "2026",
+      "status": "published",
+      "peerReviewed": true,
+      "summary": {
+        "en": "Human-grounded simulation of classroom social networks.",
+        "ja": "人間の実データに較正された、教室の社会ネットワークのシミュレーション。"
+      },
+      "themes": ["collective"],
+      "links": { "doi": "10.1007/978-3-032-29760-0_42" }
+    },
+    {
+      "id": "ieeeaccess2026",
+      "rmId": "54374474",
+      "title": "When Even Experts Disagree: Human-in-the-Loop Evaluation of LLM-Generated Hypotheses for Learning Analytics",
+      "authors": ["Kyosuke Takami", "Rwitajit Majumdar", "Brendan Flanagan"],
+      "venue": "IEEE Access",
+      "venueFull": "IEEE Access",
+      "track": "Journal Article",
+      "year": "2026",
+      "status": "published",
+      "peerReviewed": true,
+      "summary": {
+        "en": "Human evaluation of AI-generated scientific hypotheses and stakeholder disagreement.",
+        "ja": "AIが生成した科学的仮説の人間評価と、評価者間の不一致の分析。"
+      },
+      "themes": ["individual", "societal"],
+      "links": {
+        "doi": "10.1109/ACCESS.2026.3708316",
+        "dataset": "https://github.com/KyosukeTakami/HypoGen_LA"
+      }
+    },
+    {
+      "id": "hgmb2026",
+      "rmId": "53646689",
+      "title": "Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability",
+      "authors": ["Kyosuke Takami", "Yuka Tateisi", "Satoshi Sekine", "Yusuke Miyao"],
+      "venue": "arXiv",
+      "venueFull": "arXiv:2605.11663",
+      "track": "Preprint",
+      "year": "2026",
+      "status": "preprint",
+      "peerReviewed": false,
+      "summary": {
+        "en": "A large-scale multimodal educational benchmark grounded in real student response distributions.",
+        "ja": "実際の生徒の解答分布に基づく、大規模マルチモーダル教育ベンチマーク。"
+      },
+      "themes": ["individual", "societal"],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.11663",
+        "dataset": "https://github.com/KyosukeTakami/gakucho-benchmark"
+      }
+    },
+    {
+      "id": "aacl2026",
+      "rmId": "55451040",
+      "title": "Investigating Learner-Aware Design of LLM-Generated Educational Feedback",
+      "authors": ["Momoka Furuhashi", "Kouta Nakayama", "Noboru Kawai", "Takashi Kodama", "Saku Sugawara", "Kyosuke Takami"],
+      "venue": "IJCNLP-AACL 2026",
+      "venueFull": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
+      "track": "Findings",
+      "year": "2026",
+      "status": "published",
+      "peerReviewed": true,
+      "summary": {
+        "en": "Learner-aware generation and evaluation of educational feedback.",
+        "ja": "学習者特性を考慮した教育的フィードバックの生成と評価。"
+      },
+      "themes": ["individual"],
+      "links": { "paper": "https://aclanthology.org/2026.findings-aacl.4.pdf", "project": "#project-bridge" }
+    },
+    {
+      "id": "icce2026",
+      "rmId": "55467197",
+      "title": "Privacy-Preserving LLM-Assisted Learning Analytics with Natural Language Interfaces for Educational Data",
+      "authors": ["Kyosuke Takami", "Boxuan Ma", "Hiroaki Funayama", "Li Chen", "Kazuki Niwayama"],
+      "venue": "ICCE 2026",
+      "venueFull": "The 34th International Conference on Computers in Education (ICCE 2026)",
+      "track": "Conference Paper",
+      "year": "2026",
+      "status": "published",
+      "peerReviewed": true,
+      "summary": {
+        "en": "Privacy-preserving architectures for LLM-assisted analysis of real educational data.",
+        "ja": "実際の教育データをLLMで分析するための、プライバシー保護型アーキテクチャ。"
+      },
+      "themes": ["societal"],
+      "links": { "project": "#project-bridge" },
+      "_todo": "Add proceedings URL once available."
+    }
+  ]
+}

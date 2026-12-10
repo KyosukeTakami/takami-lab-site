@@ -1,0 +1,8 @@
+# Note: for a GitHub Pages *project* site, crawlers only read robots.txt at the
+# domain root (kyosuketakami.github.io/robots.txt). Submit the sitemap below via
+# Google Search Console instead. This file takes effect if a custom domain is used.
+User-agent: *
+Allow: /
+Disallow: /test-data.html
+
+Sitemap: https://kyosuketakami.github.io/takami-lab-site/sitemap.xml

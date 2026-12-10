@@ -1,0 +1,58 @@
+{
+  "_comment": "Research infrastructure (manually maintained). status: 'operational' | 'planned'. Only switch a block to 'operational' after delivery, installation and verification. NEVER put internal hostnames, IP addresses, credentials or connection details here.",
+  "computing": {
+    "status": "planned",
+    "title": { "en": "AI Computing Infrastructure", "ja": "AI計算基盤" },
+    "specs": {
+      "en": [
+        "NVIDIA RTX PRO 6000 Blackwell × 4",
+        "96 GB GPU memory per GPU",
+        "384 GB aggregate GPU memory across four GPUs (not a single unified memory space)"
+      ],
+      "ja": [
+        "NVIDIA RTX PRO 6000 Blackwell × 4",
+        "GPUあたり 96 GB のGPUメモリ",
+        "4基合計 384 GB のGPUメモリ（単一の統合メモリ空間ではありません）"
+      ]
+    },
+    "uses": {
+      "en": [
+        "Multi-GPU model training and inference",
+        "Local LLM development and evaluation",
+        "Fine-tuning and parameter-efficient training",
+        "Multi-agent simulation"
+      ],
+      "ja": [
+        "マルチGPUによるモデル学習・推論",
+        "ローカルLLMの開発と評価",
+        "ファインチューニング・パラメータ効率的学習",
+        "マルチエージェントシミュレーション"
+      ]
+    }
+  },
+  "educational": {
+    "title": { "en": "Educational Research Infrastructure", "ja": "教育研究基盤" },
+    "items": {
+      "en": [
+        "Real-world school-based research environments",
+        "National-scale educational assessment resources",
+        "Municipal educational research partnerships",
+        "Teacher education and professional development contexts",
+        "Learning analytics and CBT research environments",
+        "Privacy-preserving educational data processing"
+      ],
+      "ja": [
+        "学校現場に根ざした研究環境",
+        "全国規模の教育評価に関する研究資源",
+        "自治体との教育研究連携",
+        "教員養成・教員研修の場",
+        "ラーニングアナリティクス・CBT研究環境",
+        "プライバシーに配慮した教育データ処理"
+      ]
+    },
+    "governance": {
+      "en": "Educational data that may contain personal information are used only within the scope of ethics review approval, data-use agreements, and defined research purposes, with access limited to authorized personnel. Collaborators and students do not have unrestricted access to individual-level data.",
+      "ja": "個人情報を含みうる教育データは、倫理審査の承認、データ利用契約、研究目的の範囲内でのみ利用し、アクセスは権限を付与された者に限定しています。共同研究者や学生が個票データに自由にアクセスできるものではありません。"
+    }
+  }
+}

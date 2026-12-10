@@ -1,0 +1,55 @@
+{
+  "_comment": "Featured projects (manually maintained). 'rmId' links to the researchmap research_projects id: related publications are resolved automatically from the researchmap cache. role: 'pi' (研究代表者 / Principal Investigator) or 'co' (研究分担者 / Co-Investigator). Leave objectives/outcomes/partners empty unless confirmed and publicly disclosable; empty fields are hidden. 'title_en_note' marks a tentative (non-official) English translation.",
+  "items": [
+    {
+      "id": "bridge",
+      "rmId": "53559050",
+      "title": {
+        "ja": "教育向けAIモデルの構築と人と協調するエージェントAI教育支援エコシステムの開発",
+        "en": "Building AI Models for Education and Developing a Human-Collaborative Agentic AI Ecosystem for Educational Support"
+      },
+      "title_en_note": "tentative translation",
+      "funding": {
+        "en": "Cabinet Office, Government of Japan — BRIDGE (Programs for Bridging the gap between R&D and the IDeal society (Society 5.0) and Generating Economic and social value)",
+        "ja": "内閣府 研究開発とSociety5.0との橋渡しプログラム（BRIDGE）"
+      },
+      "period": "2026-04 – 2028-03",
+      "role": "co",
+      "objectives": { "en": "", "ja": "" },
+      "outcomes": { "en": "", "ja": "" },
+      "partners": { "en": "", "ja": "" },
+      "links": [{ "label": "Cabinet Office (BRIDGE plan, PDF)", "url": "https://www8.cao.go.jp/cstp/bridge/keikaku/r8-01_bridge_r8.pdf" }],
+      "_todo": "Confirm publicly disclosable objectives, expected outcomes, partner institutions, and the official English project title."
+    },
+    {
+      "id": "kakenhi-23k17012",
+      "rmId": "42081302",
+      "title": {
+        "ja": "教育データAI利活用による学習者・教師の問題作成・共有支援システムの研究開発",
+        "en": "AI-Based Support System for Problem Creation and Sharing by Learners and Teachers using Educational Data Analysis"
+      },
+      "funding": {
+        "en": "JSPS KAKENHI Grant-in-Aid for Early-Career Scientists (JP23K17012)",
+        "ja": "日本学術振興会 科学研究費助成事業 若手研究（JP23K17012）"
+      },
+      "period": "2023-04 – 2027-03",
+      "role": "pi",
+      "links": [{ "label": "KAKEN", "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23K17012" }]
+    },
+    {
+      "id": "kakenhi-23h01001",
+      "rmId": "42081300",
+      "title": {
+        "ja": "Extraction and Use of Highly Explainable and Transferable Indicators for AI in Education",
+        "en": "Extraction and Use of Highly Explainable and Transferable Indicators for AI in Education"
+      },
+      "funding": {
+        "en": "JSPS KAKENHI Grant-in-Aid for Scientific Research (B) (JP23H01001)",
+        "ja": "日本学術振興会 科学研究費助成事業 基盤研究(B)（JP23H01001）"
+      },
+      "period": "2023-04 – 2026-03",
+      "role": "co",
+      "links": [{ "label": "KAKEN", "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23H01001" }]
+    }
+  ]
+}

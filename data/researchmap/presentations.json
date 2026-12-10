@@ -1,5 +1,346 @@
 [
   {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/54527152",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "54527152",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-07-31T06:02:48Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-07-31T06:02:48Z",
+    "presentation_title": {
+      "ja": "データとAIが変えるこれからの学校 国産教育AIエージェント社会実装に向けて"
+    },
+    "event": {
+      "ja": "関西教育ICT展"
+    },
+    "publication_date": "2026-07-31",
+    "dataset": {
+      "dataset_name": "関西ICT展2026_takami(公開用）.pdf",
+      "access_url": "https://researchmap.jp/takamikyo/presentations/54527152/attachment_file.pdf",
+      "rm:media_type": "application/pdf",
+      "rm:use_password": false,
+      "thumbnail_url": "https://researchmap.jp/takamikyo/presentations/54527152/attachment_file.pdf?thumbnail"
+    },
+    "rm:is_open_access": true
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/53559033",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "53559033",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-05-04T18:05:07Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-07-20T23:41:36Z",
+    "presentation_title": {
+      "ja": "小学校漢字学習におけるLLM生成物語の「違和感」に関する類型化",
+      "en": "Typology of Perceived “Oddness” in LLM-Generated Stories for Elementary School Kanji Learning"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "吉村 賢人"
+        },
+        {
+          "name": "坂口 雄哉"
+        },
+        {
+          "name": "高見 享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "2026年度 人工知能学会全国大会（第40回）"
+    },
+    "publication_date": "2026-06-11",
+    "rm:is_open_access": true,
+    "see_also": [
+      {
+        "@id": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_4YinB15/_pdf",
+        "label": "url",
+        "is_downloadable": true
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/53881013",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "53881013",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-06-07T20:41:48Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-06-07T20:42:34Z",
+    "presentation_title": {
+      "ja": "教育AIエージェントの社会実装に向けて"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "高見享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "New Education Expo 2026 in 東京"
+    },
+    "publication_date": "2026-06-05",
+    "invited": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "53559050",
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/53559050",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/53184276",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "53184276",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-04-02T07:33:03Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-04-02T07:33:03Z",
+    "presentation_title": {
+      "ja": "LLM による教育的フィードバックの生成と評価"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "古橋 萌々香"
+        },
+        {
+          "name": "中山 功太"
+        },
+        {
+          "name": "児玉 貴志"
+        },
+        {
+          "name": "菅原 朔"
+        },
+        {
+          "name": "高見 享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "言語処理学会 第32回年次大会 発表論文集（2026年3月）"
+    },
+    "publication_date": "2026-03",
+    "presentation_type": "poster_presentation",
+    "dataset": {
+      "dataset_name": "P7-11.pdf",
+      "access_url": "https://researchmap.jp/takamikyo/presentations/53184276/attachment_file.pdf",
+      "rm:media_type": "application/pdf",
+      "rm:use_password": false,
+      "thumbnail_url": "https://researchmap.jp/takamikyo/presentations/53184276/attachment_file.pdf?thumbnail"
+    },
+    "rm:is_open_access": true,
+    "identifiers": {
+      "rm:research_project_id": [
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/52241544",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "52241544",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-02-20T08:41:43Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-02-20T08:41:43Z",
+    "presentation_title": {
+      "ja": "生成ＡＩが拓く教育未来 〜令和学校づくりに向けたＡＩ活用ステップと視点〜"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "高見享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "令和７年度 京都府総合教育センター研究発表会"
+    },
+    "publication_date": "2026-02-20",
+    "invited": true,
+    "languages": [
+      "jpn"
+    ],
+    "presentation_type": "keynote_oral_presentation",
+    "dataset": {
+      "dataset_name": "令和7年度京都府総合教育センター研究発表会_講演資料公開.pdf",
+      "access_url": "https://researchmap.jp/takamikyo/presentations/52241544/attachment_file.pdf",
+      "rm:media_type": "application/pdf",
+      "rm:use_password": false,
+      "thumbnail_url": "https://researchmap.jp/takamikyo/presentations/52241544/attachment_file.pdf?thumbnail"
+    },
+    "rm:is_open_access": true,
+    "identifiers": {
+      "rm:research_project_id": [
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/52193778",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "52193778",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-02-13T04:06:37Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-02-13T04:07:55Z",
+    "presentation_title": {
+      "ja": "国立教育政策研究所 令和７年度公開シンポジウム いま、なぜ教育データサイエンス教育か、そしてどう進めるか 第２部事例報告・ディスカッション ファシリテーター"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "高見享佑"
+        }
+      ]
+    },
+    "from_event_date": "2026-01-30",
+    "invited": true,
+    "languages": [
+      "jpn"
+    ],
+    "presentation_type": "nominated_symposium",
+    "promoter": {
+      "ja": "国立教育政策研究所"
+    },
+    "location": {
+      "ja": "大阪"
+    },
+    "rm:is_open_access": true,
+    "see_also": [
+      {
+        "@id": "https://www.nier.go.jp/06_jigyou/symposium/sympo_r07_02/index.html",
+        "label": "url",
+        "is_downloadable": true
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/53881016",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "53881016",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-06-07T20:48:58Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-06-07T20:48:58Z",
+    "presentation_title": {
+      "ja": "「LAサイクルで考えるAI時代の教員データサイエンススキル」"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "高見享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "SIG3研究会「教員養成系大学を基軸としたLA実践導入に向けて～いま教師に求められる教育データの見取り～」 一般社団法人エビデンス駆動型教育研究協議会・ITコンソーシアム京都・法政大学情報メディア教育研究センター"
+    },
+    "publication_date": "2025-12-20",
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "42081302",
+        "42081300"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
+        "label": "rm:research_project_id"
+      },
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081300",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
     "@id": "https://api.researchmap.jp/takamikyo/presentations/51855572",
     "@type": "presentations",
     "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
@@ -59,6 +400,50 @@
       },
       {
         "@id": "https://api.researchmap.jp/takamikyo/research_projects/32107445",
+        "label": "rm:research_project_id"
+      }
+    ]
+  },
+  {
+    "@id": "https://api.researchmap.jp/takamikyo/presentations/53559036",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/takamikyo/presentations",
+    "rm:id": "53559036",
+    "rm:user_id": "R000019012",
+    "display": "disclosed",
+    "major_achievement": false,
+    "rm:creator_id": "R000019012",
+    "rm:creator_type": "myself",
+    "rm:created": "2026-05-04T18:14:22Z",
+    "rm:modifier_id": "R000019012",
+    "rm:modifier_type": "myself",
+    "rm:modified": "2026-05-04T18:15:35Z",
+    "presentation_title": {
+      "ja": "CBTにおける利用者体験の評価尺度に関する検討"
+    },
+    "presenters": {
+      "ja": [
+        {
+          "name": "河井 昇"
+        },
+        {
+          "name": "高見 享佑"
+        }
+      ]
+    },
+    "event": {
+      "ja": "日本教育工学会 2025年秋季全国大会"
+    },
+    "publication_date": "2025-09-28",
+    "rm:is_open_access": false,
+    "identifiers": {
+      "rm:research_project_id": [
+        "42081302"
+      ]
+    },
+    "see_also": [
+      {
+        "@id": "https://api.researchmap.jp/takamikyo/research_projects/42081302",
         "label": "rm:research_project_id"
       }
     ]
