@@ -3,7 +3,7 @@
   "status": "published",
   "title": {
     "en": "Human-Grounded Multimodal Benchmark from Japan's National Assessment of Academic Ability",
-    "ja": "全国学力・学習状況調査に基づく、人間の実データに根ざしたマルチモーダル・ベンチマーク"
+    "ja": "全国学力・学習状況調査の公開問題と全国約90万人分の集計解答分布を用いたマルチモーダル・ベンチマーク"
   },
   "shortTitle": { "en": "Human-Grounded Multimodal Benchmark", "ja": "Human-Grounded Multimodal Benchmark" },
   "tagline": {

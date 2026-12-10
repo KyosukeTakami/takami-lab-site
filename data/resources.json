@@ -66,7 +66,7 @@
       "name": "Gakucho Benchmark",
       "overview": {
         "en": "A human-grounded multimodal benchmark built from officially released Grade 9 items of Japan's National Assessment of Academic Ability (Science, Mathematics, Japanese Language).",
-        "ja": "全国学力・学習状況調査（中学校）の公開問題（理科・数学・国語）から構築した、人間の実データに基づくマルチモーダル・ベンチマーク。"
+        "ja": "全国学力・学習状況調査（中学校）の公開問題（理科・数学・国語）から構築し、全国の集計解答統計と比較できるマルチモーダル・ベンチマーク。"
       },
       "purpose": {
         "en": "Vision-language evaluation on educational content as actually presented to students, with aggregated human response statistics.",

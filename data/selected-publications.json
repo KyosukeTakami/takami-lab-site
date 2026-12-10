@@ -20,7 +20,7 @@
       "peerReviewed": true,
       "summary": {
         "en": "Human-grounded evaluation of LLM-based learner simulation.",
-        "ja": "LLMによる学習者シミュレーションを、実際の学習者の評価に基づいて検証。"
+        "ja": "LLMによる学習者シミュレーションを、実際の学習者の評価と比較して検証。"
       },
       "themes": [
         "individual"
@@ -87,7 +87,7 @@
       "peerReviewed": true,
       "summary": {
         "en": "Human-grounded simulation of classroom social networks.",
-        "ja": "人間の実データに較正された、教室の社会ネットワークのシミュレーション。"
+        "ja": "ルールベースからLLMベースのエージェントへ：教室の社会ネットワークを再現する較正型シミュレーションの枠組み。"
       },
       "themes": [
         "collective"
@@ -144,7 +144,7 @@
       "peerReviewed": false,
       "summary": {
         "en": "A large-scale multimodal educational benchmark grounded in real student response distributions.",
-        "ja": "実際の生徒の解答分布に基づく、大規模マルチモーダル教育ベンチマーク。"
+        "ja": "全国約90万人分の集計解答分布と比較できる、大規模マルチモーダル教育ベンチマーク。"
       },
       "themes": [
         "individual",
