@@ -24,7 +24,7 @@ import {
   allProjectsHtml, resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, awardsHtml, serviceHtml,
   pubListHtml, talksHtml, yearOptionsHtml, projectMainHtml, themeLabelMap,
 } from "../assets/render.js";
-import { multiscaleFigureHtml } from "../assets/figure.js";
+import { multiscaleFigureHtml, conceptFigureHtml } from "../assets/figure.js";
 import { normalizeItems } from "../assets/researchmap.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -224,6 +224,7 @@ for (const [lang, file] of [["en", "index.html"], ["ja", "ja.html"]]) {
     news: newsHtml(content.news, ctx, config.ui?.newsOnHome ?? 5),
     themes: themesHtml(content["research-themes"], ctx),
     figure: multiscaleFigureHtml(lang),
+    "concept-figure": conceptFigureHtml(lang),
     "selected-publications": selectedPubsHtml(sp, content["research-themes"], ctx),
     "featured-projects": featuredProjectsHtml(content["featured-projects"], d.projects, d.pubs, ctx),
     "all-projects": allProjectsHtml(d.projects, ctx, max),

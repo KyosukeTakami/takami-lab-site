@@ -60,7 +60,7 @@ The site uses a **cache-first + live-fallback** strategy:
 │   ├── app.js            # Browser: re-renders sections with latest data, filters, theme, mobile nav, BibTeX copy
 │   ├── render.js         # PURE HTML renderers shared by app.js and scripts/build_static.mjs
 │   ├── researchmap.js    # loadConfig / loadContent / loadCachedData / fetchLiveData / normalizeItems
-│   ├── figure.js         # Multiscale framework SVG (theme-aware, EN/JA labels)
+│   ├── figure.js         # Multiscale framework SVG + hero concept figure (theme-aware, EN/JA labels)
 │   └── styles.css
 ├── data/
 │   ├── *.json            # MANUAL content (news, selected-publications, research-themes, people,
