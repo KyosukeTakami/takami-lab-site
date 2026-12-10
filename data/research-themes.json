@@ -11,7 +11,7 @@
       },
       "title": {
         "en": "Human-Grounded AI & Learner Foundation Models",
-        "ja": "人間の実データに基づくAIと学習者基盤モデル"
+        "ja": "人の学びに照らしたAI評価と学習者基盤モデル"
       },
       "question": {
         "en": "To what extent can AI model human cognition, personality, learning, and decision-making?",
@@ -19,7 +19,7 @@
       },
       "summary": {
         "en": "We develop and evaluate computational models of individual learners by grounding AI systems in real human behavior, cognitive characteristics, personality traits, and educational data.",
-        "ja": "実際の人間の行動、認知特性、パーソナリティ、教育データにAIを根拠づけ（grounding）、個々の学習者の計算モデルを構築・評価します。"
+        "ja": "人の認知特性やパーソナリティ、学習過程とAIのふるまいを比較・照合しながら、個々の学習者の計算モデルを構築・評価します。"
       },
       "topics": {
         "en": [
@@ -33,7 +33,7 @@
           "Learner foundation models"
         ],
         "ja": [
-          "人間の実データに基づくLLM評価",
+          "人間との比較によるLLM評価",
           "学習者モデリング・認知モデリング",
           "LLMによる人間シミュレーション",
           "パーソナリティと個人差",
@@ -99,7 +99,7 @@
       },
       "summary": {
         "en": "We investigate how interactions among learners, teachers, and AI agents generate collective learning dynamics, social networks, and emergent behavior. We combine computational social science, social network analysis, agent-based modeling, and human behavioral data to develop and validate socially grounded AI simulations.",
-        "ja": "学習者・教師・AIエージェントの相互作用が、集団的な学習ダイナミクス、社会ネットワーク、創発的行動をどのように生み出すのかを研究します。計算社会科学、社会ネットワーク分析、エージェントベースモデリング、人間の行動データを組み合わせ、社会的に根拠づけられたAIシミュレーションを構築・検証します。"
+        "ja": "学習者・教師・AIエージェントの相互作用が、集団的な学習ダイナミクス、社会ネットワーク、創発的行動をどのように生み出すのかを研究します。計算社会科学、社会ネットワーク分析、エージェントベースモデリングを組み合わせ、人の社会的行動に関する知見と照らし合わせながらAIシミュレーションを構築・検証します。"
       },
       "topics": {
         "en": [
