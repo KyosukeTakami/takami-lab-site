@@ -139,7 +139,10 @@ export function multiscaleFigureHtml(lang = "en") {
     ${arrows(SCALES[1].y + BAND_H, t)}
     <g class="ms-crosscut">
       <rect class="ms-pillar" x="592" y="16" width="32" height="408" rx="8"/>
-      <text class="ms-pillar-label" transform="translate(613 220) rotate(-90)" text-anchor="middle">${esc(t.crosscut)}</text>
+      ${lang === "ja"
+        // Japanese: true vertical writing so the characters stay upright
+        ? `<text class="ms-pillar-label ms-vertical" x="608" y="220" writing-mode="tb" text-anchor="middle">${esc(t.crosscut)}</text>`
+        : `<text class="ms-pillar-label" transform="translate(613 220) rotate(-90)" text-anchor="middle">${esc(t.crosscut)}</text>`}
     </g>
   </svg>
   <p class="ms-legend-text muted">

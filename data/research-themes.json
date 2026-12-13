@@ -23,24 +23,16 @@
       },
       "topics": {
         "en": [
-          "Human-grounded evaluation of LLMs",
-          "Learner modeling and cognitive modeling",
-          "LLM-based human simulation",
-          "Personality and individual differences",
+          "LLM-based learner simulation",
           "Educational feedback generation and evaluation",
-          "Knowledge tracing and student response modeling",
-          "Multimodal educational benchmarks",
-          "Learner foundation models"
+          "Human-grounded LLM evaluation and benchmarks",
+          "Personality and individual differences"
         ],
         "ja": [
-          "人間との比較によるLLM評価",
-          "学習者モデリング・認知モデリング",
-          "LLMによる人間シミュレーション",
-          "パーソナリティと個人差",
+          "LLMによる学習者シミュレーション",
           "教育的フィードバックの生成と評価",
-          "知識トレーシングと解答反応モデリング",
-          "マルチモーダル教育ベンチマーク",
-          "学習者基盤モデル"
+          "人間との比較によるLLM評価・ベンチマーク",
+          "パーソナリティと個人差"
         ]
       },
       "representative": [
@@ -105,20 +97,12 @@
         "en": [
           "LLM-based multi-agent simulation",
           "Classroom social network modeling",
-          "Emergent collective behavior",
-          "Peer influence and social dynamics",
-          "Human–AI collaboration",
-          "Social and emotional learning",
           "Bullying and school climate",
           "Social neuroscience and computational modeling"
         ],
         "ja": [
           "LLMベースのマルチエージェントシミュレーション",
           "教室の社会ネットワークのモデリング",
-          "集団行動の創発",
-          "仲間の影響と社会的ダイナミクス",
-          "人間とAIの協働",
-          "社会情動的学習",
           "いじめと学校風土",
           "社会神経科学と計算モデリング"
         ]
@@ -126,15 +110,8 @@
       "representative": [
         {
           "label": {
-            "en": "AIED 2026",
-            "ja": "AIED 2026"
-          },
-          "ref": "pub:aied2026"
-        },
-        {
-          "label": {
-            "en": "Classroom social network simulation",
-            "ja": "教室の社会ネットワークシミュレーション"
+            "en": "Classroom social network simulation (AIED 2026)",
+            "ja": "教室の社会ネットワークシミュレーション（AIED 2026）"
           },
           "ref": "pub:aied2026"
         },
@@ -177,32 +154,22 @@
       "topics": {
         "en": [
           "National-scale learning analytics",
-          "Large-scale educational assessment",
-          "Multilevel and hierarchical modeling",
-          "Educational data infrastructure",
-          "Privacy-preserving AI",
-          "Local and small language models",
+          "Privacy-preserving AI and local language models",
           "Teacher–AI collaboration",
-          "Educational policy and AI governance",
           "AI-mediated educational ecosystems"
         ],
         "ja": [
           "国家規模のラーニングアナリティクス",
-          "大規模教育評価",
-          "マルチレベル・階層モデリング",
-          "教育データ基盤",
-          "プライバシー保護AI",
-          "ローカル・小規模言語モデル",
+          "プライバシー保護AI・ローカル言語モデル",
           "教師とAIの協働",
-          "教育政策とAIガバナンス",
           "AIが介在する教育エコシステム"
         ]
       },
       "representative": [
         {
           "label": {
-            "en": "LAK 2027 Full Paper (accepted)",
-            "ja": "LAK 2027 Full Paper（採択）"
+            "en": "Learner profiling with Japan’s National Assessment of Academic Ability (LAK 2027 Full Paper, accepted)",
+            "ja": "全国学力・学習状況調査を用いた学習者プロファイリング（LAK 2027 Full Paper 採択）"
           },
           "ref": "pub:lak2027"
         },
@@ -212,13 +179,6 @@
             "ja": "LAK 2027 Practitioner Report（採択）"
           },
           "ref": null
-        },
-        {
-          "label": {
-            "en": "National Assessment of Academic Ability",
-            "ja": "全国学力・学習状況調査"
-          },
-          "ref": "pub:lak2027"
         },
         {
           "label": {

@@ -25,6 +25,7 @@ export const UI = {
     links: { paper: "Paper", doi: "DOI", projectPage: "Project page", code: "Code", dataset: "Dataset", funding: "Grant" },
     keyFinding: "Key finding", contribution: "Contribution", keyResults: "Key results", contributions: "Contributions",
     evidence: "Source", bibtex: "BibTeX", copy: "Copy", copied: "Copied",
+    pointsSummary: "Contribution, key finding & source",
     details: "details",
     project: {
       eyebrow: "Research project", paper: "Paper", overview: "Overview", figures: "Figures", results: "Contributions & key results",
@@ -57,6 +58,7 @@ export const UI = {
     links: { paper: "Paper", doi: "DOI", projectPage: "プロジェクトページ", code: "Code", dataset: "Dataset", funding: "研究課題" },
     keyFinding: "主な知見", contribution: "研究上の貢献", keyResults: "主要な結果", contributions: "研究上の貢献",
     evidence: "出典", bibtex: "BibTeX", copy: "コピー", copied: "コピーしました",
+    pointsSummary: "研究上の貢献・主な知見・出典",
     details: "詳細",
     project: {
       eyebrow: "研究プロジェクト", paper: "論文", overview: "概要", figures: "図", results: "研究上の貢献と主要な結果",
@@ -271,6 +273,7 @@ export function selectedPubCardHtml(p, ctx, themeLabels = {}) {
   const chips = (p.themes || []).map((t) =>
     `<a class="chip chip-${esc(t)}" href="${esc(homeAnchor(ctx, `#theme-${t}`))}">${esc(themeLabels[t] || t)}</a>`).join("");
   const links = pubLinksHtml(p, ctx);
+  const points = pointsHtml(p, ctx);
   return `
     <article class="pub-card" id="pub-${esc(p.id)}">
       ${figureHtml(p.figure, ctx)}
@@ -283,7 +286,9 @@ export function selectedPubCardHtml(p, ctx, themeLabels = {}) {
       <p class="pub-authors">${highlightPI(p.authors, ctx)}</p>
       ${p.venueFull && p.venueFull !== p.venue ? `<p class="pub-venue-full muted">${esc(p.venueFull)}</p>` : ""}
       <p class="pub-summary">${esc(pick(p.summary, ctx.lang))}</p>
-      ${pointsHtml(p, ctx)}
+      ${points ? `<details class="more pub-more"><summary>${esc(ctx.t.pointsSummary)}</summary>
+      ${points}
+      </details>` : ""}
       <div class="pub-foot">
         <div class="chips">${chips}</div>
         ${links ? `<div class="pub-links">${links}</div>` : ""}
@@ -455,15 +460,45 @@ export function memberGroupsHtml(people, ctx) {
       </div>`).join("");
 }
 
+/** Real photo of lab equipment (responsive srcset; metadata must be stripped before committing). */
+function photoHtml(ph, ctx, sizes = "(max-width: 720px) 100vw, 560px") {
+  if (!ph?.src) return "";
+  const src = ctx.root + ph.src;
+  const srcset = ph.srcSmall
+    ? ` srcset="${esc(ctx.root + ph.srcSmall)} ${Number(ph.srcSmallWidth || 800)}w, ${esc(src)} ${Number(ph.width)}w" sizes="${esc(sizes)}"`
+    : "";
+  const dims = ph.width && ph.height ? ` width="${Number(ph.width)}" height="${Number(ph.height)}"` : "";
+  const cap = pick(ph.caption, ctx.lang);
+  return `<figure class="infra-photo"><img src="${esc(src)}"${srcset} alt="${esc(pick(ph.alt, ctx.lang))}"${dims} loading="lazy" decoding="async" />${cap ? `<figcaption>${esc(cap)}</figcaption>` : ""}</figure>`;
+}
+
+const infraStatus = (c) => (c?.status === "operational" ? "operational" : "planned");
+
+/** Home page: photo + a few key points (details live on join.html). */
+export function infrastructureSummaryHtml(data, ctx) {
+  if (!data) return "";
+  const c = data.computing;
+  const e = data.educational;
+  const items = [];
+  if (c && pick(c.summary, ctx.lang)) {
+    const st = infraStatus(c);
+    items.push(`${esc(pick(c.summary, ctx.lang))} <span class="badge badge-${st}">${esc(ctx.t.infra[st])}</span>`);
+  }
+  for (const s of pick(e?.summary, ctx.lang) || []) items.push(esc(s));
+  return `${photoHtml(c?.photo, ctx, "(max-width: 720px) 100vw, 360px")}
+      <ul class="bullets">${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
+}
+
 export function infrastructureHtml(data, ctx) {
   if (!data) return "";
   const c = data.computing;
   const e = data.educational;
   const blocks = [];
   if (c) {
-    const st = c.status === "operational" ? "operational" : "planned";
+    const st = infraStatus(c);
     blocks.push(`
     <article class="card">
+      ${photoHtml(c.photo, ctx)}
       <div class="pub-venue"><span class="badge badge-${st}">${esc(ctx.t.infra[st])}</span></div>
       <h3>${esc(pick(c.title, ctx.lang))}</h3>
       <h4>${esc(ctx.t.specs)}</h4>
