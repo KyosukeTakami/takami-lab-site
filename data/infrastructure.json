@@ -22,24 +22,39 @@
       }
     },
     "summary": {
-      "en": "AI computing: NVIDIA RTX PRO 6000 Blackwell × 4 (96 GB GPU memory each)",
-      "ja": "AI計算基盤：NVIDIA RTX PRO 6000 Blackwell × 4（GPUメモリ 各96 GB）"
+      "en": "AI computing: NVIDIA RTX PRO 6000 Blackwell × 4 GPU server, NVIDIA DGX Spark × 2, and NVIDIA GeForce RTX 4090 and other GPU machines",
+      "ja": "AI計算基盤：NVIDIA RTX PRO 6000 Blackwell × 4 のGPUサーバー、NVIDIA DGX Spark × 2、NVIDIA GeForce RTX 4090 などのGPU計算機"
     },
     "highlights": [
       {
         "value": "4",
         "unit": "GPUs",
         "label": {
-          "en": "NVIDIA RTX PRO 6000 Blackwell",
-          "ja": "NVIDIA RTX PRO 6000 Blackwell"
+          "en": "NVIDIA RTX PRO 6000 Blackwell (GPU server)",
+          "ja": "NVIDIA RTX PRO 6000 Blackwell（GPUサーバー）"
         }
       },
       {
         "value": "384",
         "unit": "GB",
         "label": {
-          "en": "Total GPU memory (96 GB × 4)",
-          "ja": "GPUメモリ合計（96 GB × 4）"
+          "en": "Total GPU memory of the GPU server (96 GB × 4)",
+          "ja": "GPUサーバーのGPUメモリ合計（96 GB × 4）"
+        }
+      },
+      {
+        "value": "2",
+        "unit": "DGX Spark",
+        "label": {
+          "en": "NVIDIA DGX Spark personal AI computers",
+          "ja": "NVIDIA DGX Spark（パーソナルAIコンピュータ）"
+        }
+      },
+      {
+        "value": "RTX 4090",
+        "label": {
+          "en": "NVIDIA GeForce RTX 4090 and other GPU machines",
+          "ja": "NVIDIA GeForce RTX 4090 などのGPU計算機"
         }
       },
       {
@@ -58,19 +73,23 @@
       }
     ],
     "note": {
-      "en": "384 GB is the total across four GPUs, not a single unified memory space.",
-      "ja": "384 GBは4基の合計で、単一の統合メモリ空間ではありません。"
+      "en": "384 GB is the total across the four GPUs of the GPU server, not a single unified memory space.",
+      "ja": "384 GBはGPUサーバーの4基の合計で、単一の統合メモリ空間ではありません。"
     },
     "specs": {
       "en": [
-        "NVIDIA RTX PRO 6000 Blackwell × 4",
+        "GPU server: NVIDIA RTX PRO 6000 Blackwell × 4",
         "96 GB GPU memory per GPU",
-        "384 GB aggregate GPU memory across four GPUs (not a single unified memory space)"
+        "384 GB aggregate GPU memory across four GPUs (not a single unified memory space)",
+        "NVIDIA DGX Spark × 2",
+        "NVIDIA GeForce RTX 4090 and other GPU machines"
       ],
       "ja": [
-        "NVIDIA RTX PRO 6000 Blackwell × 4",
+        "GPUサーバー：NVIDIA RTX PRO 6000 Blackwell × 4",
         "GPUあたり 96 GB のGPUメモリ",
-        "4基合計 384 GB のGPUメモリ（単一の統合メモリ空間ではありません）"
+        "4基合計 384 GB のGPUメモリ（単一の統合メモリ空間ではありません）",
+        "NVIDIA DGX Spark × 2",
+        "NVIDIA GeForce RTX 4090 などのGPU計算機"
       ]
     },
     "uses": {

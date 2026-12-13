@@ -27,9 +27,9 @@
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
   <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261213d" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261214a" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="modulepreload" href="assets/app.js?v=20261213d" />
+  <link rel="modulepreload" href="assets/app.js?v=20261214a" />
 
   <script type="application/ld+json">
   {
@@ -620,7 +620,7 @@
         <div>
           <div class="eyebrow">AI Computing &amp; Research Infrastructure</div>
           <h2 id="infraTitle">AI計算基盤と研究環境</h2>
-          <p>研究室のGPUサーバーで、LLM・VLMの学習と評価や、人間・社会のシミュレーションを行っています。</p>
+          <p>研究室のGPUサーバーやDGX Sparkなどの計算機で、LLM・VLMの学習と評価や、人間・社会のシミュレーションを行っています。</p>
         </div>
         <a class="btn" href="join.html#environment">研究環境の詳細 →</a>
       </div>
@@ -632,11 +632,19 @@
         <ul class="stat-tiles">
         <li class="stat-tile">
           <span class="stat-value is-number">4 <small>GPUs</small></span>
-          <span class="stat-label">NVIDIA RTX PRO 6000 Blackwell</span>
+          <span class="stat-label">NVIDIA RTX PRO 6000 Blackwell（GPUサーバー）</span>
         </li>
         <li class="stat-tile">
           <span class="stat-value is-number">384 <small>GB</small></span>
-          <span class="stat-label">GPUメモリ合計（96 GB × 4）</span>
+          <span class="stat-label">GPUサーバーのGPUメモリ合計（96 GB × 4）</span>
+        </li>
+        <li class="stat-tile">
+          <span class="stat-value is-number">2 <small>DGX Spark</small></span>
+          <span class="stat-label">NVIDIA DGX Spark（パーソナルAIコンピュータ）</span>
+        </li>
+        <li class="stat-tile">
+          <span class="stat-value is-text">RTX 4090</span>
+          <span class="stat-label">NVIDIA GeForce RTX 4090 などのGPU計算機</span>
         </li>
         <li class="stat-tile">
           <span class="stat-value is-text">Foundation Models</span>
@@ -646,7 +654,7 @@
           <span class="stat-value is-text">Multi-Agent Simulation</span>
           <span class="stat-label">人間・社会のシミュレーション</span>
         </li></ul>
-        <p class="small muted">384 GBは4基の合計で、単一の統合メモリ空間ではありません。</p>
+        <p class="small muted">384 GBはGPUサーバーの4基の合計で、単一の統合メモリ空間ではありません。</p>
         <h3 class="infra-edu-title">教育研究基盤</h3><ul class="bullets"><li>学校・自治体と連携した研究環境（教員養成・教員研修の場を含む）</li><li>教育データは倫理審査・データ利用契約の範囲内でのみ利用</li></ul>
       </div>
     </div><!-- /static:infrastructure-feature --></div>
@@ -1133,6 +1141,6 @@
     </div>
   </footer>
 
-  <script type="module" src="assets/app.js?v=20261213d"></script>
+  <script type="module" src="assets/app.js?v=20261214a"></script>
 </body>
 </html>

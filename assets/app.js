@@ -1,10 +1,10 @@
-import { loadConfig, loadCachedData, fetchLiveData, normalizeItems, loadContent } from "./researchmap.js?v=20261213d";
-import { renderMultiscaleFigure } from "./figure.js?v=20261213d";
+import { loadConfig, loadCachedData, fetchLiveData, normalizeItems, loadContent } from "./researchmap.js?v=20261214a";
+import { renderMultiscaleFigure } from "./figure.js?v=20261214a";
 import {
   createContext, newsHtml, themesHtml, selectedPubsHtml, featuredProjectsHtml, allProjectsHtml,
   resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, awardsHtml, serviceHtml,
   filterPubs, pubListHtml, talksHtml, yearOptionsHtml,
-} from "./render.js?v=20261213d";
+} from "./render.js?v=20261214a";
 
 // The HTML already contains pre-rendered content (scripts/build_static.mjs), so the
 // page is fully readable without JavaScript. This script re-renders from the latest
