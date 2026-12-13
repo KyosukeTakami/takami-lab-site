@@ -1,0 +1,97 @@
+{
+  "slug": "llm-learner-simulation",
+  "status": "published",
+  "title": {
+    "en": "LLM-Based Learner Simulation: How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?",
+    "ja": "LLMによる学習者シミュレーション：教育的フィードバックへの学習者の評価をLLMはどこまで再現できるか"
+  },
+  "shortTitle": {
+    "en": "LLM-Based Learner Simulation",
+    "ja": "LLMによる学習者シミュレーション"
+  },
+  "tagline": {
+    "en": "Testing whether LLMs can reproduce how learners evaluate educational feedback — at both the group and the individual level.",
+    "ja": "LLMは、教育的フィードバックに対する学習者の評価をどこまで再現できるのか。集団・個人の両レベルで検証しました。"
+  },
+  "description": {
+    "en": "EMNLP 2026 study on how well large language models can simulate learners’ subjective evaluations of educational feedback for high-school biology questions, with and without learner-specific information.",
+    "ja": "高校生物の問題に対する教育的フィードバックへの学習者の主観的な評価を、大規模言語モデルがどこまで再現できるかを、学習者固有の情報の有無を比較しながら検証したEMNLP 2026の研究。"
+  },
+  "themes": [
+    "individual"
+  ],
+  "mainPaper": "emnlp2026",
+  "overview": {
+    "en": [
+      "Recent studies have explored simulating human behavior and preferences with large language models (LLMs). It has remained unclear, however, how well LLMs can simulate the subjective evaluations of real learners in educational settings.",
+      "This study investigates the question using learner evaluations of feedback on high-school biology questions, at both the group and the individual level, and compares six models with and without learner-specific information such as personality traits and evaluation examples.",
+      "The study is part of the lab’s learner-modeling research, which works toward learner models that better reproduce and explain how people learn."
+    ],
+    "ja": [
+      "近年、大規模言語モデル（LLM）を用いて人間の行動や選好をシミュレーションする研究が進んでいます。しかし、教育の場面で、学習者による主観的な評価をLLMがどこまで再現できるのかは明らかではありませんでした。",
+      "本研究では、高校生物の問題に対するフィードバックへの学習者の評価と照らし合わせて、集団・個人の両レベルでこの問いを検証しました。6つのモデルについて、パーソナリティ特性や評価例といった学習者固有の情報を与えた場合と与えない場合を比較しています。",
+      "本研究は、人の学びをより的確に再現・説明できる学習者モデル（学習者基盤モデル）の構築に向けた、研究室の学習者モデリング研究の一部です。"
+    ]
+  },
+  "contributions": [
+    {
+      "en": "Examines how well LLMs simulate learner evaluations of educational feedback for high-school biology questions, at both the group and the individual level.",
+      "ja": "高校生物の問題に対する教育的フィードバックについて、学習者の評価をLLMがどこまで再現できるかを、集団・個人の両レベルで検証。"
+    },
+    {
+      "en": "Compares six models with and without learner-specific information, such as personality traits and evaluation examples.",
+      "ja": "6つのモデルについて、パーソナリティ特性や評価例などの学習者固有の情報の有無を比較。"
+    }
+  ],
+  "keyResults": [
+    {
+      "en": "LLMs still have a limited ability to simulate learner evaluations.",
+      "ja": "LLMが学習者の評価を再現する能力は、まだ限定的である。"
+    },
+    {
+      "en": "Providing learner profiles and examples improves score calibration and individual-level simulation, but more often fails to improve group-level consistency.",
+      "ja": "学習者プロファイルや評価例を与えると、スコアの較正と個人レベルのシミュレーションは改善するが、集団レベルの一貫性は改善しないことの方が多い。"
+    }
+  ],
+  "evidence": {
+    "source": {
+      "en": "Paper abstract (ACL Anthology)",
+      "ja": "論文アブストラクト（ACL Anthology）"
+    },
+    "url": "https://aclanthology.org/2026.emnlp-main.1378/"
+  },
+  "figures": [
+    {
+      "src": "assets/figures/emnlp2026-fig1.jpg",
+      "width": 1280,
+      "height": 624,
+      "teaser": true,
+      "alt": {
+        "en": "Overview of the experiments and research questions. Experiment 1 simulates learner evaluations without real learner evaluation examples (RQ1: baseline; RQ2: adding Big Five traits). Experiment 2 uses learners’ subjective evaluation data — feedback, evaluations and learner profiles — in zero-shot and few-shot settings (RQ3). RQ4 analyzes disagreement between LLM and learner evaluations.",
+        "ja": "実験と研究課題の概要。実験1は学習者の評価例を用いないシミュレーション（RQ1：ベースライン、RQ2：ビッグファイブ特性の付与）。実験2は学習者の主観評価データ（フィードバック・評価・学習者プロファイル）をゼロショット／フューショットで用いるシミュレーション（RQ3）。RQ4はLLMと学習者の評価の不一致を分析。"
+      },
+      "caption": {
+        "en": "Figure 1. Overview of the experiments and research questions.",
+        "ja": "図1. 実験と研究課題の概要（論文の図）"
+      },
+      "credit": {
+        "en": "From Furuhashi et al. (2026), EMNLP 2026, CC BY 4.0",
+        "ja": "Furuhashi et al. (2026), EMNLP 2026 より（CC BY 4.0）"
+      }
+    }
+  ],
+  "license": {
+    "paper": {
+      "name": {
+        "en": "CC BY 4.0 (ACL Anthology)",
+        "ja": "CC BY 4.0（ACL Anthology）"
+      },
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "related": [
+    "selected:aacl2026",
+    "selected:hgmb2026",
+    "resource:center-examination-jp"
+  ]
+}

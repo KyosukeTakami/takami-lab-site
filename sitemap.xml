@@ -49,6 +49,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation-ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/projects/llm-learner-simulation.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://kyosuketakami.github.io/takami-lab-site/join.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

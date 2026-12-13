@@ -44,7 +44,8 @@
         },
         "url": "https://aclanthology.org/2026.emnlp-main.1378/"
       },
-      "bibtex": "@inproceedings{furuhashi-etal-2026-well,\n    title = \"How Well Can {LLM}s Simulate Real Learner Evaluations of Educational Feedback?\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1378/\",\n    doi = \"10.18653/2026.emnlp-main.1378\",\n    pages = \"31473--31493\",\n    ISBN = \"979-8-89176-459-0\"\n}"
+      "bibtex": "@inproceedings{furuhashi-etal-2026-well,\n    title = \"How Well Can {LLM}s Simulate Real Learner Evaluations of Educational Feedback?\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1378/\",\n    doi = \"10.18653/2026.emnlp-main.1378\",\n    pages = \"31473--31493\",\n    ISBN = \"979-8-89176-459-0\"\n}",
+      "projectPage": "llm-learner-simulation"
     },
     {
       "id": "lak2027",

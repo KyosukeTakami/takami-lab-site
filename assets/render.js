@@ -474,19 +474,32 @@ function photoHtml(ph, ctx, sizes = "(max-width: 720px) 100vw, 560px") {
 
 const infraStatus = (c) => (c?.status === "operational" ? "operational" : "planned");
 
-/** Home page: photo + a few key points (details live on join.html). */
-export function infrastructureSummaryHtml(data, ctx) {
+/** Home page: standalone infrastructure feature (photo + stat tiles + key points; details on join.html). */
+export function infrastructureFeatureHtml(data, ctx) {
   if (!data) return "";
   const c = data.computing;
   const e = data.educational;
-  const items = [];
-  if (c && pick(c.summary, ctx.lang)) {
-    const st = infraStatus(c);
-    items.push(`${esc(pick(c.summary, ctx.lang))} <span class="badge badge-${st}">${esc(ctx.t.infra[st])}</span>`);
-  }
-  for (const s of pick(e?.summary, ctx.lang) || []) items.push(esc(s));
-  return `${photoHtml(c?.photo, ctx, "(max-width: 720px) 100vw, 360px")}
-      <ul class="bullets">${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
+  const st = infraStatus(c);
+  const tiles = (c?.highlights || []).map((h) => {
+    const value = String(pick(h.value, ctx.lang) || h.value);
+    const kind = /^\d/.test(value) ? "is-number" : "is-text"; // numbers stand out; word tiles stay smaller
+    return `
+        <li class="stat-tile">
+          <span class="stat-value ${kind}">${esc(value)}${h.unit ? ` <small>${esc(h.unit)}</small>` : ""}</span>
+          <span class="stat-label">${esc(pick(h.label, ctx.lang))}</span>
+        </li>`;
+  }).join("");
+  const edu = pick(e?.summary, ctx.lang) || [];
+  return `
+    <div class="infra-feature-grid">
+      ${photoHtml(c?.photo, ctx, "(max-width: 860px) 100vw, 540px")}
+      <div class="infra-feature-body">
+        <div class="pub-venue"><span class="badge badge-${st}">${esc(ctx.t.infra[st])}</span><span class="muted">${esc(pick(c?.title, ctx.lang))}</span></div>
+        ${tiles ? `<ul class="stat-tiles">${tiles}</ul>` : ""}
+        ${pick(c?.note, ctx.lang) ? `<p class="small muted">${esc(pick(c.note, ctx.lang))}</p>` : ""}
+        ${edu.length ? `<h3 class="infra-edu-title">${esc(pick(e.title, ctx.lang))}</h3>${bulletList(edu)}` : ""}
+      </div>
+    </div>`;
 }
 
 export function infrastructureHtml(data, ctx) {
@@ -666,7 +679,11 @@ export function projectMainHtml(page, ctx, lookups) {
   const contributions = page.evidence?.source ? (page.contributions || []).map((c) => pick(c, lang)).filter(Boolean) : [];
   const keyResults = page.evidence?.source ? (page.keyResults || []).map((c) => pick(c, lang)).filter(Boolean) : [];
 
-  const figures = (page.figures || []).map((f) => figureHtml(f, ctx, "project-figure")).filter(Boolean).join("");
+  // A figure marked `teaser: true` is shown right under the page title; the rest go to the Figures section.
+  const teaserFig = (page.figures || []).find((f) => f.teaser);
+  // above the fold: load eagerly instead of lazily
+  const teaser = teaserFig ? figureHtml(teaserFig, ctx, "project-figure project-teaser").replace('loading="lazy"', 'loading="eager" fetchpriority="high"') : "";
+  const figures = (page.figures || []).filter((f) => f !== teaserFig).map((f) => figureHtml(f, ctx, "project-figure")).filter(Boolean).join("");
 
   const ds = page.dataset || {};
   const dataRows = dlHtml([
@@ -724,6 +741,7 @@ export function projectMainHtml(page, ctx, lookups) {
       ${pick(page.tagline, lang) ? `<p class="subtitle">${esc(pick(page.tagline, lang))}</p>` : ""}
       ${chips ? `<div class="chips">${chips}</div>` : ""}
     </header>
+    ${teaser}
     ${paperBlock}
     ${section("overview", t.overview, overviewHtml)}
     ${section("figures", t.figures, figures ? `<div class="figure-grid">${figures}</div>` : "")}
