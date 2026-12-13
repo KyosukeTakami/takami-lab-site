@@ -296,7 +296,7 @@ const CHROME = {
     T_SELECTED: "代表論文", T_ALLPUBS: "全業績",
     T_FOOTER: "高見研究室（Takami Lab）· 大阪教育大学",
     HOME: "ja.html", PUBS: "publications-ja.html", OG_LOCALE: "ja_JP", SUFFIX: "高見研究室",
-    OG_IMAGE_ALT: "高見研究室（Takami Lab）｜学校とともに、AI時代の学びを探究する｜大阪教育大学",
+    OG_IMAGE_ALT: "高見研究室（Takami Lab）｜AI時代の学びを探究する｜大阪教育大学",
   },
 };
 const escAttr = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");

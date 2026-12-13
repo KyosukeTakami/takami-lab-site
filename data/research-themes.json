@@ -1,5 +1,5 @@
 {
-  "_comment": "Research themes shown on the home page (manually maintained; NOT overwritten by researchmap sync). Order of the array = display order. 'scale' links each theme to the multiscale figure. 'ref' in representative items may point to a selected publication id (pub:<id>) or featured project id (project:<id>), resource (resource:<id>) or project page (page:<slug>).",
+  "_comment": "Research themes shown on the home page (manually maintained; NOT overwritten by researchmap sync). Order of the array = display order. 'scale' links each theme to the multiscale figure. 'ref' in representative items may point to a selected publication id (pub:<id>) or featured project id (project:<id>), resource (resource:<id>) or project page (page:<slug>). A representative item may also list several papers under \"papers\": [{label, title, url}] (e.g., DOI links).",
   "themes": [
     {
       "id": "individual",
@@ -120,7 +120,24 @@
             "en": "Social neuroscience of interpersonal aggression",
             "ja": "対人攻撃の社会神経科学"
           },
-          "ref": null
+          "ref": null,
+          "papers": [
+            {
+              "label": "SCAN (2019)",
+              "title": "Behavioral and functional connectivity basis for peer-influenced bystander participation in bullying (Social Cognitive and Affective Neuroscience, 14(1), 23–33)",
+              "url": "https://doi.org/10.1093/scan/nsy109"
+            },
+            {
+              "label": "eNeuro (2020)",
+              "title": "Dissociable Behavioral and Neural Correlates for Target-Changing and Conforming Behaviors in Interpersonal Aggression (eNeuro, 7(3))",
+              "url": "https://doi.org/10.1523/ENEURO.0273-19.2020"
+            },
+            {
+              "label": "Handbook of Anger, Aggression, and Violence (2023)",
+              "title": "Functional Magnetic Resonance Imaging (fMRI) of Interpersonal Aggression (Springer, pp. 1775–1789)",
+              "url": "https://doi.org/10.1007/978-3-031-31547-3_98"
+            }
+          ]
         },
         {
           "label": {
