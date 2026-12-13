@@ -44,7 +44,8 @@
         },
         "url": "https://aclanthology.org/2026.emnlp-main.1378/"
       },
-      "bibtex": "@inproceedings{furuhashi-etal-2026-well,\n    title = \"How Well Can {LLM}s Simulate Real Learner Evaluations of Educational Feedback?\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1378/\",\n    doi = \"10.18653/2026.emnlp-main.1378\",\n    pages = \"31473--31493\",\n    ISBN = \"979-8-89176-459-0\"\n}"
+      "bibtex": "@inproceedings{furuhashi-etal-2026-well,\n    title = \"How Well Can {LLM}s Simulate Real Learner Evaluations of Educational Feedback?\",\n    author = \"Furuhashi, Momoka  and\n      Nakayama, Kouta  and\n      Kodama, Takashi  and\n      Sugawara, Saku  and\n      Takami, Kyosuke\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1378/\",\n    doi = \"10.18653/2026.emnlp-main.1378\",\n    pages = \"31473--31493\",\n    ISBN = \"979-8-89176-459-0\"\n}",
+      "projectPage": "llm-learner-simulation"
     },
     {
       "id": "lak2027",
@@ -93,9 +94,27 @@
         "collective"
       ],
       "links": {
-        "doi": "10.1007/978-3-032-29760-0_42"
+        "doi": "10.1007/978-3-032-29760-0_42",
+        "paper": "https://osf.io/preprints/socarxiv/yfxb4_v1",
+        "code": "https://github.com/KyosukeTakami/llm-sna-sim"
       },
-      "bibtex": "@inproceedings{takami2026rulebased,\n  title     = {From Rule-Based to {LLM}-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks},\n  author    = {Takami, Kyosuke and Haruno, Masahiko},\n  booktitle = {Artificial Intelligence in Education},\n  series    = {Lecture Notes in Computer Science},\n  publisher = {Springer Nature Switzerland},\n  pages     = {380--388},\n  year      = {2026},\n  isbn      = {978-3-032-29760-0},\n  doi       = {10.1007/978-3-032-29760-0_42}\n}"
+      "bibtex": "@inproceedings{takami2026rulebased,\n  title     = {From Rule-Based to {LLM}-Based Agents: A Calibrated Simulation Framework for Classroom Social Networks},\n  author    = {Takami, Kyosuke and Haruno, Masahiko},\n  booktitle = {Artificial Intelligence in Education},\n  series    = {Lecture Notes in Computer Science},\n  publisher = {Springer Nature Switzerland},\n  pages     = {380--388},\n  year      = {2026},\n  isbn      = {978-3-032-29760-0},\n  doi       = {10.1007/978-3-032-29760-0_42}\n}",
+      "contribution": {
+        "en": "Proposes a controlled framework that compares calibrated rule-based agents and LLM-based agents under identical conditions: a rule-based model is calibrated to observed high school classroom network properties, then its decision mechanism is replaced with an LLM-based agent without parameter tuning.",
+        "ja": "較正済みのルールベース・エージェントとLLMエージェントを同一条件で比較する枠組みを提案。高校の教室で観測されたネットワークの性質に合わせてルールベースのモデルを較正し、その意思決定の仕組みをパラメータ調整なしでLLMエージェントに置き換えて比較。"
+      },
+      "keyFinding": {
+        "en": "LLM-based agents reproduce coarse-grained patterns such as edge density and overall connectivity, but fail to consistently recover higher-order structure such as modularity and community organization.",
+        "ja": "LLMエージェントはエッジ密度や全体の連結性といった大まかなパターンは再現できるが、モジュラリティやコミュニティ構成といった高次の構造は一貫しては再現できない。"
+      },
+      "evidence": {
+        "source": {
+          "en": "Preprint abstract (SocArXiv, CC BY 4.0)",
+          "ja": "プレプリントのアブストラクト（SocArXiv, CC BY 4.0）"
+        },
+        "url": "https://osf.io/preprints/socarxiv/yfxb4_v1"
+      },
+      "projectPage": "classroom-network-simulation"
     },
     {
       "id": "ieeeaccess2026",

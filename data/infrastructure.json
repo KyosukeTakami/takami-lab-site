@@ -1,7 +1,7 @@
 {
   "_comment": "Research infrastructure (manually maintained). status: 'operational' | 'planned'. Only switch a block to 'operational' after delivery, installation and verification. NEVER put internal hostnames, IP addresses, credentials or connection details here. photo: optional real photo of the lab equipment (metadata stripped). summary: short key points shown on the home page; details are on join.html.",
   "computing": {
-    "status": "planned",
+    "status": "operational",
     "title": {
       "en": "AI Computing Infrastructure",
       "ja": "AI計算基盤"
@@ -24,6 +24,42 @@
     "summary": {
       "en": "AI computing: NVIDIA RTX PRO 6000 Blackwell × 4 (96 GB GPU memory each)",
       "ja": "AI計算基盤：NVIDIA RTX PRO 6000 Blackwell × 4（GPUメモリ 各96 GB）"
+    },
+    "highlights": [
+      {
+        "value": "4",
+        "unit": "GPUs",
+        "label": {
+          "en": "NVIDIA RTX PRO 6000 Blackwell",
+          "ja": "NVIDIA RTX PRO 6000 Blackwell"
+        }
+      },
+      {
+        "value": "384",
+        "unit": "GB",
+        "label": {
+          "en": "Total GPU memory (96 GB × 4)",
+          "ja": "GPUメモリ合計（96 GB × 4）"
+        }
+      },
+      {
+        "value": "Foundation Models",
+        "label": {
+          "en": "Training and evaluating LLMs and VLMs",
+          "ja": "LLM・VLMの学習と評価"
+        }
+      },
+      {
+        "value": "Multi-Agent Simulation",
+        "label": {
+          "en": "Simulating people and societies",
+          "ja": "人間・社会のシミュレーション"
+        }
+      }
+    ],
+    "note": {
+      "en": "384 GB is the total across four GPUs, not a single unified memory space.",
+      "ja": "384 GBは4基の合計で、単一の統合メモリ空間ではありません。"
     },
     "specs": {
       "en": [

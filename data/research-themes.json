@@ -38,10 +38,10 @@
       "representative": [
         {
           "label": {
-            "en": "EMNLP 2026 Main Conference",
-            "ja": "EMNLP 2026 Main Conference"
+            "en": "LLM-based learner simulation (EMNLP 2026)",
+            "ja": "LLMによる学習者シミュレーション（EMNLP 2026）"
           },
-          "ref": "pub:emnlp2026"
+          "ref": "page:llm-learner-simulation"
         },
         {
           "label": {
@@ -52,8 +52,8 @@
         },
         {
           "label": {
-            "en": "Human-Grounded Multimodal Benchmark (preprint)",
-            "ja": "Human-Grounded Multimodal Benchmark（プレプリント）"
+            "en": "Gakucho Benchmark (preprint)",
+            "ja": "Gakucho Benchmark（プレプリント）"
           },
           "ref": "page:human-grounded-multimodal-benchmark"
         },
@@ -113,7 +113,7 @@
             "en": "Classroom social network simulation (AIED 2026)",
             "ja": "教室の社会ネットワークシミュレーション（AIED 2026）"
           },
-          "ref": "pub:aied2026"
+          "ref": "page:classroom-network-simulation"
         },
         {
           "label": {

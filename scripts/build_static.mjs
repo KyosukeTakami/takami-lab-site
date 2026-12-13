@@ -21,7 +21,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   createContext, pick, newsHtml, themesHtml, selectedPubsHtml, scholarlyArticles, featuredProjectsHtml,
-  allProjectsHtml, resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, infrastructureSummaryHtml, awardsHtml, serviceHtml,
+  allProjectsHtml, resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, infrastructureFeatureHtml, awardsHtml, serviceHtml,
   pubListHtml, talksHtml, yearOptionsHtml, projectMainHtml, themeLabelMap,
 } from "../assets/render.js";
 import { multiscaleFigureHtml, conceptFigureHtml } from "../assets/figure.js";
@@ -238,7 +238,7 @@ for (const [lang, file] of [["en", "index.html"], ["ja", "ja.html"]]) {
     members,
     awards: awardsHtml(d.awards),
     service: serviceHtml(content["academic-service"], ctx),
-    "infrastructure-summary": infrastructureSummaryHtml(content.infrastructure, ctx),
+    "infrastructure-feature": infrastructureFeatureHtml(content.infrastructure, ctx),
     "jsonld-articles": `<script type="application/ld+json">${jsonLd({ "@context": "https://schema.org", "@graph": scholarlyArticles(sp.items, ctx) })}</script>`,
   };
   for (const [name, frag] of Object.entries(parts)) html = inject(html, name, frag, file);

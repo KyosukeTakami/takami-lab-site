@@ -2,10 +2,13 @@
   "slug": "human-grounded-multimodal-benchmark",
   "status": "published",
   "title": {
-    "en": "Human-Grounded Multimodal Benchmark from Japan's National Assessment of Academic Ability",
-    "ja": "全国学力・学習状況調査の公開問題と全国約90万人分の集計解答分布を用いたマルチモーダル・ベンチマーク"
+    "en": "Gakucho Benchmark: A Human-Grounded Multimodal Benchmark from Japan’s National Assessment of Academic Ability",
+    "ja": "Gakucho Benchmark：全国学力・学習状況調査の公開問題と全国約90万人分の集計解答分布を用いたマルチモーダル・ベンチマーク"
   },
-  "shortTitle": { "en": "Human-Grounded Multimodal Benchmark", "ja": "Human-Grounded Multimodal Benchmark" },
+  "shortTitle": {
+    "en": "Gakucho Benchmark",
+    "ja": "Gakucho Benchmark"
+  },
   "tagline": {
     "en": "Evaluating multimodal LLMs on authentic school examinations, with nationwide student response distributions (N ≈ 900,000).",
     "ja": "実際の学力調査問題と全国約90万人分の解答分布を用いて、マルチモーダルLLMを人間と比較評価する。"
@@ -14,7 +17,10 @@
     "en": "A multimodal benchmark built from officially released middle-school items of Japan's National Assessment of Academic Ability, with nationwide aggregated student response distributions for direct human–model comparison.",
     "ja": "全国学力・学習状況調査の中学校公開問題から構築したマルチモーダル・ベンチマーク。全国の生徒の集計解答分布により、人間とモデルの成績を直接比較できます。"
   },
-  "themes": ["individual", "societal"],
+  "themes": [
+    "individual",
+    "societal"
+  ],
   "mainPaper": "hgmb2026",
   "overview": {
     "en": [
@@ -47,10 +53,32 @@
     }
   ],
   "evidence": {
-    "source": { "en": "Paper abstract (arXiv:2605.11663)", "ja": "論文アブストラクト（arXiv:2605.11663）" },
+    "source": {
+      "en": "Paper abstract (arXiv:2605.11663)",
+      "ja": "論文アブストラクト（arXiv:2605.11663）"
+    },
     "url": "https://arxiv.org/abs/2605.11663"
   },
-  "figures": [],
+  "figures": [
+    {
+      "src": "assets/figures/hgmb2026-fig2.png",
+      "width": 712,
+      "height": 1300,
+      "teaser": true,
+      "alt": {
+        "en": "Pipeline for constructing the benchmark: official exam materials (PDF exam booklets and national assessment reports) → manual transcription to Markdown with LaTeX for mathematics → image extraction → schema-based conversion to JSON/JSONL → response metadata (answer distributions, example answers, scoring conditions) → an evaluation-ready multimodal benchmark.",
+        "ja": "ベンチマーク構築のパイプライン。公式の試験資料（問題冊子PDF・調査報告書）→ Markdownへの手作業での書き起こし（数式はLaTeX）→ 図の抽出 → スキーマに基づくJSON/JSONLへの変換 → 解答メタデータ（解答分布・正答／誤答例・採点条件）→ 評価に使えるマルチモーダル・ベンチマーク。"
+      },
+      "caption": {
+        "en": "Figure 2. Pipeline for constructing the benchmark from official exam PDFs and assessment reports.",
+        "ja": "図2. 公式の問題冊子PDFと調査報告書からベンチマークを構築するパイプライン（論文の図）"
+      },
+      "credit": {
+        "en": "From Takami et al. (2026), arXiv:2605.11663, CC BY 4.0",
+        "ja": "Takami et al. (2026), arXiv:2605.11663 より（CC BY 4.0）"
+      }
+    }
+  ],
   "dataset": {
     "name": "gakucho-benchmark (GitHub)",
     "url": "https://github.com/KyosukeTakami/gakucho-benchmark",
@@ -62,18 +90,52 @@
       "en": "Text and images (figures, diagrams, mathematical expressions, vertical Japanese text); aggregated human performance statistics",
       "ja": "テキストと画像（図・ダイアグラム・数式・縦書きの日本語）、および集計された人間の成績統計"
     },
-    "format": { "en": "JSON Lines (one question item per line)", "ja": "JSON Lines（1行に1問）" },
-    "size": { "en": "", "ja": "" },
-    "access": { "en": "Public GitHub repository", "ja": "GitHubで公開" }
+    "format": {
+      "en": "JSON Lines (one question item per line)",
+      "ja": "JSON Lines（1行に1問）"
+    },
+    "size": {
+      "en": "",
+      "ja": ""
+    },
+    "access": {
+      "en": "Public GitHub repository",
+      "ja": "GitHubで公開"
+    }
   },
   "code": [
-    { "label": "Conversion & grading scripts (GitHub)", "url": "https://github.com/KyosukeTakami/gakucho-benchmark" }
+    {
+      "label": "Conversion & grading scripts (GitHub)",
+      "url": "https://github.com/KyosukeTakami/gakucho-benchmark"
+    }
   ],
   "license": {
-    "paper": { "name": { "en": "CC BY 4.0 (arXiv preprint)", "ja": "CC BY 4.0（arXivプレプリント）" }, "url": "https://creativecommons.org/licenses/by/4.0/" },
-    "dataset": { "name": { "en": "", "ja": "" }, "url": "" },
-    "code": { "name": { "en": "", "ja": "" }, "url": "" }
+    "paper": {
+      "name": {
+        "en": "CC BY 4.0 (arXiv preprint)",
+        "ja": "CC BY 4.0（arXivプレプリント）"
+      },
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "dataset": {
+      "name": {
+        "en": "",
+        "ja": ""
+      },
+      "url": ""
+    },
+    "code": {
+      "name": {
+        "en": "",
+        "ja": ""
+      },
+      "url": ""
+    }
   },
-  "related": ["selected:lak2027", "rm:50175565"],
+  "related": [
+    "selected:lak2027",
+    "rm:50175565",
+    "selected:emnlp2026"
+  ],
   "_todo": "The GitHub repository has no LICENSE file: add one and fill license.dataset / license.code. Dataset size (number of items) is left empty until confirmed. Add real paper figures under assets/figures/ if desired."
 }

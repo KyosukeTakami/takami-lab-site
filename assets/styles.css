@@ -123,16 +123,33 @@ p{margin:0 0 12px}
 .hero h1:lang(ja){font-size:clamp(30px,4.4vw,50px);line-height:1.25;letter-spacing:.01em;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
 .hero .subtitle:lang(ja){font-style:normal;font-weight:600}
 .hero .subtitle-en{font-size:.72em;font-weight:500;font-style:normal;letter-spacing:.02em;margin-left:.4em;white-space:nowrap}
-.hero-body .lead{font-size:18px;line-height:1.75;margin:0 0 14px}
-.hero-points{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
-.hero-points li{display:grid;grid-template-columns:9.5em 1fr;gap:10px;align-items:baseline;padding:8px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--border);font-size:15px}
-.hero-points strong{color:var(--accent)}
-.hero-points span{color:var(--text)}
-.hero-points:lang(en) li{grid-template-columns:11em 1fr}
-@media (max-width: 520px){
-  .hero-points li,.hero-points:lang(en) li{grid-template-columns:1fr;gap:2px}
-  .hero .subtitle-en{display:block;margin:4px 0 0}
-}
+.hero-body .lead{font-size:18px;line-height:1.75;margin:0 0 18px}
+@media (max-width: 520px){ .hero .subtitle-en{display:block;margin:4px 0 0} }
+
+/* Why Takami Lab? — three strengths with concrete evidence */
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.why-card{background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:var(--radius);padding:20px}
+.why-num{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.why-card h3{margin:4px 0 2px;font-size:20px}
+.why-lead{margin:0 0 10px;font-weight:600;color:var(--text)}
+.why-card p{font-size:15px}
+.why-evidence{margin:12px 0 0;padding:12px 0 0 18px;border-top:1px dashed var(--border);font-size:14px;color:var(--muted)}
+.why-evidence li{margin:4px 0}
+@media (max-width: 860px){ .why-grid{grid-template-columns:1fr} }
+
+/* Standalone infrastructure section: photo + stat tiles */
+.infra-feature-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.infra-feature-grid .infra-photo{margin:0}
+.stat-tiles{list-style:none;margin:12px 0 10px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat-tile{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.stat-value{font-size:clamp(20px,2.4vw,30px);font-weight:750;line-height:1.15;color:var(--text);letter-spacing:-.01em}
+.stat-value.is-number{font-size:clamp(28px,3.4vw,40px)}
+.stat-value.is-text{font-size:clamp(16px,1.6vw,19px);font-weight:700}
+.stat-value small{font-size:.55em;font-weight:650;color:var(--accent);letter-spacing:.02em}
+.stat-label{font-size:13px;color:var(--muted);line-height:1.5}
+.infra-edu-title{font-size:16px;margin:16px 0 4px}
+@media (max-width: 860px){ .infra-feature-grid{grid-template-columns:1fr} }
+@media (max-width: 420px){ .stat-tiles{grid-template-columns:1fr} }
 
 /* Hero layout: text + concept figure (figure.js conceptFigureHtml) */
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,430px);gap:44px;align-items:start;margin-top:26px}
@@ -460,6 +477,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .pub-figure figcaption,.project-figure figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .project-figure{margin:0}
 .project-figure img{border-radius:8px;border:1px solid var(--border);background:#fff;width:100%}
+/* Teaser figure under the project title; tall (portrait) figures are capped in height */
+.project-teaser{margin:8px 0 28px;text-align:center}
+.project-teaser img{width:auto;max-width:100%;max-height:640px;height:auto;margin:0 auto;display:block;padding:12px}
+.project-teaser figcaption{text-align:center}
 
 /* ---------- Project pages ---------- */
 .breadcrumb{font-size:13px;color:var(--muted);padding-top:20px}

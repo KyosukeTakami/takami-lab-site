@@ -4,11 +4,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Human-Grounded Multimodal Benchmark | Takami Lab</title>
+  <title>Gakucho Benchmark | Takami Lab</title>
   <meta name="description" content="A multimodal benchmark built from officially released middle-school items of Japan's National Assessment of Academic Ability, with nationwide aggregated student response distributions for direct human–model comparison." />
   <meta name="theme-color" content="#0a1120" />
   <meta property="og:site_name" content="Takami Lab" />
-  <meta property="og:title" content="Human-Grounded Multimodal Benchmark | Takami Lab" />
+  <meta property="og:title" content="Gakucho Benchmark | Takami Lab" />
   <meta property="og:description" content="A multimodal benchmark built from officially released middle-school items of Japan's National Assessment of Academic Ability, with nationwide aggregated student response distributions for direct human–model comparison." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html" />
@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark-ja.html" />
   <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html" />
-  <link rel="stylesheet" href="../assets/styles.css?v=20261213a" />
+  <link rel="stylesheet" href="../assets/styles.css?v=20261213b" />
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -33,7 +33,7 @@
       "@type": "WebPage",
       "@id": "https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html#page",
       "url": "https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html",
-      "name": "Human-Grounded Multimodal Benchmark from Japan's National Assessment of Academic Ability",
+      "name": "Gakucho Benchmark: A Human-Grounded Multimodal Benchmark from Japan’s National Assessment of Academic Ability",
       "inLanguage": "en",
       "description": "A multimodal benchmark built from officially released middle-school items of Japan's National Assessment of Academic Ability, with nationwide aggregated student response distributions for direct human–model comparison.",
       "isPartOf": {
@@ -60,7 +60,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Human-Grounded Multimodal Benchmark"
+          "name": "Gakucho Benchmark"
         }
       ]
     },
@@ -100,7 +100,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "Human-Grounded Multimodal Benchmark",
+      "name": "Gakucho Benchmark",
       "alternateName": "gakucho-benchmark (GitHub)",
       "description": "Curriculum-grounded multimodal benchmark built from officially released Grade 9 items, preserving figures, mathematical expressions, and vertical Japanese text for vision-language evaluation.",
       "url": "https://kyosuketakami.github.io/takami-lab-site/projects/human-grounded-multimodal-benchmark.html",
@@ -173,14 +173,15 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a class="link" href="../index.html">Home</a> ›
       <a class="link" href="../index.html#research">Research</a> ›
-      <span aria-current="page">Human-Grounded Multimodal Benchmark</span>
+      <span aria-current="page">Gakucho Benchmark</span>
     </nav>
     <header class="page-hero project-hero">
       <div class="eyebrow">Research project</div>
-      <h1>Human-Grounded Multimodal Benchmark from Japan&#039;s National Assessment of Academic Ability</h1>
+      <h1>Gakucho Benchmark: A Human-Grounded Multimodal Benchmark from Japan’s National Assessment of Academic Ability</h1>
       <p class="subtitle">Evaluating multimodal LLMs on authentic school examinations, with nationwide student response distributions (N ≈ 900,000).</p>
       <div class="chips"><a class="chip chip-individual" href="../index.html#theme-individual">Individual Intelligence</a><a class="chip chip-societal" href="../index.html#theme-societal">Societal-Scale Learning Systems</a></div>
     </header>
+    <figure class="project-figure project-teaser"><img src="../assets/figures/hgmb2026-fig2.png" alt="Pipeline for constructing the benchmark: official exam materials (PDF exam booklets and national assessment reports) → manual transcription to Markdown with LaTeX for mathematics → image extraction → schema-based conversion to JSON/JSONL → response metadata (answer distributions, example answers, scoring conditions) → an evaluation-ready multimodal benchmark." loading="eager" fetchpriority="high" decoding="async" width="712" height="1300" /><figcaption>Figure 2. Pipeline for constructing the benchmark from official exam PDFs and assessment reports. <span class="muted">From Takami et al. (2026), arXiv:2605.11663, CC BY 4.0</span></figcaption></figure>
     
     <section class="project-section" aria-labelledby="pp-paper">
       <h2 id="pp-paper">Paper</h2>
@@ -236,7 +237,8 @@
     <section class="project-section" aria-labelledby="pp-related">
       <h2 id="pp-related">Related publications</h2>
       <ul class="related-list"><li><a class="link" href="../index.html#pub-lak2027">Same Score, Different Needs: Response-Type-Based Learner Profiling at Scale Using Japan’s National Assessment of Academic Ability</a>
-      <span class="muted">— LAK 2027, Full Paper</span> <span class="badge badge-accepted">Accepted · Forthcoming</span></li><li><a class="link" href="https://doi.org/10.5281/zenodo.15870238" target="_blank" rel="noreferrer">Evaluating Local LLMs on Japanese National University Entrance Examination Dataset in Comparison with Student Performance</a> <span class="muted">— Proceedings of the 18th International Conference on Educational Data Mining , Palermo, Italy, 2025</span></li></ul>
+      <span class="muted">— LAK 2027, Full Paper</span> <span class="badge badge-accepted">Accepted · Forthcoming</span></li><li><a class="link" href="https://doi.org/10.5281/zenodo.15870238" target="_blank" rel="noreferrer">Evaluating Local LLMs on Japanese National University Entrance Examination Dataset in Comparison with Student Performance</a> <span class="muted">— Proceedings of the 18th International Conference on Educational Data Mining , Palermo, Italy, 2025</span></li><li><a class="link" href="../index.html#pub-emnlp2026">How Well Can LLMs Simulate Real Learner Evaluations of Educational Feedback?</a>
+      <span class="muted">— EMNLP 2026, Main Conference</span> <span class="badge badge-published">Peer-reviewed</span></li></ul>
     </section>
     <p class="project-contact muted">Questions, data access, or collaboration: <a class="link" href="../index.html#contact">Contact Takami Lab</a></p>
   </main>
@@ -253,6 +255,6 @@
       <div class="muted">© <span id="yearNow">2026</span> Takami Lab · Human–AI Learning Systems · Osaka Kyoiku University</div>
     </div>
   </footer>
-  <script type="module" src="../assets/app.js?v=20261213a"></script>
+  <script type="module" src="../assets/app.js?v=20261213b"></script>
 </body>
 </html>
