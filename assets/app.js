@@ -1,10 +1,10 @@
-import { loadConfig, loadCachedData, fetchLiveData, normalizeItems, loadContent } from "./researchmap.js?v=20261210d";
-import { renderMultiscaleFigure } from "./figure.js?v=20261210d";
+import { loadConfig, loadCachedData, fetchLiveData, normalizeItems, loadContent } from "./researchmap.js?v=20261213a";
+import { renderMultiscaleFigure } from "./figure.js?v=20261213a";
 import {
   createContext, newsHtml, themesHtml, selectedPubsHtml, featuredProjectsHtml, allProjectsHtml,
   resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, awardsHtml, serviceHtml,
   filterPubs, pubListHtml, talksHtml, yearOptionsHtml,
-} from "./render.js?v=20261210d";
+} from "./render.js?v=20261213a";
 
 // The HTML already contains pre-rendered content (scripts/build_static.mjs), so the
 // page is fully readable without JavaScript. This script re-renders from the latest
@@ -66,6 +66,17 @@ function handleLegacyAnchors() {
   }
 }
 
+// Open a collapsed <details> when the URL hash points at it (or into it), e.g. #framework
+function openDetailsForHash() {
+  const id = decodeURIComponent(location.hash || "").slice(1);
+  const el = id && document.getElementById(id);
+  const d = el?.closest?.("details");
+  if (d && !d.open) {
+    d.open = true;
+    el.scrollIntoView();
+  }
+}
+
 // BibTeX copy buttons (delegated, so it also works after re-rendering)
 function initCopyButtons() {
   const reveal = () => document.querySelectorAll(".copy-btn[hidden]").forEach((b) => { b.hidden = false; });
@@ -98,7 +109,8 @@ async function boot() {
   initTheme();
   initNav();
   handleLegacyAnchors();
-  window.addEventListener("hashchange", handleLegacyAnchors);
+  openDetailsForHash();
+  window.addEventListener("hashchange", () => { handleLegacyAnchors(); openDetailsForHash(); });
   const revealCopy = initCopyButtons();
   $("toggleTheme")?.addEventListener("click", () => {
     setTheme(document.documentElement.classList.contains("light") ? "dark" : "light");

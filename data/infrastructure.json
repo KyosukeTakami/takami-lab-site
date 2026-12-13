@@ -1,8 +1,30 @@
 {
-  "_comment": "Research infrastructure (manually maintained). status: 'operational' | 'planned'. Only switch a block to 'operational' after delivery, installation and verification. NEVER put internal hostnames, IP addresses, credentials or connection details here.",
+  "_comment": "Research infrastructure (manually maintained). status: 'operational' | 'planned'. Only switch a block to 'operational' after delivery, installation and verification. NEVER put internal hostnames, IP addresses, credentials or connection details here. photo: optional real photo of the lab equipment (metadata stripped). summary: short key points shown on the home page; details are on join.html.",
   "computing": {
     "status": "planned",
-    "title": { "en": "AI Computing Infrastructure", "ja": "AI計算基盤" },
+    "title": {
+      "en": "AI Computing Infrastructure",
+      "ja": "AI計算基盤"
+    },
+    "photo": {
+      "src": "assets/images/server-rack-1200.jpg",
+      "srcSmall": "assets/images/server-rack-800.jpg",
+      "srcSmallWidth": 800,
+      "width": 1200,
+      "height": 700,
+      "alt": {
+        "en": "The lab’s server rack: a storage unit (NAS) at the top, a rack-mounted server in the middle, and an uninterruptible power supply (UPS) at the bottom.",
+        "ja": "研究室のサーバーラック。上段にストレージ（NAS）、中段にラックマウント型サーバー、下段に無停電電源装置（UPS）が収められている。"
+      },
+      "caption": {
+        "en": "The lab’s server rack",
+        "ja": "研究室のサーバーラック"
+      }
+    },
+    "summary": {
+      "en": "AI computing: NVIDIA RTX PRO 6000 Blackwell × 4 (96 GB GPU memory each)",
+      "ja": "AI計算基盤：NVIDIA RTX PRO 6000 Blackwell × 4（GPUメモリ 各96 GB）"
+    },
     "specs": {
       "en": [
         "NVIDIA RTX PRO 6000 Blackwell × 4",
@@ -31,7 +53,10 @@
     }
   },
   "educational": {
-    "title": { "en": "Educational Research Infrastructure", "ja": "教育研究基盤" },
+    "title": {
+      "en": "Educational Research Infrastructure",
+      "ja": "教育研究基盤"
+    },
     "items": {
       "en": [
         "Real-world school-based research environments",
@@ -53,6 +78,16 @@
     "governance": {
       "en": "Educational data that may contain personal information are used only within the scope of ethics review approval, data-use agreements, and defined research purposes, with access limited to authorized personnel. Collaborators and students do not have unrestricted access to individual-level data.",
       "ja": "個人情報を含みうる教育データは、倫理審査の承認、データ利用契約、研究目的の範囲内でのみ利用し、アクセスは権限を付与された者に限定しています。共同研究者や学生が個票データに自由にアクセスできるものではありません。"
+    },
+    "summary": {
+      "en": [
+        "Research partnerships with schools and municipalities, including teacher education and training contexts",
+        "Educational data are used only within ethics approval and data-use agreements"
+      ],
+      "ja": [
+        "学校・自治体と連携した研究環境（教員養成・教員研修の場を含む）",
+        "教育データは倫理審査・データ利用契約の範囲内でのみ利用"
+      ]
     }
   }
 }

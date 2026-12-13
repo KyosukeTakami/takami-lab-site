@@ -21,7 +21,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   createContext, pick, newsHtml, themesHtml, selectedPubsHtml, scholarlyArticles, featuredProjectsHtml,
-  allProjectsHtml, resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, awardsHtml, serviceHtml,
+  allProjectsHtml, resourcesHtml, piHtml, memberGroupsHtml, infrastructureHtml, infrastructureSummaryHtml, awardsHtml, serviceHtml,
   pubListHtml, talksHtml, yearOptionsHtml, projectMainHtml, themeLabelMap,
 } from "../assets/render.js";
 import { multiscaleFigureHtml, conceptFigureHtml } from "../assets/figure.js";
@@ -120,6 +120,11 @@ for (const n of content.news.items || []) {
 
 const st = content.infrastructure?.computing?.status;
 if (st && !["planned", "operational"].includes(st)) err(`infrastructure.computing.status must be 'planned' or 'operational' (got '${st}')`);
+const infraPhoto = content.infrastructure?.computing?.photo;
+if (infraPhoto) {
+  for (const k of ["src", "srcSmall"]) if (infraPhoto[k] && !localExists(infraPhoto[k])) err(`infrastructure.computing.photo.${k} not found: ${infraPhoto[k]}`);
+  if (!infraPhoto.alt?.en || !infraPhoto.alt?.ja) err("infrastructure.computing.photo needs alt text (alt.en and alt.ja)");
+}
 
 for (const c of content.people?.pi?.concurrent || []) {
   if (!c.en || !c.ja) err("people.pi.concurrent: each entry needs en and ja");
@@ -233,7 +238,7 @@ for (const [lang, file] of [["en", "index.html"], ["ja", "ja.html"]]) {
     members,
     awards: awardsHtml(d.awards),
     service: serviceHtml(content["academic-service"], ctx),
-    infrastructure: infrastructureHtml(content.infrastructure, ctx),
+    "infrastructure-summary": infrastructureSummaryHtml(content.infrastructure, ctx),
     "jsonld-articles": `<script type="application/ld+json">${jsonLd({ "@context": "https://schema.org", "@graph": scholarlyArticles(sp.items, ctx) })}</script>`,
   };
   for (const [name, frag] of Object.entries(parts)) html = inject(html, name, frag, file);
@@ -262,8 +267,12 @@ for (const [lang, file] of [["en", "publications.html"], ["ja", "publications-ja
   writeIfChanged(file, applyVersion(html));
 }
 
-// join.html only needs the asset version
-writeIfChanged("join.html", applyVersion(fs.readFileSync(rel("join.html"), "utf8")));
+// join.html (Japanese guide): full research-environment details + asset version
+{
+  const ctx = createContext({ lang: "ja", root: "", onHome: false, nameVariants });
+  const html = inject(fs.readFileSync(rel("join.html"), "utf8"), "infrastructure", infrastructureHtml(content.infrastructure, ctx), "join.html");
+  writeIfChanged("join.html", applyVersion(html));
+}
 
 // ---------------------------------------------------------------------------
 // Project pages
@@ -277,6 +286,7 @@ const CHROME = {
     T_SELECTED: "Selected Publications", T_ALLPUBS: "All Publications",
     T_FOOTER: "Takami Lab · Human–AI Learning Systems · Osaka Kyoiku University",
     HOME: "index.html", PUBS: "publications.html", OG_LOCALE: "en_US", SUFFIX: "Takami Lab",
+    OG_IMAGE_ALT: "Takami Lab — Human–AI Learning Systems, Osaka Kyoiku University",
   },
   ja: {
     T_SKIP: "本文へスキップ", T_BRAND_LABEL: "高見研究室 トップ", T_BRAND: "高見研究室 <span class=\"muted note\">Takami Lab</span>", T_NAV_LABEL: "メインナビゲーション",
@@ -286,6 +296,7 @@ const CHROME = {
     T_SELECTED: "代表論文", T_ALLPUBS: "全業績",
     T_FOOTER: "高見研究室（Takami Lab）· 大阪教育大学",
     HOME: "ja.html", PUBS: "publications-ja.html", OG_LOCALE: "ja_JP", SUFFIX: "高見研究室",
+    OG_IMAGE_ALT: "高見研究室（Takami Lab）｜学校とともに、AI時代の学びを探究する｜大阪教育大学",
   },
 };
 const escAttr = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
