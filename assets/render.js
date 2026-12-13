@@ -254,6 +254,10 @@ export function themesHtml(data, ctx) {
     const reps = (t.representative || []).map((r) => {
       const href = refHref(r.ref, ctx);
       const label = esc(pick(r.label, ctx.lang));
+      // Several papers under one item, e.g. "Social neuroscience of aggression: SCAN · eNeuro · Handbook"
+      const papers = (r.papers || []).filter((p) => p.url).map((p) =>
+        `<a class="link" href="${esc(p.url)}" target="_blank" rel="noreferrer"${p.title ? ` title="${esc(p.title)}"` : ""}>${esc(p.label)}</a>`);
+      if (papers.length) return `<li>${label}${ctx.lang === "ja" ? "：" : ": "}<span class="rep-papers">${papers.join(" · ")}</span></li>`;
       return href ? `<li><a class="link" href="${esc(href)}">${label}</a></li>` : `<li>${label}</li>`;
     }).join("");
     return `
