@@ -27,9 +27,9 @@
   <link rel="alternate" hreflang="en" href="https://kyosuketakami.github.io/takami-lab-site/" />
   <link rel="alternate" hreflang="ja" href="https://kyosuketakami.github.io/takami-lab-site/ja.html" />
   <link rel="alternate" hreflang="x-default" href="https://kyosuketakami.github.io/takami-lab-site/" />
-  <link rel="stylesheet" href="assets/styles.css?v=20261213d" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261214a" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="modulepreload" href="assets/app.js?v=20261213d" />
+  <link rel="modulepreload" href="assets/app.js?v=20261214a" />
 
   <script type="application/ld+json">
   {
@@ -623,7 +623,7 @@
         <div>
           <div class="eyebrow">AI Computing &amp; Research Infrastructure</div>
           <h2 id="infraTitle">AI Computing &amp; Research Infrastructure</h2>
-          <p>Our lab’s GPU server is used to train and evaluate LLMs and VLMs and to simulate people and societies.</p>
+          <p>Our lab’s GPU server, DGX Spark systems, and other GPU machines are used to train and evaluate LLMs and VLMs and to simulate people and societies.</p>
         </div>
       </div>
       <div id="infraFeature"><!-- static:infrastructure-feature -->
@@ -634,11 +634,19 @@
         <ul class="stat-tiles">
         <li class="stat-tile">
           <span class="stat-value is-number">4 <small>GPUs</small></span>
-          <span class="stat-label">NVIDIA RTX PRO 6000 Blackwell</span>
+          <span class="stat-label">NVIDIA RTX PRO 6000 Blackwell (GPU server)</span>
         </li>
         <li class="stat-tile">
           <span class="stat-value is-number">384 <small>GB</small></span>
-          <span class="stat-label">Total GPU memory (96 GB × 4)</span>
+          <span class="stat-label">Total GPU memory of the GPU server (96 GB × 4)</span>
+        </li>
+        <li class="stat-tile">
+          <span class="stat-value is-number">2 <small>DGX Spark</small></span>
+          <span class="stat-label">NVIDIA DGX Spark personal AI computers</span>
+        </li>
+        <li class="stat-tile">
+          <span class="stat-value is-text">RTX 4090</span>
+          <span class="stat-label">NVIDIA GeForce RTX 4090 and other GPU machines</span>
         </li>
         <li class="stat-tile">
           <span class="stat-value is-text">Foundation Models</span>
@@ -648,7 +656,7 @@
           <span class="stat-value is-text">Multi-Agent Simulation</span>
           <span class="stat-label">Simulating people and societies</span>
         </li></ul>
-        <p class="small muted">384 GB is the total across four GPUs, not a single unified memory space.</p>
+        <p class="small muted">384 GB is the total across the four GPUs of the GPU server, not a single unified memory space.</p>
         <h3 class="infra-edu-title">Educational Research Infrastructure</h3><ul class="bullets"><li>Research partnerships with schools and municipalities, including teacher education and training contexts</li><li>Educational data are used only within ethics approval and data-use agreements</li></ul>
       </div>
     </div><!-- /static:infrastructure-feature --></div>
@@ -1136,6 +1144,6 @@
     </div>
   </footer>
 
-  <script type="module" src="assets/app.js?v=20261213d"></script>
+  <script type="module" src="assets/app.js?v=20261214a"></script>
 </body>
 </html>
