@@ -110,7 +110,7 @@ p{margin:0 0 12px}
 /* ---------- Hero ---------- */
 .hero{padding:56px 0 36px;border-bottom:1px solid var(--border)}
 .hero .eyebrow{margin-bottom:14px}
-.hero h1{margin:0;font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:750}
+.hero h1{margin:0;font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:750;text-wrap:balance}
 .hero .subtitle{margin:10px 0 0;font-size:clamp(17px,2.2vw,22px);font-style:italic;color:var(--muted)}
 .hero .subtitle-ja{margin:6px 0 0;font-size:15px;color:var(--muted)}
 .hero-body{max-width:780px;margin-top:26px}
