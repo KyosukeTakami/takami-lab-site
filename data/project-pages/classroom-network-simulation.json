@@ -1,0 +1,134 @@
+{
+  "slug": "classroom-network-simulation",
+  "status": "published",
+  "title": {
+    "en": "LLM-SNA-Sim: From Rule-Based to LLM-Based Agents — A Calibrated Simulation Framework for Classroom Social Networks",
+    "ja": "LLM-SNA-Sim：ルールベースからLLMベースのエージェントへ — 教室の社会ネットワークを再現する較正型シミュレーション"
+  },
+  "shortTitle": {
+    "en": "Classroom Social Network Simulation",
+    "ja": "教室の社会ネットワークシミュレーション"
+  },
+  "tagline": {
+    "en": "Can LLM-based agents reproduce how classroom social networks form? A controlled comparison with calibrated rule-based agents.",
+    "ja": "LLMエージェントは、教室の社会ネットワークが形成される過程を再現できるのか。較正済みのルールベース・エージェントと同じ条件で比較しました。"
+  },
+  "description": {
+    "en": "AIED 2026 study and open-source framework (LLM-SNA-Sim) comparing calibrated rule-based agents and LLM-based agents in simulating the formation of classroom social networks.",
+    "ja": "教室の社会ネットワークの形成を、較正済みのルールベース・エージェントとLLMエージェントで比較するAIED 2026の研究と、公開シミュレーション基盤LLM-SNA-Sim。"
+  },
+  "themes": [
+    "collective"
+  ],
+  "mainPaper": "aied2026",
+  "overview": {
+    "en": [
+      "Can agents based on large language models (LLMs) reproduce the formation of real-world classroom social networks? Recent studies have explored LLMs as flexible decision-making agents, but their ability to generate socially meaningful network structures has remained unclear.",
+      "This study proposes a controlled simulation framework that compares calibrated rule-based agents and LLM-based agents under identical conditions. Each student is represented as an agent with attributes such as Big Five personality traits and classroom climate indicators, and repeatedly selects interaction partners. Both agent types share the same network update rules, so differences arise only from how interactions are scored.",
+      "A rule-based model is first calibrated to reproduce network properties observed in high school classrooms — density, modularity, community structure, reciprocity, and personality–degree correlations. Its decision mechanism is then replaced with an LLM-based agent without parameter tuning, enabling a direct comparison of the emerging network structures.",
+      "Questionnaire-based classroom data are not publicly released for ethical and privacy reasons. The open-source code comes with synthetic example data that follow the same schema but are not derived from any real classroom."
+    ],
+    "ja": [
+      "大規模言語モデル（LLM）を用いたエージェントは、教室で社会ネットワークが形成されていく過程を再現できるのでしょうか。LLMを柔軟な意思決定エージェントとして用いる研究は進んでいますが、社会的に意味のあるネットワーク構造を生み出せるかは明らかではありませんでした。",
+      "本研究では、較正済みのルールベース・エージェントとLLMエージェントを同じ条件のもとで比較する、統制されたシミュレーションの枠組みを提案しました。各生徒は、ビッグファイブのパーソナリティ特性や学級風土の指標などの属性をもつエージェントとして表され、交流する相手を繰り返し選びます。両者はネットワークの更新ルールを共有しているため、違いは交流のスコアの付け方だけから生じます。",
+      "まず、高校の教室で観測されたネットワークの性質（密度、モジュラリティ、コミュニティ構造、互恵性、パーソナリティと次数の相関）を再現するようにルールベースのモデルを較正しました。次に、その意思決定の仕組みをパラメータ調整なしでLLMエージェントに置き換え、生じるネットワーク構造を直接比較しました。",
+      "質問紙に基づく教室のデータは、倫理・プライバシー上の理由から公開していません。公開しているコードには、同じ形式の合成データ（実際の教室に由来しないデータ）を同梱しています。"
+    ]
+  },
+  "contributions": [
+    {
+      "en": "A controlled simulation framework that compares calibrated rule-based agents and LLM-based agents under identical contextual conditions.",
+      "ja": "較正済みのルールベース・エージェントとLLMエージェントを、同一の条件で比較する統制されたシミュレーションの枠組み。"
+    },
+    {
+      "en": "A rule-based interaction model calibrated to reproduce observed classroom network properties: density, modularity, community structure, reciprocity, and personality–degree correlations.",
+      "ja": "密度、モジュラリティ、コミュニティ構造、互恵性、パーソナリティと次数の相関といった、観測された教室ネットワークの性質を再現するよう較正したルールベースの相互作用モデル。"
+    },
+    {
+      "en": "A methodological framework for evaluating LLM-based agents in educational social systems.",
+      "ja": "教育における社会システムの中で、LLMエージェントを評価するための方法論的な枠組み。"
+    }
+  ],
+  "keyResults": [
+    {
+      "en": "LLM-based agents reproduce coarse-grained interaction patterns, such as edge density and overall connectivity.",
+      "ja": "LLMエージェントは、エッジ密度や全体の連結性といった大まかな相互作用のパターンは再現できる。"
+    },
+    {
+      "en": "They fail to consistently recover higher-order structural properties, including modularity, community organization, and relational patterns.",
+      "ja": "一方で、モジュラリティ、コミュニティの構成、関係のパターンといった高次の構造的性質は、一貫しては再現できない。"
+    },
+    {
+      "en": "LLMs capture locally plausible interaction tendencies but do not reliably encode the structural constraints that govern real-world social networks.",
+      "ja": "LLMは局所的にはもっともらしい相互作用の傾向を捉えるが、現実の社会ネットワークを規定する構造的な制約は確実には表現していないことが示唆される。"
+    }
+  ],
+  "evidence": {
+    "source": {
+      "en": "Preprint abstract (SocArXiv, CC BY 4.0)",
+      "ja": "プレプリントのアブストラクト（SocArXiv, CC BY 4.0）"
+    },
+    "url": "https://osf.io/preprints/socarxiv/yfxb4_v1"
+  },
+  "figures": [
+    {
+      "src": "assets/figures/aied2026-fig1.jpg",
+      "width": 880,
+      "height": 444,
+      "teaser": true,
+      "alt": {
+        "en": "Overview of the simulation framework in three phases. Phase A (Calibration): Big Five traits and classroom climate are used to search parameters and train a rule-based model against the observed network. Phase B (Simulation): starting from an empty network, agents score peers with either rule-based or LLM-based scoring for T steps, select top-k partners and update edge weights, without access to the target network. Phase C (Evaluation & Comparison): simulated networks from the rule model and the LLM model are compared with the observed network on structures and metrics.",
+        "ja": "シミュレーションの枠組みの全体像（3つのフェーズ）。フェーズA（較正）：ビッグファイブ特性と学級風土を用い、観測されたネットワークに合わせてパラメータを探索し、ルールベースのモデルを学習。フェーズB（シミュレーション）：空のネットワークから始め、ルールベースまたはLLMによるスコアリングでTステップにわたって上位k人の相手を選び、エッジの重みを更新（目標のネットワークは参照しない）。フェーズC（評価・比較）：ルールモデルとLLMモデルで生成したネットワークを、観測されたネットワークと構造・指標の面で比較。"
+      },
+      "caption": {
+        "en": "Fig. 1. Overview of the simulation framework for classroom social network formation and evaluation: Phase A (Calibration), Phase B (Simulation), Phase C (Evaluation & Comparison).",
+        "ja": "図1. 教室の社会ネットワークの形成と評価のためのシミュレーションの枠組み：フェーズA（較正）、フェーズB（シミュレーション）、フェーズC（評価・比較）（論文の図）"
+      },
+      "credit": {
+        "en": "From Takami & Haruno (2026), SocArXiv preprint, CC BY 4.0",
+        "ja": "Takami & Haruno (2026), SocArXiv プレプリントより（CC BY 4.0）"
+      }
+    }
+  ],
+  "dataset": {
+    "name": "Synthetic demo data (data_demo/)",
+    "url": "https://github.com/KyosukeTakami/llm-sna-sim/tree/main/data_demo",
+    "description": {
+      "en": "Synthetic example data (student attributes and interaction edges) that follow the same schema as the classroom data, so that the full simulation pipeline can be run. They are not derived from real classrooms.",
+      "ja": "教室データと同じ形式の合成データ（生徒の属性と交流のエッジ）。シミュレーションの一連の処理を実行できるよう同梱しています。実際の教室に由来するデータではありません。"
+    },
+    "format": {
+      "en": "CSV (nodes and edges)",
+      "ja": "CSV（ノードとエッジ）"
+    },
+    "access": {
+      "en": "Questionnaire-based classroom data (personality traits, classroom climate, observed networks) are not publicly released for ethical and privacy reasons.",
+      "ja": "質問紙に基づく教室のデータ（パーソナリティ特性、学級風土、観測された交流ネットワーク）は、倫理・プライバシー上の理由から公開していません。"
+    }
+  },
+  "code": [
+    {
+      "label": "LLM-SNA-Sim (GitHub)",
+      "url": "https://github.com/KyosukeTakami/llm-sna-sim"
+    }
+  ],
+  "license": {
+    "paper": {
+      "name": {
+        "en": "CC BY 4.0 (SocArXiv preprint)",
+        "ja": "CC BY 4.0（SocArXiv プレプリント）"
+      },
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "code": {
+      "name": {
+        "en": "MIT License (as stated in the repository README)",
+        "ja": "MIT License（リポジトリのREADMEに記載）"
+      },
+      "url": ""
+    }
+  },
+  "related": [
+    "selected:emnlp2026"
+  ]
+}
